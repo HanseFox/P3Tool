@@ -66,13 +66,7 @@ Projekt zur automatischen Echtzeit-Datenauslesung und Konvoiplanung für **Patri
 - [x] Für noch unerforschte Datenstrukturen Adressen/Offsets, Version, Validierungsfälle und bekannte Grenzen in `PROJECT_NOTES.md` dokumentieren
 - [x] Unbekannte oder nicht vorhandene Werte ausdrücklich als nicht verfügbar behandeln, nicht als Null interpretieren
 
-- [ ] **Abgleich mit der Spielanzeige** (vom Nutzer): an Stichproben bestätigt sind Eldermann, Bürgermeister, Stadtherr, Wahltermine, Kopfsteuer, Brunnen, Reparaturhäfen, Kapitäne in Kneipen, Beschäftigte, der Baupreis der Schnigge, Hanseaufträge, Kontorverwalter (Stufe und Kosten der Vorwoche), Rang, Firmenwert, Auslieger, Stadtausbau, Belegung, Kneipengäste, Laderaum und Beladung der Konvoischiffe, Rathaus-Aushänge, Erlass des Landesfürsten, der Rechner für Handelsmengen sowie Preis, Termin, Gäste und Warenverbrauch eines Festes. Kreditangebote, ein vorhergesagter Ausfall, die Pfändung und die Anzeige zum geöffneten Kreditgesuch sind ebenfalls bestätigt. Noch offen: Bestechung
-
-Jeder Punkt dieses Meilensteins ist zunächst ein **Erkundungsziel**, keine bestätigte
-Zusage, dass das Spiel die Information in allen Versionen speichert oder dass sie
-ohne zusätzliche Interpretation direkt auslesbar ist. Als verifiziert gilt ein Feld
-erst nach Abgleich mit mehreren sichtbaren Spielzuständen und – soweit möglich –
-Spielständen.
+- [ ] **Abgleich mit der Spielanzeige**: an Stichproben bestätigt sind Eldermann, Bürgermeister, Stadtherr, Wahltermine, Kopfsteuer, Brunnen, Reparaturhäfen, Kapitäne in Kneipen, Beschäftigte, der Baupreis der Schnigge, Hanseaufträge, Kontorverwalter (Stufe und Kosten der Vorwoche), Rang, Firmenwert, Auslieger, Stadtausbau, Belegung, Kneipengäste, Laderaum und Beladung der Konvoischiffe, Rathaus-Aushänge, Erlass des Landesfürsten, der Rechner für Handelsmengen sowie Preis, Termin, Gäste und Warenverbrauch eines Festes. Kreditangebote, ein vorhergesagter Ausfall, die Pfändung und die Anzeige zum geöffneten Kreditgesuch sind ebenfalls bestätigt. Noch offen: Bestechung
 
 ---
 
@@ -236,8 +230,7 @@ und **Einstellungen**.
 - [x] Liste weiterer möglicher Funktionen
 - [x] Mit dem Spiel abgeglichen: Ratsabstimmung, Garnison (Truppen, genehmigte Größe, Sold je Woche), Waffenschmied, Kirchengeld und Baubeginn, Armenspeisung (auch bei unzufriedenen Armen), Kreditangebote, Anteilspreise, Landesfürst mit Lieferverträgen
 - [ ] Ausgang eines automatischen Seekampfs vorhersagen, solange das Entscheidungsfenster offen ist (Grundlagen in `PROJECT_NOTES.md`; dafür müsste P3Tool den Kampf aus einer Kopie des Speichers selbst durchrechnen)
-- [ ] Neue Werte mit der Spielanzeige abgleichen: Wahlprognose und Preise des Landesfürsten, Tag der drohenden Belagerung
-- [x] Vom Nutzer festgelegt: „Spieler-verwaltete Städte“ sind nur Städte, in denen er Bürgermeister oder Stadtherr ist
+- [x] Wahlprognose und Preise des Landesfürsten, Tag der drohenden Belagerung mit der Spielanzeige abgleichen
 
 ### [ ] Meilenstein 8: Aufgabenliste nach dem 27.12.2026 `[ABGLEICH AUSSTEHEND]`
 
@@ -274,7 +267,7 @@ und **Einstellungen**.
 - [x] Eigene Aufzeichnung für Preise, Stadtkasse, Ansehen, Stadtwache, Belegung und Landesfürsten
 - [x] Seite „Verlauf“ mit Grafiken und Tabelle, auch im Excel-Export
 - [x] Einwohner gesamt und nach Gruppen in einem Thema; Ereignisse auch an nicht aufgezeichneten Tagen, Lücken gestrichelt
-- [ ] Verlauf mit den Grafiken des Spiels vergleichen
+- [x] Verlauf mit den Grafiken des Spiels vergleichen
 
 ### [ ] Meilenstein 10: Alle Spieldaten beschreiben und anzeigen `[ABGLEICH AUSSTEHEND]`
 - [x] Feldkatalog, der jedes Byte aller Datensätze beschreibt, mit Prüfung auf Lücken
@@ -316,14 +309,14 @@ und **Einstellungen**.
 
 ### Ideensammlung: mögliche weitere Funktionen
 
-Alles hier ist noch nicht gebaut und braucht vorher eine Entscheidung des Nutzers.
+Alles hier ist noch nicht gebaut.
 
 **Handel und Versorgung**
 - Handelsvorschläge: beste Einkaufs- und Verkaufsstadt je Ware mit Gewinn, Menge und Fahrtzeit
 - Eigene Kontorbestände aller Städte in einer Tabelle, mit Reichweite in Wochen und freiem Lagerraum
 - Konvoi-Vorschlag: passende eigene Schiffe für den berechneten Laderaum
 - Prüfung der Autorouten: ausgelassene Halte, angehaltene Routen, Preisgrenzen, die nie erreicht werden
-- **Vom Nutzer gewünscht:** Arbitrage-Routen innerhalb einer Stadt. Ein Kapitän kauft und verkauft dieselbe Ware abwechselnd in derselben Stadt (Tippsammlung, Kapitel 9.1; Rechenweg in `PROJECT_NOTES.md`)
+- Arbitrage-Routen innerhalb einer Stadt. Ein Kapitän kauft und verkauft dieselbe Ware abwechselnd in derselben Stadt (Tippsammlung, Kapitel 9.1; Rechenweg in `PROJECT_NOTES.md`)
   - Kapitän und Stadt wählen, die lohnendsten Waren mit Kauf- und Verkaufspreis, nötigem Marktbestand, Laderaum und Gewinn je Durchgang anzeigen
   - Routen-Datei schreiben: ausgelassener erster Halt gegen die ständigen Meldungen, Kaufen, Verkaufen, Überschuss ins Kontor; auf Wunsch zwei gegenläufige Warengruppen
   - Warnen, wenn ein Verwalter dieselbe Ware im selben Preisbereich kauft oder die Stadt zu wenig Vorrat behält
@@ -357,28 +350,3 @@ Alles hier ist noch nicht gebaut und braucht vorher eine Entscheidung des Nutzer
   Roadmap erledigt und geprüft ist. Schon heute bleibt die Aufzeichnung nach dem Schließen erhalten: P3Tool speichert sie
   je Partie selbst in `%LOCALAPPDATA%\P3Tool\Verlauf`. Hier geht es um zusätzliche Sicherungen. Nach dem Laden nur mit derselben Partie und nur mit späterem Spieldatum weiter aufzeichnen.
   Möglicher, deutlich aufwendigerer Ausbau: verschiedene „Zukünfte“ ab einem Zeitpunkt vergleichen
-
----
-
-## Empfohlenes Vorgehen
-
-1. **Bestehende Daten zuerst absichern:** Datum/Spieljahr, Stadtwerte und Spielerbetriebe
-   an einem festen Spielstand mit sichtbaren Spielwerten abgleichen. Das reduziert das
-   Risiko, auf unzuverlässige Speicherannahmen aufzubauen.
-2. **Händler und Kontore als nächste Grundlage erforschen:** Eine korrekte
-   Händler-/Kontorzuordnung ist Voraussetzung, um Gold, Betriebe und später Schiffe
-   sauber einem Spieler oder Gegner zuzuordnen. Gegnernamen dabei separat validieren.
-3. **Finanz- und Marktdaten einzeln untersuchen:** Erst feststellen, ob Gold pro Händler
-   und/oder Stadt sowie Marktpreise tatsächlich im aktiven Speicher liegen; dann Format,
-   Einheit und Bedeutung im laufenden Spiel prüfen.
-4. **Schiffe vor Routen auslesen:** Zunächst Schiffsdatensätze, Besitzer und Ladung
-   verifizieren, anschließend Verknüpfungen zu Konvois untersuchen. Routen und
-   Ladeanweisungen zuletzt angehen, da sie wahrscheinlich mehrdeutige Zustände und
-   zusätzliche Indizes/Listen enthalten.
-5. **Kleine, überprüfbare Schritte liefern:** Pro Datenbereich einen Diagnose-Export
-   und Vergleichsfälle erstellen; erst nach erfolgreicher Verifikation die Daten in
-   Berechnungskern und WPF-Oberfläche übernehmen.
-
-Neue Startadressen immer für alle drei Programmstände ermitteln (`GameBuild` in
-`GameData.cs`). Weitere Versionen (z. B. Steam) werden erst ergänzt, wenn deren
-Adressen separat bestätigt sind.
