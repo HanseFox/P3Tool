@@ -169,7 +169,5 @@ Route/                   Exportierte .rou-Handelsrouten
 
 - Erkannt werden Patrician 3 (GOG) englisch, französisch und deutsch (German Patch) sowie Patrizier II Gold (CBS), auch mit P3WideScreen oder ResChanger. Im Spiel geprüft sind Englisch (Original), Deutsch (German Patch mit ResChanger) und Französisch.
 - Bei den Rechnern sind Kreditrisiko und Bestechung berechnet, aber **noch nicht mit der Spielanzeige abgeglichen** – siehe [ROADMAP.md](ROADMAP.md).
-- Kirche, Kredite, Anteile, Wahlprognose, Stadtrat, Garnison, Waffenschmied und Landesfürst stammen aus dem Spielcode und sind ebenfalls noch nicht mit der Spielanzeige abgeglichen. Tägliche Importe und die nächste Gewürzlieferung liest P3Tool aus dem Spiel, andere einmalige Lieferungen leitet es selbst ab. Der empfohlene Pechvorrat ist aus dem Spielcode berechnet.
-- Vor dem 26.12.2026 exportierte `.rou`-Routen lassen den Zielhalt aus und entladen dort nichts. Solche Routen neu exportieren oder den Halt im Spiel wieder einschalten.
 - Lokale Konvoi- und Hub-Einstellungen werden unter `%LOCALAPPDATA%\P3Tool\convoy-settings.json` gespeichert.
 - Der selbst aufgezeichnete Verlauf liegt je Partie unter `%LOCALAPPDATA%\P3Tool\Verlauf`.
