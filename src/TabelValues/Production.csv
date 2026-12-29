@@ -1,0 +1,18 @@
+﻿BusinessId;Name_EN;Name_DE;Name_FR;Good_Beer (barrels/week);Good_Bricks (barrels/week);Good_Cloth (barrels/week);Good_Fish (barrels/week);Good_Grain (barrels/week);Good_Hemp (barrels/week);Good_Honey (barrels/week);Good_IronGoods (barrels/week);Good_Leather (barrels/week);Good_Meat (barrels/week);Good_PigIron (barrels/week);Good_Pitch (barrels/week);Good_Pottery (barrels/week);Good_Salt (barrels/week);Good_Skins (barrels/week);Good_Spices (barrels/week);Good_Timber (barrels/week);Good_WhaleOil (barrels/week);Good_Wine (barrels/week);Good_Wool (barrels/week)
+Apiary;Apiary;Imkerei;Rucher;0;0;0;0;0;0;14;0;0;0;0;0;0;0;0;0;0;0;0;0
+Brewery;Brewery;Brauerei;Brasserie;49,35;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Brickworks;Brickworks;Ziegelei;Briqueterie;0;70;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+CattleFarm;Cattle farm;Viehzucht;Elevage bovin;0;0;0;0;0;0;0;0;7;17,5;0;0;0;0;0;0;0;0;0;0
+GrainFarm;Grain farm;Getreidehof;Ferme cerealiere;0;0;0;0;70;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+HempFarm;Hemp farm;Hanfhof;Ferme de chanvre;0;0;0;0;0;17,5;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+SheepFarm;Sheep farm;Schafzucht;Elevage d'ovins;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;35
+FishermansHouse;Fisherman's house;Fischer;Pecherie;0;0;0;70;0;0;0;0;0;0;0;0;0;0;0;0;0;28,04;0;0
+HuntingLodge;Hunting lodge;Jadghuette;Pavillon de chasse;0;0;0;0;0;0;0;0;0;0;0;0;0;0;7;0;0;0;0;0
+Ironsmelter;Iron smelter;Eisenschmelze;Fonderie;0;0;0;0;0;0;0;0;0;0;35;0;0;0;0;0;0;0;0;0
+Pitchmaker;Pitchmaker;Pechkocher;Poisserie;0;0;0;0;0;0;0;0;0;0;0;7;0;0;0;0;0;0;0;0
+Pottery;Pottery;Toepferei;Poterie;0;0;0;0;0;0;0;0;0;0;0;0;14,05;0;0;0;0;0;0;0
+Saltery;Saltery;Salzsiede;Saline;0;0;0;0;0;0;0;0;0;0;0;0;0;35,05;0;0;0;0;0;0
+Sawmill;Sawmill;Saegewerk;Scierie;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;140;0;0;0
+Vineyard;Vineyard;Weingut;Vignoble;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;14,05;0
+WeavingMill;Weaving mill;Weberei;Tissage;0;0;21;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0
+Workshop;Workshop;Werkstatt;Atelier;0;0;0;0;0;0;0;21;0;0;0;0;0;0;0;0;0;0;0;0

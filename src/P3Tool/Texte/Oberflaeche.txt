@@ -1,0 +1,5634 @@
+# Texte der Programmseiten, Meldungen und Ausfuhren
+# Je Eintrag drei Zeilen; de ist zugleich der Schlüssel aus dem Quelltext. \n = Zeilenumbruch, \s = Leerzeichen am Rand.
+
+de: Patrizier 2 / Patrician 3
+en: Patrizier 2 / Patrician 3
+fr: Patrizier 2 / Patrician 3
+
+de: Liest das laufende Spiel nur aus und verändert nichts.
+en: Only reads the running game and changes nothing.
+fr: Lit seulement le jeu en cours et ne modifie rien.
+
+de: Jetzt aktualisieren
+en: Refresh now
+fr: Actualiser
+
+de: Städte-Daten exportieren
+en: Export town data
+fr: Exporter les villes
+
+de: In Routen-Datei exportieren
+en: Export to route files
+fr: Exporter les fichiers de route
+
+de: Schiffsliste exportieren
+en: Export ship list
+fr: Exporter la liste des navires
+
+de: Spalten…
+en: Columns…
+fr: Colonnes…
+
+de: Kapitänswerte mit Kommastelle
+en: Captains' skills with decimals
+fr: Valeurs des capitaines avec décimale
+
+de: Spiel
+en: Game
+fr: Partie
+
+de: Kennzahl
+en: Figure
+fr: Indicateur
+
+de: Ware
+en: Goods
+fr: Marchandise
+
+de: Städte & Routen
+en: Towns & routes
+fr: Villes et routes
+
+de: Routen-Dateien schreiben für:
+en: Write route files for:
+fr: Écrire les fichiers de route pour :
+
+de: Alle Städte
+en: All towns
+fr: Toutes les villes
+
+de: Keine
+en: None
+fr: Aucune
+
+de: Überschüsse auf dem Rückweg mitnehmen
+en: Take surpluses along on the way back
+fr: Rapporter les excédents au retour
+
+de: Baustoffe für den Mauerbau mitliefern
+en: Also deliver materials for wall construction
+fr: Livrer aussi les matériaux des remparts
+
+de: Rechnet für jede Stadt, die gerade ihre Mauer ausbaut, bis zu 120 Last Ziegel, 12 Last Holz und 12 Fass Eisenwaren je Woche dazu.
+en: Adds up to 120 loads of bricks, 12 loads of timber and 12 barrels of iron goods per week for each town that is currently extending its wall.
+fr: Ajoute jusqu'à 120 boisseaux de tuiles, 12 boisseaux de bois et 12 tonneaux de métal par semaine pour chaque ville qui agrandit ses remparts.
+
+de: Auch Routen zwischen den Lagern exportieren
+en: Also export routes between the warehouses
+fr: Exporter aussi les routes entre entrepôts
+
+de: An: „In Routen-Datei exportieren“ schreibt zusätzlich je Lagerpaar eine Datei für den Konvoi, der Überschüsse von einer Region in die andere bringt (Reiter „Ausgleich der Regionen“). Aus: Es entstehen nur die Routen zwischen Lager und Städten.
+en: On: “Export to route files” also writes one file per pair of warehouses for the convoy that takes surpluses from one region to the other (tab “Balancing the regions”). Off: only the routes between warehouse and towns are written.
+fr: Activé : « Exporter les fichiers de route » écrit aussi un fichier par paire d'entrepôts, pour le convoi qui porte les excédents d'une région à l'autre (onglet « Équilibre des régions »). Désactivé : seules les routes entre entrepôt et villes sont écrites.
+
+de: Stadt
+en: Town
+fr: Ville
+
+de: Route exportieren
+en: Export route
+fr: Exporter la route
+
+de: Zentral-/Regionallager
+en: Central/regional warehouse
+fr: Entrepôt central/régional
+
+de: Versorgt durch
+en: Supplied by
+fr: Fournie par
+
+de: Auslastung %
+en: Load factor %
+fr: Chargement %
+
+de: Langsamstes Schiff
+en: Slowest ship
+fr: Navire le plus lent
+
+de: Einfache Fahrt
+en: One-way trip
+fr: Trajet simple
+
+de: Umlauf
+en: Round trip
+fr: Rotation
+
+de: Hinweis
+en: Note
+fr: Remarque
+
+de: Benötigte Lademengen
+en: Required cargo
+fr: Cargaisons nécessaires
+
+de: Einheit
+en: Unit
+fr: Unité
+
+de: Kontorverwalter
+en: Administrators
+fr: Administrateurs
+
+de: Das sollen deine Kontorverwalter kaufen und verkaufen
+en: What your administrators should buy and sell
+fr: Ce que vos administrateurs doivent acheter et vendre
+
+de: „Kaufen“: Der Verwalter kauft bis zum Höchstpreis, bis die angegebene Menge im Kontor liegt. Davon lädt der Konvoi. „Verkaufen“: Er verkauft, solange die Stadt den Mindestpreis zahlt, bis nur noch die angegebene Menge übrig ist. „Liegen lassen“: Diese Menge brauchen Konvois oder deine Betriebe; gib keinen Verkauf darunter in Auftrag.
+en: “Buy”: the administrator buys up to the maximum price until the stated amount is in the trading office. The convoy loads from it. “Sell”: he sells as long as the town pays the minimum price, until only the stated amount is left. “Leave in stock”: convoys or your businesses need this amount; do not order any sale below it.
+fr: « Acheter » : l'administrateur achète jusqu'au prix maximal, jusqu'à ce que la quantité indiquée soit au comptoir. Le convoi s'y charge. « Vendre » : il vend tant que la ville paie le prix minimal, jusqu'à ce qu'il ne reste que la quantité indiquée. « Laisser en stock » : les convois ou vos entreprises ont besoin de cette quantité ; n'ordonnez pas de vente en dessous.
+
+de: Die Preise sind so gewählt, dass jede Stadt etwa zwei Wochenbedarfe auf dem Markt behält, einschließlich der Baustoffe für eine laufende Mauer. „Im Spiel eingestellt“ zeigt die heutige Anweisung; „passt“ heißt, du musst nichts ändern.
+en: The prices are chosen so that each town keeps about two weeks' demand on the market, including the materials for a wall under construction. “Set in the game” shows the present instruction; “OK” means you need not change anything.
+fr: Les prix sont choisis pour que chaque ville garde environ deux semaines de besoins sur le marché, matériaux des remparts en construction compris. « Réglé dans le jeu » montre l'instruction actuelle ; « OK » signifie qu'il n'y a rien à changer.
+
+de: Nie teurer kaufen als
+en: Never buy above
+fr: Ne jamais acheter au-dessus de
+
+de: % des Grundpreises
+en: % of the base price
+fr: % du prix de base
+
+de: Nie billiger verkaufen als
+en: Never sell below
+fr: Ne jamais vendre en dessous de
+
+de: Vorrat für
+en: Stock for
+fr: Stock pour
+
+de: Umläufe der Konvois
+en: round trips of the convoys
+fr: rotations des convois
+
+de: Nur zeigen, was im Spiel zu ändern ist
+en: Only show what needs changing in the game
+fr: Afficher seulement ce qui est à changer dans le jeu
+
+de: Beispiel: Wein hat den Grundpreis 220. Bei 125% empfiehlt P3Tool höchstens 275 und weniger, falls der Stadt sonst zu wenig bliebe. Mit Vorrat für zwei Umläufe fährt der nächste Konvoi auch dann voll, wenn einmal nicht genug zu kaufen ist.
+en: Example: wine has a base price of 220. At 125% P3Tool recommends 275 at most, and less if the town would otherwise be left with too little. With stock for two round trips the next convoy sails full even if there was not enough to buy once.
+fr: Exemple : le prix de base du vin est 220. Avec 125%, P3Tool conseille 275 au plus, et moins si la ville devait en manquer. Avec un stock pour deux rotations, le convoi suivant part plein même s'il n'y a pas eu assez à acheter une fois.
+
+de: Preis
+en: Price
+fr: Prix
+
+de: Menge im Kontor
+en: Amount in the office
+fr: Quantité au comptoir
+
+de: Konvoi
+en: Convoy
+fr: Convoi
+
+de: Im Spiel eingestellt
+en: Set in the game
+fr: Réglé dans le jeu
+
+de: Zu beachten
+en: Please note
+fr: À noter
+
+de: So gerechnet
+en: How it is calculated
+fr: Calcul
+
+de: Ladung aller Konvois auf dem Rückweg
+en: Cargo of all convoys on the way back
+fr: Cargaison de tous les convois au retour
+
+de: Vollversorgung
+en: Full supply
+fr: Approvisionnement complet
+
+de: Mengen je Woche im Jahresmittel, von allen Bürgern und Betrieben zusammen. „Austausch“ ist, was andere Regionen liefern (+) oder bekommen (−). „Versorgt“ ist der Anteil des Bedarfs, der damit gedeckt ist; „nach Ausbau“ gilt, wenn alle unter „Neue Betriebe“ empfohlenen Betriebe arbeiten. Rechts steht je Stadt, was dort hergestellt wird und welchen Anteil am Bedarf der ganzen Region das ausmacht; grün sind Städte, die mindestens ein Fünftel beitragen. Baustoffe für laufende Mauern zählen zum Bedarf; „davon Mauer“ nennt ihren Teil bei vollem Bautempo. „Nach Ausbau“ verteilt den offenen Mauerbau auf ein Jahr.
+en: Amounts per week, averaged over the year, of all citizens and businesses together. “Exchange” is what other regions deliver (+) or receive (−). “Supplied” is the share of the demand covered; “after expansion” applies once all businesses recommended under “New businesses” are working. On the right you see for each town what is produced there and which share of the whole region's demand that is; towns contributing at least a fifth are green. Materials for walls under construction count as demand; “of which wall” gives their part at full building speed. “After expansion” spreads the outstanding wall construction over one year.
+fr: Quantités par semaine en moyenne annuelle, pour tous les citoyens et toutes les entreprises. « Échange » : ce que d'autres régions livrent (+) ou reçoivent (−). « Couvert » : la part des besoins couverte ; « après extension » vaut quand toutes les entreprises conseillées sous « Nouvelles entreprises » travaillent. À droite figure pour chaque ville ce qui y est produit et la part des besoins de la région que cela représente ; en vert, les villes qui en fournissent au moins un cinquième. Les matériaux des remparts en construction comptent dans les besoins ; « dont remparts » indique leur part à pleine vitesse. « Après extension » répartit sur un an les remparts encore à construire.
+
+de: Bedarf
+en: Demand
+fr: Besoins
+
+de: davon Mauer
+en: of which wall
+fr: dont remparts
+
+de: Austausch
+en: Exchange
+fr: Échange
+
+de: Versorgt
+en: Supplied
+fr: Couvert
+
+de: nach Ausbau
+en: after expansion
+fr: après extension
+
+de: Neue Betriebe
+en: New businesses
+fr: Nouvelles entreprises
+
+de: Was ist dein Ziel?
+en: What is your goal?
+fr: Quel est votre objectif ?
+
+de: „+3 → 5“ heißt: drei neue Betriebe bauen, danach hast du dort fünf. * = Die Stadt stellt die Ware nur ineffizient her. Rohstoffe für die neuen Betriebe sind eingerechnet, ebenso die Baustoffe für alle offenen Mauern, verteilt auf ein Jahr. Die Arbeitsplätze sind möglichst gleich auf die Städte verteilt; Vorrang haben Städte, die die Ware effizient herstellen, und Städte in der Region mit dem Mangel.
+en: “+3 → 5” means: build three new businesses, then you have five there. * = The town produces the goods only inefficiently. Raw materials for the new businesses are included, as are the materials for all outstanding walls, spread over one year. The jobs are distributed as evenly as possible among the towns; towns that produce the goods efficiently and towns in the region with the shortage come first.
+fr: « +3 → 5 » signifie : construire trois nouvelles entreprises, vous en aurez alors cinq. * = la ville ne produit cette marchandise que de façon inefficace. Les matières premières des nouvelles entreprises sont comprises, ainsi que les matériaux de tous les remparts à construire, répartis sur un an. Les emplois sont répartis le plus également possible entre les villes ; priorité aux villes qui produisent efficacement et à celles de la région en pénurie.
+
+de: Betrieb
+en: Business
+fr: Entreprise
+
+de: Gesamt
+en: Total
+fr: Total
+
+de: Ertrag je Woche
+en: Yield per week
+fr: Rendement par semaine
+
+de: Ausbaureihenfolge
+en: Building order
+fr: Ordre de construction
+
+de: So baust du die unter „Neue Betriebe“ empfohlenen Betriebe am besten nacheinander: zuerst für die Ware, von der in der ganzen Hanse der größte Teil des Bedarfs fehlt. „Bedarf gedeckt“ zeigt, wie weit die Hanse vor und nach dem Schritt versorgt ist. Steht etwas unter „Rohstoff für“, kommen gleich danach Betriebe, die diese Ware verbrauchen. Ihr Verbrauch ist schon mitgezählt, deshalb werden solche Rohstoffe auch dann gebaut, wenn sie heute noch reichen. Ist kein Ziel gewählt, bleibt die Liste leer.
+en: The best order for building the businesses recommended under “New businesses”: first for the goods of which the whole Hanse lacks the largest share of its demand. “Demand covered” shows how well the Hanse is supplied before and after the step. If there is something under “Raw material for”, businesses that use these goods follow right after. Their consumption is already included, which is why such raw materials are built even if there is still enough of them today. If no goal is chosen, the list stays empty.
+fr: Le meilleur ordre pour construire les entreprises conseillées sous « Nouvelles entreprises » : d'abord la marchandise dont il manque la plus grande part des besoins dans toute la Hanse. « Besoins couverts » montre l'approvisionnement de la Hanse avant et après l'étape. Si quelque chose figure sous « Matière première pour », des entreprises qui consomment cette marchandise suivent aussitôt. Leur consommation est déjà comptée ; c'est pourquoi ces matières premières sont prévues même si elles suffisent encore aujourd'hui. Sans objectif choisi, la liste reste vide.
+
+de: Schritt
+en: Step
+fr: Étape
+
+de: Region
+en: Region
+fr: Région
+
+de: Bauen
+en: Build
+fr: Construire
+
+de: Danach in der Stadt
+en: Then in the town
+fr: Ensuite dans la ville
+
+de: Arbeitsplätze
+en: Jobs
+fr: Emplois
+
+de: Bedarf gedeckt
+en: Demand covered
+fr: Besoins couverts
+
+de: Rohstoff für
+en: Raw material for
+fr: Matière première pour
+
+de: Gebaut insgesamt
+en: Built in total
+fr: Construit au total
+
+de: Lieferkarte
+en: Delivery map
+fr: Carte des livraisons
+
+de: Ausgleich der Regionen
+en: Balancing the regions
+fr: Équilibre des régions
+
+de: Stadt → Lager
+en: Town → warehouse
+fr: Ville → entrepôt
+
+de: Lager → Stadt
+en: Warehouse → town
+fr: Entrepôt → ville
+
+de: Als Tabelle
+en: As a table
+fr: En tableau
+
+de: Mengen je Umlauf, wie in den Routen-Dateien. Je dicker der Pfeil, desto mehr Laderaum. Zeige auf einen Pfeil, um alle Waren zu sehen. Grün umrandete Waren sind tägliche Importe; zeige auf die Stadt für die Mengen. Mausrad vergrößert, Ziehen verschiebt. Städte wie im Spiel: blau Heimatstadt, rot mit blauem Kern eigenes Kontor, rot kein Kontor.
+en: Amounts per round trip, as in the route files. The thicker the arrow, the more capacity is used. Point at an arrow to see all goods. Goods framed in green are daily imports; point at the town for the amounts. The mouse wheel zooms, dragging moves the map. Towns as in the game: blue is your home town, red with a blue core has your trading office, red has none.
+fr: Quantités par rotation, comme dans les fichiers de route. Plus la flèche est épaisse, plus la capacité est grande. Pointez une flèche pour voir toutes les marchandises. Les marchandises encadrées en vert sont des importations quotidiennes ; pointez la ville pour les quantités. La molette agrandit, glisser déplace la carte. Villes comme dans le jeu : bleu, votre ville d'origine ; rouge à cœur bleu, votre comptoir ; rouge, pas de comptoir.
+
+de: Von
+en: From
+fr: De
+
+de: Nach
+en: To
+fr: Vers
+
+de: Menge je Umlauf
+en: Amount per round trip
+fr: Quantité par rotation
+
+de: Art
+en: Type
+fr: Type
+
+de: Route
+en: Route
+fr: Route
+
+de: Exportieren
+en: Export
+fr: Exporter
+
+de: Laderaum hin
+en: Capacity there
+fr: Capacité aller
+
+de: Laderaum zurück
+en: Capacity back
+fr: Capacité retour
+
+de: Routen-Datei
+en: Route file
+fr: Fichier de route
+
+de: Waren nach Route
+en: Goods by route
+fr: Marchandises par route
+
+de: Heute je Woche
+en: Today per week
+fr: Aujourd'hui par semaine
+
+de: Ladung je Umlauf
+en: Cargo per round trip
+fr: Cargaison par rotation
+
+de: Nach Neubau je Woche
+en: After building, per week
+fr: Après construction, par semaine
+
+de: Sprache
+en: Language
+fr: Langue
+
+de: P3Tool startet nach der Auswahl kurz neu.
+en: P3Tool restarts briefly after you choose.
+fr: P3Tool redémarre brièvement après le choix.
+
+de: Datenaktualisierung
+en: Refreshing the data
+fr: Actualisation des données
+
+de: Live-Aktualisierung aktivieren
+en: Enable live refresh
+fr: Activer l'actualisation en direct
+
+de: Standardmäßig werden Daten nur auf Knopfdruck gelesen. Im Live-Modus fragt P3Tool den laufenden Spielprozess regelmäßig ungefähr einmal pro Sekunde ab.
+en: By default, data is only read when you press the button. In live mode P3Tool reads the running game about once per second.
+fr: Par défaut, les données ne sont lues que lorsque vous cliquez sur le bouton. En mode direct, P3Tool lit le jeu environ une fois par seconde.
+
+de: Anzeige
+en: Display
+fr: Affichage
+
+de: Häuser gelten als stark ausgelastet ab
+en: Houses count as very full from
+fr: Les maisons sont jugées très occupées dès
+
+de: % Belegung
+en: % occupancy
+fr: % d'occupation
+
+de: Werte von Kapitänen mit Kommastelle
+en: Captains' skills with one decimal
+fr: Valeurs des capitaines avec une décimale
+
+de: Erinnerung und Handlungsbedarf
+en: Reminder and to-do list
+fr: Rappel et points à traiter
+
+de: Signalton am Abend vor einem Mauerbau-Tag
+en: Sound on the evening before a wall-building day
+fr: Signal sonore la veille d'un jour de construction des remparts
+
+de: P3Tool warnt, sobald einer dieser Werte erreicht ist. Volle Wohnhäuser richten sich nach der Belegung unter „Anzeige“.
+en: P3Tool warns you as soon as one of these values is reached. Full houses follow the occupancy set under “Display”.
+fr: P3Tool vous avertit dès qu'une de ces valeurs est atteinte. Les maisons pleines suivent l'occupation réglée sous « Affichage ».
+
+de: Eigene Betriebe melden unter
+en: Report own businesses below
+fr: Signaler vos entreprises en dessous de
+
+de: % Auslastung
+en: % workforce
+fr: % d'effectif
+
+de: Pechvorrat jeder Stadt mindestens
+en: Pitch stock of each town at least
+fr: Stock de poix de chaque ville au moins
+
+de: Fass (so viel verbraucht eine Belagerung höchstens, aus dem Spielcode berechnet)
+en: barrels (the most a siege uses, calculated from the game code)
+fr: tonneaux (le maximum utilisé par un siège, calculé d'après le code du jeu)
+
+de: Stadtwache mindestens
+en: Town watch at least
+fr: Garde de la ville au moins
+
+de: Mann
+en: men
+fr: hommes
+
+de: Ziel für neue Betriebe
+en: Goal for new businesses
+fr: Objectif des nouvelles entreprises
+
+de: Danach richten sich die Empfehlungen unter „Konvoiplaner & Kontorverwalter“, Reiter „Neue Betriebe“.
+en: The recommendations under “Convoys & administrators”, tab “New businesses”, follow this goal.
+fr: Les conseils sous « Convois et administrateurs », onglet « Nouvelles entreprises », suivent cet objectif.
+
+de: Export-Ordner & Speicherung
+en: Export folders & saving
+fr: Dossiers d'exportation et enregistrement
+
+de: Alle Einstellungen (Live-Modus, Export-Auswahl, Zielordner und optionale manuelle GameWorld-Adresse) werden automatisch unter %LOCALAPPDATA%\P3Tool\app-settings.json gespeichert.
+en: All settings (live mode, export selection, folders and the optional manual GameWorld address) are saved automatically in %LOCALAPPDATA%\P3Tool\app-settings.json.
+fr: Tous les réglages (mode direct, choix d'exportation, dossiers et adresse GameWorld manuelle facultative) sont enregistrés automatiquement dans %LOCALAPPDATA%\P3Tool\app-settings.json.
+
+de: Export-Ordner (CSV & .xlsx)
+en: Export folder (CSV & .xlsx)
+fr: Dossier d'exportation (CSV et .xlsx)
+
+de: Standard
+en: Default
+fr: Par défaut
+
+de: Durchsuchen…
+en: Browse…
+fr: Parcourir…
+
+de: Routen-Ordner (.rou)
+en: Route folder (.rou)
+fr: Dossier des routes (.rou)
+
+de: Gesamt-Tabellenexport (.xlsx)
+en: Export of all tables (.xlsx)
+fr: Exportation de tous les tableaux (.xlsx)
+
+de: Exportiert die ausgewählten Menüs in eine Excel-Datei mit jeweils einem separaten Tabellenblatt pro Menü nach Exports\[yy][MM][dd]-Gesamtexport.xlsx (bei Kollision mit Suffix 0, 1, …).
+en: Exports the selected pages to one Excel file with a separate sheet per page, saved as [yy][MM][dd]-full-export.xlsx in the export folder (with suffix 0, 1, … if the file exists).
+fr: Exporte les pages choisies dans un fichier Excel, une feuille par page, sous [yy][MM][dd]-export-complet.xlsx dans le dossier d'exportation (avec le suffixe 0, 1, … si le fichier existe).
+
+de: Übersicht
+en: Overview
+fr: Vue d'ensemble
+
+de: Städte-Vergleich
+en: Town comparison
+fr: Comparaison des villes
+
+de: Stadt-Übersicht
+en: Town details
+fr: Détails des villes
+
+de: Händler-Übersicht
+en: Merchants
+fr: Marchands
+
+de: Routen & Konvois
+en: Routes & convoys
+fr: Routes et convois
+
+de: Kneipen
+en: Taverns
+fr: Tavernes
+
+de: Konvoiplaner & Kontorverwalter
+en: Convoys & administrators
+fr: Convois et administrateurs
+
+de: Handlungsbedarf
+en: To-do list
+fr: Points à traiter
+
+de: Warenbilanz
+en: Goods balance
+fr: Bilan des marchandises
+
+de: Kredite & Anteile
+en: Loans & shares
+fr: Prêts et actions
+
+de: Verlauf
+en: History
+fr: Évolution
+
+de: Die Tabelle, die auf der Seite „Verlauf“ gewählt ist
+en: The table selected on the page “History”
+fr: Le tableau choisi à la page « Évolution »
+
+de: Datenbrowser
+en: Data browser
+fr: Explorateur de données
+
+de: Als .xlsx exportieren
+en: Export as .xlsx
+fr: Exporter en .xlsx
+
+de: Alle auswählen
+en: Select all
+fr: Tout sélectionner
+
+de: Verbindungsdiagnose & GameWorld-Fallback
+en: Connection diagnostics & GameWorld fallback
+fr: Diagnostic de connexion et adresse GameWorld
+
+de: Verbindung erneut prüfen
+en: Check connection again
+fr: Vérifier de nouveau la connexion
+
+de: Zur automatischen Erkennung
+en: Back to automatic detection
+fr: Revenir à la détection automatique
+
+de: Manuelle GameWorld-Adresse (hex, für unbekannte Spielversionen)
+en: Manual GameWorld address (hex, for unknown game versions)
+fr: Adresse GameWorld manuelle (hex, pour les versions inconnues)
+
+de: Adresse setzen & testen
+en: Set & test address
+fr: Définir et tester l'adresse
+
+de: Hinweis (Cheat Engine): Prozess anhängen → Typ „2 Bytes“ → Wert = Städteanzahl suchen → nach Veränderung erneut suchen → gefundene Adresse minus 0x10 = GameWorld-Adresse.
+en: Hint (Cheat Engine): attach to process → type “2 Bytes” → search value = number of towns → search again after a change → address found minus 0x10 = GameWorld address.
+fr: Conseil (Cheat Engine) : attacher le processus → type « 2 Bytes » → chercher valeur = nombre de villes → chercher de nouveau après un changement → adresse trouvée moins 0x10 = adresse GameWorld.
+
+de: Diagnose-Log
+en: Diagnostic log
+fr: Journal de diagnostic
+
+de: Log leeren
+en: Clear log
+fr: Vider le journal
+
+de: Begleitprogramm für Patrizier II Gold mit dem Add-on „Aufschwung der Hanse“ und für Patrician III. Es liest das laufende Spiel nur aus und verändert nichts.
+en: Companion program for Patrizier II Gold with the add-on “Aufschwung der Hanse” and for Patrician III. It only reads the running game and changes nothing.
+fr: Programme d'accompagnement pour Patrizier II Gold avec l'extension « Aufschwung der Hanse » et pour Patrician III. Il lit seulement le jeu en cours et ne modifie rien.
+
+de: Credits
+en: Credits
+fr: Crédits
+
+de: Insbesondere gilt mein Dank Amselfass, Charlotte, Cherry, Frank, Josch, Krämer von nebenan, Nagus Zek, Pinguin, Preußenhusar, x9jaan und zahlreichen weiteren Mitgliedern des Patrizier-Forums.
+en: My special thanks go to Amselfass, Charlotte, Cherry, Frank, Josch, Krämer von nebenan, Nagus Zek, Pinguin, Preußenhusar, x9jaan and many other members of the Patrizier forum.
+fr: Je remercie tout particulièrement Amselfass, Charlotte, Cherry, Frank, Josch, Krämer von nebenan, Nagus Zek, Pinguin, Preußenhusar, x9jaan et de nombreux autres membres du forum Patrizier.
+
+de: Die Programmierarbeit wurde größtenteils mit Claude von Anthropic in Claude Code erledigt, zu einem kleinen Teil am Anfang mit Copilot.
+en: Most of the programming was done with Claude by Anthropic in Claude Code, and a small part at the beginning with Copilot.
+fr: La programmation a été réalisée en grande partie avec Claude d'Anthropic dans Claude Code et, pour une petite part au début, avec Copilot.
+
+de: Seekarte, Schiffe, Wappen und Warensymbole stammen aus dem Spiel. P3Tool lädt sie aus deinem Spielordner und liefert sie nicht mit.
+en: The sea chart, ships, coats of arms and goods icons come from the game. P3Tool loads them from your game folder and does not include them.
+fr: La carte marine, les navires, les blasons et les symboles des marchandises proviennent du jeu. P3Tool les charge depuis votre dossier du jeu et ne les fournit pas.
+
+de: Copyright
+en: Copyright
+fr: Copyright
+
+de: Liste
+en: List
+fr: Liste
+
+de: Markierte Schiffe auf der Karte zeigen
+en: Show marked ships on the map
+fr: Montrer les navires sélectionnés sur la carte
+
+de: Mehrere Schiffe markierst du mit Strg oder Umschalt.
+en: Mark several ships with Ctrl or Shift.
+fr: Sélectionnez plusieurs navires avec Ctrl ou Maj.
+
+de: Index
+en: Index
+fr: Indice
+
+de: Name
+en: Name
+fr: Nom
+
+de: Typ
+en: Type
+fr: Type
+
+de: Stufe
+en: Level
+fr: Niveau
+
+de: Händler-ID
+en: Merchant ID
+fr: ID marchand
+
+de: Konvoi-ID
+en: Convoy ID
+fr: ID convoi
+
+de: Status
+en: Status
+fr: Statut
+
+de: Zustand
+en: Condition
+fr: État
+
+de: Alter
+en: Age
+fr: Âge
+
+de: Handel
+en: Trading
+fr: Commerce
+
+de: Navigation
+en: Navigation
+fr: Navigation
+
+de: Kampf
+en: Combat
+fr: Combat
+
+de: Wochenlohn
+en: Weekly wages
+fr: Salaire hebdomadaire
+
+de: Bewaffnung
+en: Weapons
+fr: Armement
+
+de: Entermesser
+en: Cutlasses
+fr: Sabres d'abordage
+
+de: Karte-X
+en: Map X
+fr: Carte X
+
+de: Karte-Y
+en: Map Y
+fr: Carte Y
+
+de: Laderaum (Fass)
+en: Capacity (barrels)
+fr: Capacité (tonneaux)
+
+de: Beladen (Fass)
+en: Loaded (barrels)
+fr: Chargé (tonneaux)
+
+de: Warenwert
+en: Value of goods
+fr: Valeur des marchandises
+
+de: Ladung
+en: Cargo
+fr: Cargaison
+
+de: Zielhafen
+en: Destination
+fr: Destination
+
+de: Ankunft
+en: Arrival
+fr: Arrivée
+
+de: Letzter Hafen
+en: Last port
+fr: Dernier port
+
+de: Autoroute
+en: Automatic trade
+fr: Commerce automatique
+
+de: Reparaturhafen
+en: Repair port
+fr: Port de réparation
+
+de: Karte
+en: Map
+fr: Carte
+
+de: Suche nach Name, Status, Ziel oder Konvoi
+en: Search by name, status, destination or convoy
+fr: Chercher par nom, statut, destination ou convoi
+
+de: Alle aufgelisteten
+en: All listed
+fr: Tous ceux de la liste
+
+de: Keine davon
+en: None of them
+fr: Aucun d'eux
+
+de: Wappen wie im Spiel: blau eigene Schiffe (gelber Strich: Autoroute), weiß andere Händler, schwarz Piraten. Die Zahl nennt die Schiffe im Konvoi. Städte: blau Heimatstadt, rot mit blauem Kern eigenes Kontor, rot kein Kontor. Mausrad vergrößert, Ziehen verschiebt, Zeigen nennt Einzelheiten.
+en: Coats of arms as in the game: blue is your ships (yellow stripe: automatic trade), white other merchants, black pirates. The number shows the ships in the convoy. Towns: blue is your home town, red with a blue core has your trading office, red has none. The mouse wheel zooms, dragging moves the map, pointing shows details.
+fr: Blasons comme dans le jeu : bleu, vos navires (trait jaune : commerce automatique) ; blanc, les autres marchands ; noir, les pirates. Le chiffre indique les navires du convoi. Villes : bleu, votre ville d'origine ; rouge à cœur bleu, votre comptoir ; rouge, pas de comptoir. La molette agrandit, glisser déplace la carte, pointer donne les détails.
+
+de: Noch keine Stadtdaten geladen. Klicke auf „Jetzt aktualisieren“.
+en: No town data loaded yet. Click “Refresh now”.
+fr: Aucune donnée de ville chargée. Cliquez sur « Actualiser ».
+
+de: Stammdaten & Stadtkasse
+en: General data & town coffers
+fr: Données générales et caisses
+
+de: Stadtkasse:
+en: Town coffers:
+fr: Caisses de la ville :
+
+de: Summe R+W+A:\s
+en: Total rich, wealthy, poor:\s
+fr: Total riches, fortunés, pauvres :\s
+
+de: Geschätzt: Waren, von denen weniger als zwei Wochenbedarfe der Bürger lagern, gewichtet nach ihrer Bedeutung für die Zufriedenheit.
+en: Estimate: goods of which there is less than two weeks' demand of the citizens in stock, weighted by their importance for satisfaction.
+fr: Estimation : marchandises dont il reste moins de deux semaines de besoins des citoyens, pondérées selon leur importance pour la satisfaction.
+
+de: Waren
+en: Goods
+fr: Marchandises
+
+de: Produktion und Verbrauch je Woche, Schwund je Tag
+en: Production and consumption per week, loss per day
+fr: Production et consommation par semaine, pertes par jour
+
+de: Effizienz
+en: Efficiency
+fr: Efficacité
+
+de: Kauf
+en: Buying
+fr: Achat
+
+de: Produktion
+en: Production
+fr: Production
+
+de: Schwund
+en: Loss
+fr: Pertes
+
+de: Produktion und Verbrauch
+en: Production and consumption
+fr: Production et consommation
+
+de: Mengen je Woche: Betriebe der Stadt, deine eigenen und die der Gegner. Der Verbrauch enthält auch die Bürger.
+en: Amounts per week: the town's businesses, your own and those of your competitors. Consumption also includes the citizens.
+fr: Quantités par semaine : entreprises de la ville, les vôtres et celles des concurrents. La consommation comprend aussi les citoyens.
+
+de: Prod.\nStadt
+en: Prod.\ntown
+fr: Prod.\nville
+
+de: Prod.\neigene
+en: Prod.\nown
+fr: Prod.\nvous
+
+de: Prod.\nGegner
+en: Prod.\nrivals
+fr: Prod.\nrivaux
+
+de: Verbr.\nBürger
+en: Cons.\ncitizens
+fr: Cons.\ncitoyens
+
+de: Verbr.\nStadt
+en: Cons.\ntown
+fr: Cons.\nville
+
+de: Verbr.\neigene
+en: Cons.\nown
+fr: Cons.\nvous
+
+de: Verbr.\nGegner
+en: Cons.\nrivals
+fr: Cons.\nrivaux
+
+de: Bilanz
+en: Balance
+fr: Bilan
+
+de: Keine Betriebe in dieser Stadt.
+en: No businesses in this town.
+fr: Aucune entreprise dans cette ville.
+
+de: Eigene
+en: Own
+fr: À vous
+
+de: Beschäft.\neigene
+en: Staff\nown
+fr: Empl.\nvous
+
+de: Gegner
+en: Rivals
+fr: Rivaux
+
+de: Beschäft.\nGegner
+en: Staff\nrivals
+fr: Empl.\nrivaux
+
+de: Beschäft.\nStadt
+en: Staff\ntown
+fr: Empl.\nville
+
+de: Kontor
+en: Trading office
+fr: Comptoir
+
+de: Anweisung
+en: Instruction
+fr: Instruction
+
+de: Menge
+en: Amount
+fr: Quantité
+
+de: Im Lager
+en: In stock
+fr: En stock
+
+de: Kosten
+en: Cost
+fr: Coût
+
+de: Einnahmen und Ausgaben der Stadt wie im Spielfenster „Stadtkasse“.
+en: The town's income and expenses as in the game window “Town Coffers”.
+fr: Recettes et dépenses de la ville comme dans la fenêtre « Caisses de la ville » du jeu.
+
+de: Posten
+en: Item
+fr: Poste
+
+de: Dieser Monat
+en: This month
+fr: Ce mois-ci
+
+de: Letzter Monat
+en: Last month
+fr: Le mois dernier
+
+de: Ausbau
+en: Development
+fr: Développement
+
+de: großzügig
+en: generous
+fr: généreux
+
+de: überaus großzügig
+en: extremely generous
+fr: extrêmement généreux
+
+de: Rat und Wahl
+en: Council and election
+fr: Conseil et élection
+
+de: Wahl, wenn heute gewählt würde
+en: Election, if held today
+fr: Élection, si elle avait lieu aujourd'hui
+
+de: Platz
+en: Place
+fr: Place
+
+de: Stimmen
+en: Votes
+fr: Voix
+
+de: Anteil
+en: Share
+fr: Part
+
+de: Antrag
+en: Motion
+fr: Motion
+
+de: ohne Bestechung
+en: without bribes
+fr: sans pot-de-vin
+
+de: mit Bestechung
+en: with bribes
+fr: avec pot-de-vin
+
+de: Garnison und Waffen
+en: Garrison and weapons
+fr: Garnison et armes
+
+de: · Qualitätsstufe
+en: · quality level
+fr: · niveau de qualité
+
+de: Der Preis gilt, wenn alles Material in der Stadt gekauft wird. Eigenes Material im Kontor oder an Bord macht den Bau billiger.
+en: The price applies if all material is bought in the town. Your own material in the trading office or on board makes building cheaper.
+fr: Le prix vaut si tout le matériel est acheté dans la ville. Votre propre matériel au comptoir ou à bord rend la construction moins chère.
+
+de: Kneipe
+en: Tavern
+fr: Taverne
+
+de: Gast
+en: Guest
+fr: Client
+
+de: Angaben
+en: Details
+fr: Détails
+
+de: Bereich
+en: Area
+fr: Domaine
+
+de: Ort
+en: Place
+fr: Lieu
+
+de: Datum
+en: Date
+fr: Date
+
+de: Noch
+en: In
+fr: Dans
+
+de: Termin
+en: Event
+fr: Échéance
+
+de: Ziel
+en: Goal
+fr: Objectif
+
+de: Vergeben an
+en: Assigned to
+fr: Attribuée à
+
+de: Frist
+en: Deadline
+fr: Délai
+
+de: Überblick
+en: Summary
+fr: Résumé
+
+de: Die Zahl ist die Bilanz je Woche (Produktion minus Verbrauch) im Jahresmittel. Grün ist Überschuss, rot Mangel, gelb Mangel nur im Winter. Die Regionen sind die Lager unter „Konvoiplaner & Kontorverwalter“ mit ihren zugeordneten Städten.
+en: The number is the balance per week (production minus consumption), averaged over the year. Green is surplus, red shortage, yellow shortage only in winter. The regions are the warehouses under “Convoys & administrators” with their assigned towns.
+fr: Le nombre est le bilan par semaine (production moins consommation) en moyenne annuelle. Vert : excédent ; rouge : pénurie ; jaune : pénurie en hiver seulement. Les régions sont les entrepôts sous « Convois et administrateurs » avec les villes rattachées.
+
+de: Einzelheiten
+en: Details
+fr: Détails
+
+de: Gebiet
+en: Area
+fr: Zone
+
+de: Mengen je Woche. Mauerbau zählt 12 Mauerteile je Woche in jeder Stadt, die gerade ausbaut.
+en: Amounts per week. Wall construction counts 12 wall sections per week in each town that is currently building.
+fr: Quantités par semaine. La construction des remparts compte 12 sections par semaine dans chaque ville qui construit.
+
+de: Bewertung
+en: Rating
+fr: Évaluation
+
+de: Vorrat
+en: Stock
+fr: Stock
+
+de: Bürger
+en: Citizens
+fr: Citoyens
+
+de: Mauerbau
+en: Wall construction
+fr: Remparts
+
+de: Andere Jahreszeit
+en: Other season
+fr: Autre saison
+
+de: Jahresmittel
+en: Annual average
+fr: Moyenne annuelle
+
+de: Reicht (Wochen)
+en: Lasts (weeks)
+fr: Suffit (semaines)
+
+de: Importe
+en: Imports
+fr: Importations
+
+de: Welche Städte Waren von außerhalb der Hanse bekommen, steht mit der Karte der Partie fest. Jeden Tag kommt ein fester Anteil dessen auf den Markt, was die ganze Hanse am Tag davon verbraucht. Wächst die Hanse, wachsen also auch die Importe.
+en: Which towns receive goods from outside the Hanse is fixed by the map of your game. Each day a fixed share of what the whole Hanse uses per day arrives on the market. So when the Hanse grows, the imports grow as well.
+fr: Les villes qui reçoivent des marchandises de l'extérieur de la Hanse sont fixées par la carte de la partie. Chaque jour, une part fixe de ce que toute la Hanse consomme par jour arrive sur le marché. Si la Hanse grandit, les importations augmentent donc aussi.
+
+de: Liegt zu viel davon auf dem Markt, kommt sofort weniger, ab „Hört fast auf bei“ fast nichts mehr. Sinkt der Bestand wieder, kann es bis zu 17 Tage dauern, bis die volle Menge kommt. Kaufe importierte Waren deshalb regelmäßig auf, dann bekommst du am meisten. Maßgeblich ist der Markt der Stadt, nicht dein Kontor.
+en: If there is too much on the market, less arrives immediately, and above “Almost stops at” hardly anything. When the stock falls again, it can take up to 17 days until the full amount arrives. So buy up imported goods regularly to get the most. What counts is the town's market, not your trading office.
+fr: S'il y en a trop sur le marché, il en arrive aussitôt moins, et presque plus rien à partir de « S'arrête presque à ». Quand le stock baisse de nouveau, il faut parfois 17 jours pour retrouver la quantité complète. Achetez donc régulièrement les marchandises importées. C'est le marché de la ville qui compte, pas votre comptoir.
+
+de: Heute
+en: Today
+fr: Aujourd'hui
+
+de: Höchstens je Tag
+en: At most per day
+fr: Maximum par jour
+
+de: Auf dem Markt
+en: On the market
+fr: Sur le marché
+
+de: Weniger ab
+en: Less from
+fr: Diminue dès
+
+de: Hört fast auf bei
+en: Almost stops at
+fr: S'arrête presque à
+
+de: Thema
+en: Topic
+fr: Thème
+
+de: Ort oder Händler
+en: Place or merchant
+fr: Lieu ou marchand
+
+de: Zeitraum
+en: Period
+fr: Période
+
+de: Gleicher Maßstab in allen Grafiken
+en: Same scale in all charts
+fr: Même échelle pour tous les graphiques
+
+de: Grafik
+en: Chart
+fr: Graphique
+
+de: Tabelle
+en: Table
+fr: Tableau
+
+de: Deine Lage
+en: Your situation
+fr: Votre situation
+
+de: Partner
+en: Partner
+fr: Partenaire
+
+de: Rang
+en: Rank
+fr: Rang
+
+de: Rückzahlung
+en: Repayment
+fr: Remboursement
+
+de: Vergeben am
+en: Granted on
+fr: Accordé le
+
+de: Fällig
+en: Due
+fr: Échéance
+
+de: Person
+en: Person
+fr: Personne
+
+de: Wochen
+en: Weeks
+fr: Semaines
+
+de: Betrag
+en: Amount
+fr: Montant
+
+de: Zins je Woche
+en: Interest per week
+fr: Intérêt par semaine
+
+de: Zinsen
+en: Interest
+fr: Intérêts
+
+de: Ausfallrisiko
+en: Default risk
+fr: Risque de défaut
+
+de: Firma
+en: Company
+fr: Société
+
+de: Inhaber
+en: Owner
+fr: Propriétaire
+
+de: Jetzt möglich
+en: Possible now
+fr: Possible maintenant
+
+de: Nächste Dividende
+en: Next dividend
+fr: Prochain dividende
+
+de: Datenart
+en: Type of data
+fr: Type de données
+
+de: Datensatz suchen
+en: Search record
+fr: Chercher un enregistrement
+
+de: Leere Werte ausblenden
+en: Hide empty values
+fr: Masquer les valeurs vides
+
+de: Angabe suchen
+en: Search field
+fr: Chercher une donnée
+
+de: Angabe
+en: Field
+fr: Donnée
+
+de: Rohwert
+en: Raw value
+fr: Valeur brute
+
+de: Stelle
+en: Position
+fr: Position
+
+de: Stand
+en: State
+fr: État
+
+de: Erklärung
+en: Explanation
+fr: Explication
+
+de: Speicheradressen
+en: Memory addresses
+fr: Adresses mémoire
+
+de: Speicheradressen & Laufzeitinfos
+en: Memory addresses & runtime info
+fr: Adresses mémoire et infos d'exécution
+
+de: Noch keine Spieldaten geladen. Klicke auf „Jetzt aktualisieren“.
+en: No game data loaded yet. Click “Refresh now”.
+fr: Aucune donnée du jeu chargée. Cliquez sur « Actualiser ».
+
+de: Spielprozess
+en: Game process
+fr: Processus du jeu
+
+de: Modul-Basisadresse
+en: Module base address
+fr: Adresse de base du module
+
+de: GameWorld-Adresse
+en: GameWorld address
+fr: Adresse GameWorld
+
+de: Städte-Basisadresse
+en: Towns base address
+fr: Adresse de base des villes
+
+de: Städte auf Karte
+en: Towns on the map
+fr: Villes sur la carte
+
+de: Kontore gesamt
+en: Trading offices in total
+fr: Comptoirs au total
+
+de: Spielzeit-Rohwert (+0x14)
+en: Raw game time (+0x14)
+fr: Temps de jeu brut (+0x14)
+
+de: Zugriff
+en: Access
+fr: Accès
+
+de: Nur lesend (ReadProcessMemory)
+en: Read only (ReadProcessMemory)
+fr: Lecture seule (ReadProcessMemory)
+
+de: Speicheradresse je Stadt
+en: Memory address per town
+fr: Adresse mémoire par ville
+
+de: ID
+en: ID
+fr: ID
+
+de: Speicheradresse
+en: Memory address
+fr: Adresse mémoire
+
+de: Stadtkasse (+0x700)
+en: Town coffers (+0x700)
+fr: Caisses de la ville (+0x700)
+
+de: Betriebsdaten
+en: Business data
+fr: Données des entreprises
+
+de: Kontostand:
+en: Cash:
+fr: Liquidités :
+
+de: Heimatstadt:
+en: Home town:
+fr: Ville d'origine :
+
+de: Kontore (
+en: Trading offices (
+fr: Comptoirs (
+
+de: Geboren am
+en: Born on
+fr: Naissance le
+
+de: Ehepartner
+en: Spouse
+fr: Conjoint
+
+de: Hochzeit am
+en: Wedding on
+fr: Mariage le
+
+de: Keine Schiffe zugeordnet.
+en: No ships assigned.
+fr: Aucun navire attribué.
+
+de: Keine Betriebe gefunden.
+en: No businesses found.
+fr: Aucune entreprise trouvée.
+
+de: Anzahl
+en: Number
+fr: Nombre
+
+de: Noch keine Spieldaten geladen. Klicke oben rechts auf „Jetzt aktualisieren“, um die Übersicht zu füllen.
+en: No game data loaded yet. Click “Refresh now” at the top right to fill the overview.
+fr: Aucune donnée du jeu chargée. Cliquez sur « Actualiser » en haut à droite pour remplir la vue d'ensemble.
+
+de: Welt- & Kartendaten
+en: World & map data
+fr: Données du monde et de la carte
+
+de: Jahreszeit
+en: Season
+fr: Saison
+
+de: Gesamtbevölkerung
+en: Total population
+fr: Population totale
+
+de: Stadtkassen gesamt
+en: Town coffers in total
+fr: Caisses des villes au total
+
+de: Städte auf der Karte
+en: Towns on the map
+fr: Villes sur la carte
+
+de: Schiffe gesamt
+en: Ships in total
+fr: Navires au total
+
+de: Händler gesamt
+en: Merchants in total
+fr: Marchands au total
+
+de: Spielerdaten
+en: Player data
+fr: Données du joueur
+
+de: Spielerdaten derzeit nicht verfügbar (Händlerliste nicht geladen oder Spieler-ID nicht gefunden).
+en: Player data currently not available (merchant list not loaded or player ID not found).
+fr: Données du joueur indisponibles (liste des marchands non chargée ou ID du joueur introuvable).
+
+de: Spieler
+en: Player
+fr: Joueur
+
+de: Kontostand
+en: Cash
+fr: Liquidités
+
+de: Heimatstadt
+en: Home town
+fr: Ville d'origine
+
+de: Eigene Schiffe
+en: Own ships
+fr: Vos navires
+
+de: Eigene Kontore
+en: Own trading offices
+fr: Vos comptoirs
+
+de: Eigene Betriebe
+en: Own businesses
+fr: Vos entreprises
+
+de: Kontore in
+en: Trading offices in
+fr: Comptoirs à
+
+de: Aushang
+en: Notice
+fr: Avis
+
+de: Preis je Einheit
+en: Price per unit
+fr: Prix à l'unité
+
+de: Preisgarantie: fester Preis bis zur genannten Menge. Lieferprämie: Der Gesamtbetrag wird erst gezahlt, wenn die ganze Menge geliefert ist.
+en: Price guarantee: fixed price up to the stated amount. Delivery bonus: the total is only paid once the full amount has been delivered.
+fr: Garantie de prix : prix fixe jusqu'à la quantité indiquée. Prime de livraison : le montant total n'est payé qu'une fois toute la quantité livrée.
+
+de: Kontore: Verwalter, Wachen und Mietlager
+en: Trading offices: administrators, guards and rented storage
+fr: Comptoirs : administrateurs, gardes et stockage loué
+
+de: Verwalter (Stufe)
+en: Administrator (level)
+fr: Administrateur (niveau)
+
+de: Lohn Vorwoche
+en: Wages last week
+fr: Salaire semaine dernière
+
+de: Lohn je Tag
+en: Wages per day
+fr: Salaire par jour
+
+de: Wachen
+en: Guards
+fr: Gardes
+
+de: Kosten je Tag
+en: Cost per day
+fr: Coût par jour
+
+de: Mietlager (Last)
+en: Rented storage (loads)
+fr: Stockage loué (boisseaux)
+
+de: Bevölkerung der Hanse (gesamt)
+en: Population of the Hanse (total)
+fr: Population de la Hanse (total)
+
+de: Betriebstyp
+en: Type of business
+fr: Type d'entreprise
+
+de: Eigene Betriebe je Stadt und Typ
+en: Own businesses by town and type
+fr: Vos entreprises par ville et type
+
+de: Summen nach Betriebstyp
+en: Totals by type of business
+fr: Totaux par type d'entreprise
+
+de: Plätze
+en: Capacity
+fr: Places
+
+de: Autorouten
+en: Automatic trade routes
+fr: Routes du commerce automatique
+
+de: Schiff
+en: Ship
+fr: Navire
+
+de: Reparatur in
+en: Repair in
+fr: Réparation à
+
+de: Nr.
+en: No.
+fr: N°
+
+de: Halt
+en: Stop
+fr: Escale
+
+de: Anweisungen
+en: Instructions
+fr: Instructions
+
+de: Diesen Halt steuert das Schiff gerade an.
+en: The ship is currently heading for this stop.
+fr: Le navire se dirige vers cette escale.
+
+de: Namen
+en: Names
+fr: Noms
+
+de: Beladen
+en: Loaded
+fr: Chargé
+
+de: Suche
+en: Search
+fr: Recherche
+
+de: Gäste anzeigen:
+en: Show guests:
+fr: Afficher les clients :
+
+de: Nur angehakte Gastarten stehen in der Liste; ohne Häkchen alle. Bei mehreren hat jede Art ihre eigene Farbe.
+en: Only ticked guest types are listed; with none ticked, all are. With several, each type has its own colour.
+fr: Seuls les types de clients cochés figurent dans la liste ; sans coche, tous. S'il y en a plusieurs, chaque type a sa couleur.
+
+de: Alle Piraten anzeigen
+en: Show all pirates
+fr: Afficher tous les pirates
+
+de: Zeigt jedes Piratenschiff mit bekannter Position auf der Karte, zusätzlich zu den angehakten Schiffen.
+en: Shows every pirate ship with a known position on the map, in addition to the ticked ships.
+fr: Affiche sur la carte chaque navire pirate dont la position est connue, en plus des navires cochés.
+
+de: \sAlle Piraten eingeblendet: {0}.
+en: \sAll pirates shown: {0}.
+fr: \sTous les pirates affichés : {0}.
+
+de: Was ein Händler genau anbietet, würfelt das Spiel erst beim Ansprechen. Das lässt sich nicht vorab lesen.
+en: What a merchant offers exactly is only decided by the game when you speak to him. It cannot be read in advance.
+fr: Ce qu'un marchand propose exactement n'est tiré au sort par le jeu qu'au moment de lui parler. On ne peut pas le lire à l'avance.
+
+de: Handelsmenge
+en: Amount to trade
+fr: Quantité à échanger
+
+de: Menge (Last bzw. Fass)
+en: Amount (loads or barrels)
+fr: Quantité (boisseaux ou tonneaux)
+
+de: Gesamtpreis, wenn du die ganze Menge auf einmal handelst.
+en: Total price if you trade the whole amount at once.
+fr: Prix total si vous échangez toute la quantité en une fois.
+
+de: Rang des Schuldners
+en: Rank of the debtor
+fr: Rang du débiteur
+
+de: Rückzahlungsbetrag laut Spiel
+en: Repayment shown by the game
+fr: Remboursement selon le jeu
+
+de: Trage den Rückzahlungsbetrag ein, den das Spiel vor dem Bestätigen anzeigt. Er enthält die Zinsen: Ein höherer Zins erhöht das Risiko nur über diesen Betrag. Bis zur sicheren Rückzahlung spielt der Zins keine Rolle.
+en: Enter the repayment the game shows before you confirm. It includes the interest: higher interest only raises the risk through this amount. Up to the safe repayment, the interest does not matter.
+fr: Saisissez le remboursement que le jeu affiche avant la confirmation. Il comprend les intérêts : un intérêt plus élevé n'augmente le risque que par ce montant. Jusqu'au remboursement sûr, l'intérêt ne joue aucun rôle.
+
+de: Fest ausrichten
+en: Hold a celebration
+fr: Organiser une fête
+
+de: Die Spielleute bezahlst du beim Ausrichten, die Waren holt das Fest am Festtag aus deinem Kontor. Lagert dort diese Menge, reicht es für alle Gäste. Grundlage sind Einwohner und Ansehen von heute. Der Festtag liegt 10 bis 30 Tage nach dem Ausrichten; das Spiel nennt ihn vorher. Das Ansehen gilt nur in dieser Stadt; davon verblasst jeden Tag ein Hundertstel, nach gut zwei Monaten also die Hälfte. Für das Ansehen reicht je Ware schon die halbe Menge.
+en: You pay the musicians when arranging the celebration; the goods are taken from your trading office on the day. If this amount is in stock, it is enough for all guests. It is based on today's inhabitants and reputation. The celebration takes place 10 to 30 days after you arrange it; the game tells you the date beforehand. The reputation counts only in this town; one hundredth of it fades each day, so half is gone after a good two months. For the reputation, half the amount of each kind of goods is enough.
+fr: Vous payez les musiciens en organisant la fête ; les marchandises sont prises dans votre comptoir le jour même. Si cette quantité y est stockée, elle suffit pour tous les invités. Le calcul se fonde sur les habitants et le prestige d'aujourd'hui. La fête a lieu 10 à 30 jours après ; le jeu annonce la date. Le prestige ne vaut que dans cette ville ; il s'en efface un centième par jour, donc la moitié après un peu plus de deux mois. Pour le prestige, la moitié de la quantité de chaque marchandise suffit.
+
+de: Bestechung im Badhaus
+en: Bribes in the bath house
+fr: Pots-de-vin aux bains publics
+
+de: Schon bestochen
+en: Already bribed
+fr: Déjà acheté
+
+de: ja, der Preis verdoppelt sich
+en: yes, the price doubles
+fr: oui, le prix double
+
+de: Zwischen den ersten beiden Beträgen entscheidet der Zufall.
+en: Between the first two amounts, chance decides.
+fr: Entre les deux premiers montants, c'est le hasard qui décide.
+
+de: Städte und Routen
+en: Towns and routes
+fr: Villes et routes
+
+de: Rückfracht
+en: Return cargo
+fr: Cargaison de retour
+
+de: Lieferungen
+en: Deliveries
+fr: Livraisons
+
+de: Routen zwischen den Lagern
+en: Routes between the warehouses
+fr: Routes entre les entrepôts
+
+de: Waren der Stadt
+en: Goods of the town
+fr: Marchandises de la ville
+
+de: Betriebe der Stadt
+en: Businesses of the town
+fr: Entreprises de la ville
+
+de: Anweisungen an den Verwalter
+en: Instructions to the administrator
+fr: Instructions à l'administrateur
+
+de: Armenspeisung
+en: Feeding the poor
+fr: Nourrir les pauvres
+
+de: Anträge im Stadtrat
+en: Motions in the town council
+fr: Motions au conseil
+
+de: Gäste der Stadt
+en: Guests of the town
+fr: Clients de la ville
+
+de: Hinweise
+en: Things to do
+fr: Points à traiter
+
+de: Aufträge der Hanse
+en: Missions of the Hanse
+fr: Missions de la Hanse
+
+de: Warenbilanz Überblick
+en: Goods balance summary
+fr: Résumé du bilan des marchandises
+
+de: Warenbilanz Einzelheiten
+en: Goods balance details
+fr: Détails du bilan des marchandises
+
+de: Laufende Kredite
+en: Current loans
+fr: Prêts en cours
+
+de: Kredit aufnehmen
+en: Take out a loan
+fr: Emprunter
+
+de: Kredit vergeben
+en: Grant a loan
+fr: Prêter
+
+de: Anteilshandel
+en: Trading shares
+fr: Commerce d'actions
+
+de: Spieldaten
+en: Game data
+fr: Données du jeu
+
+de: Schiffe des Händlers
+en: The merchant's ships
+fr: Navires du marchand
+
+de: Betriebe des Händlers
+en: The merchant's businesses
+fr: Entreprises du marchand
+
+de: Aushänge im Rathaus
+en: Notices in the town hall
+fr: Avis à l'hôtel de ville
+
+de: Betriebe je Stadt
+en: Businesses per town
+fr: Entreprises par ville
+
+de: Betriebe zusammengefasst
+en: Businesses summarised
+fr: Résumé des entreprises
+
+de: Halte der Route
+en: Stops of the route
+fr: Escales de la route
+
+de: Gesamt-Tabellenexport
+en: Export of all tables
+fr: Exportation de tous les tableaux
+
+de: Export fehlgeschlagen
+en: Export failed
+fr: Échec de l'exportation
+
+de: Export-Ordner auswählen
+en: Choose export folder
+fr: Choisir le dossier d'exportation
+
+de: Routen-Ordner auswählen
+en: Choose route folder
+fr: Choisir le dossier des routes
+
+de: Routenexport fehlgeschlagen
+en: Route export failed
+fr: Échec de l'exportation des routes
+
+de: Markiere zuerst ein oder mehrere Schiffe in der Liste.
+en: First mark one or more ships in the list.
+fr: Sélectionnez d'abord un ou plusieurs navires dans la liste.
+
+de: Schiffe auf der Karte
+en: Ships on the map
+fr: Navires sur la carte
+
+de: Gesamtexport wurde erstellt:\n{0}
+en: The full export was created:\n{0}
+fr: L'exportation complète a été créée :\n{0}
+
+de: Der Gesamt-Tabellenexport konnte nicht erstellt werden:\n{0}
+en: The tables could not be exported:\n{0}
+fr: Les tableaux n'ont pas pu être exportés :\n{0}
+
+de: Städte-Daten wurden exportiert nach:\n{0}
+en: The town data was exported to:\n{0}
+fr: Les données des villes ont été exportées vers :\n{0}
+
+de: Die Städte-Daten konnten nicht exportiert werden:\n{0}
+en: The town data could not be exported:\n{0}
+fr: Les données des villes n'ont pas pu être exportées :\n{0}
+
+de: Schiffsliste wurde exportiert nach:\n{0}
+en: The ship list was exported to:\n{0}
+fr: La liste des navires a été exportée vers :\n{0}
+
+de: Die Schiffsliste konnte nicht exportiert werden:\n{0}
+en: The ship list could not be exported:\n{0}
+fr: La liste des navires n'a pas pu être exportée :\n{0}
+
+de: Die Routen konnten nicht exportiert werden:\n{0}
+en: The routes could not be exported:\n{0}
+fr: Les routes n'ont pas pu être exportées :\n{0}
+
+de: Betriebstypen
+en: Types of business
+fr: Types d'entreprise
+
+de: Ware {0} kommt in {1} mehrfach vor.
+en: Goods {0} occur more than once in {1}.
+fr: La marchandise {0} figure plusieurs fois dans {1}.
+
+de: Betrieb {0} kommt in {1} mehrfach vor.
+en: Business {0} occurs more than once in {1}.
+fr: L'entreprise {0} figure plusieurs fois dans {1}.
+
+de: Ungültige Mindestanzahl in {0}: '{1}'.
+en: Invalid minimum number in {0}: '{1}'.
+fr: Nombre minimal non valide dans {0} : '{1}'.
+
+de: In {0} fehlen Anzahlfaktor-Stufen.
+en: {0} lacks steps of the number factor.
+fr: Il manque des paliers du facteur de nombre dans {0}.
+
+de: In {0} fehlen Effizienzfaktoren.
+en: {0} lacks efficiency factors.
+fr: Il manque des facteurs d'efficacité dans {0}.
+
+de: In {0} fehlt die Spalte '{1}'.
+en: {0} lacks the column '{1}'.
+fr: Il manque la colonne '{1}' dans {0}.
+
+de: Ware {0} kommt in {1} mehrfach als Spalte vor.
+en: Goods {0} occur more than once as a column in {1}.
+fr: La marchandise {0} figure plusieurs fois comme colonne dans {1}.
+
+de: Unbekannte/r {0} '{1}' in {2}.
+en: Unknown {0} '{1}' in {2}.
+fr: {0} inconnu '{1}' dans {2}.
+
+de: {0} in {1} sind unvollständig oder enthalten Duplikate.
+en: {0} in {1} are incomplete or contain duplicates.
+fr: {0} dans {1} : données incomplètes ou en double.
+
+de: Ungültiger Zahlenwert '{0}' in {1}.
+en: Invalid number '{0}' in {1}.
+fr: Nombre non valide '{0}' dans {1}.
+
+de: Nach einem in Anführungszeichen gesetzten Feld folgt unerwarteter Text.
+en: Unexpected text after a quoted field.
+fr: Texte inattendu après un champ entre guillemets.
+
+de: Ein Tabellenfeld enthält ein nicht geschlossenes Anführungszeichen.
+en: A table field contains an unclosed quotation mark.
+fr: Un champ du tableau contient un guillemet non fermé.
+
+de: Die Tabelle {0} ist leer.
+en: The table {0} is empty.
+fr: Le tableau {0} est vide.
+
+de: Die Tabelle {0} enthält leere Spaltenüberschriften.
+en: The table {0} contains empty column headers.
+fr: Le tableau {0} contient des en-têtes de colonne vides.
+
+de: Die Tabelle {0} enthält doppelte Spaltenüberschriften.
+en: The table {0} contains duplicate column headers.
+fr: Le tableau {0} contient des en-têtes de colonne en double.
+
+de: Zeile {0} in {1} enthält {2} Felder; erwartet wurden {3}.
+en: Row {0} in {1} contains {2} fields; {3} were expected.
+fr: La ligne {0} de {1} contient {2} champs ; {3} étaient attendus.
+
+de: Die Distanzspalten müssen Fahrzeiten für einen Kraier/Crayer bei 0% Beladung enthalten.
+en: The distance columns must contain travel times for a Crayer at 0% load.
+fr: Les colonnes de distance doivent contenir les durées pour un Crayer chargé à 0%.
+
+de: Die Stadt-IDs in der Kopfzeile sind nicht eindeutig.
+en: The town IDs in the header are not unique.
+fr: Les ID de ville de l'en-tête ne sont pas uniques.
+
+de: Die Stadt-IDs der Zeilen und Spalten stimmen nicht überein.
+en: The town IDs of rows and columns do not match.
+fr: Les ID de ville des lignes et des colonnes ne correspondent pas.
+
+de: Die Distanzdatei muss {0} Stadtzeilen enthalten; gefunden wurden {1}.
+en: The distance file must contain {0} town rows; {1} were found.
+fr: Le fichier des distances doit contenir {0} lignes de ville ; {1} ont été trouvées.
+
+de: Die Distanzdatei muss {0} Zielstadtspalten enthalten.
+en: The distance file must contain {0} destination columns.
+fr: Le fichier des distances doit contenir {0} colonnes de destination.
+
+de: Die Stadt-ID {0} kommt in der Distanzmatrix mehrfach vor.
+en: Town ID {0} occurs more than once in the distance matrix.
+fr: L'ID de ville {0} figure plusieurs fois dans la matrice des distances.
+
+de: Ungültiger Distanzwert in Zeile {0}, Spalte {1}.
+en: Invalid distance in row {0}, column {1}.
+fr: Distance non valide à la ligne {0}, colonne {1}.
+
+de: Die Entfernung einer Stadt zu sich selbst muss 0 sein (Stadt-ID {0}).
+en: The distance of a town to itself must be 0 (town ID {0}).
+fr: La distance d'une ville à elle-même doit être 0 (ID de ville {0}).
+
+de: Die Distanzen zwischen Stadt {0} und {1} sind nicht symmetrisch.
+en: The distances between towns {0} and {1} are not symmetrical.
+fr: Les distances entre les villes {0} et {1} ne sont pas symétriques.
+
+de: Ungültige Zielstadt-Spalte in {0}: '{1}'.
+en: Invalid destination column in {0}: '{1}'.
+fr: Colonne de destination non valide dans {0} : '{1}'.
+
+de: Ungültige Stadt-ID in {0}: '{1}'.
+en: Invalid town ID in {0}: '{1}'.
+fr: ID de ville non valide dans {0} : '{1}'.
+
+de: Manuelle Aktualisierung · Daten werden nur auf Knopfdruck gelesen
+en: Manual refresh · data is only read when you press the button
+fr: Actualisation manuelle · les données ne sont lues que sur demande
+
+de: Live-Aktualisierung aktiviert
+en: Live refresh enabled
+fr: Actualisation en direct activée
+
+de: Live-Aktualisierung pausiert · manuelle Aktualisierung
+en: Live refresh paused · manual refresh
+fr: Actualisation en direct suspendue · actualisation manuelle
+
+de: [i] Manuelle GameWorld-Adresse zurückgesetzt; wechsle zur automatischen Erkennung.
+en: [i] Manual GameWorld address reset; switching to automatic detection.
+fr: [i] Adresse GameWorld manuelle effacée ; passage à la détection automatique.
+
+de: [i] Spielprozess wurde beendet oder getrennt; suche erneut...
+en: [i] The game process has ended or was disconnected; searching again...
+fr: [i] Le processus du jeu est terminé ou déconnecté ; nouvelle recherche...
+
+de: [ ] Kein unterstützter Spielprozess gefunden.
+en: [ ] No supported game process found.
+fr: [ ] Aucun processus de jeu pris en charge trouvé.
+
+de: Kein unterstützter Spielprozess gefunden (oder Zugriff nicht möglich)
+en: No supported game found (or no access)
+fr: Aucun jeu pris en charge trouvé (ou accès impossible)
+
+de: Spiel verbunden · warte auf einen unterstützten, geladenen Spielstand
+en: Game connected · waiting for a supported, loaded game
+fr: Jeu connecté · en attente d'une partie chargée prise en charge
+
+de: [i] Spielprozess wurde während des Lesens beendet.
+en: [i] The game process ended while being read.
+fr: [i] Le processus du jeu s'est terminé pendant la lecture.
+
+de: Spiel verbunden · GameWorld-Daten derzeit nicht verfügbar
+en: Game connected · GameWorld data currently not available
+fr: Jeu connecté · données GameWorld indisponibles
+
+de: [ ] Stadtdaten konnten nicht gelesen werden (Spielstand geladen?).
+en: [ ] Town data could not be read (is a game loaded?).
+fr: [ ] Les données des villes n'ont pas pu être lues (partie chargée ?).
+
+de: Spiel verbunden · Stadtdaten derzeit nicht verfügbar
+en: Game connected · town data currently not available
+fr: Jeu connecté · données des villes indisponibles
+
+de: [i] Manuelle GameWorld-Adresse gesetzt: 0x{0:X8}
+en: [i] Manual GameWorld address set: 0x{0:X8}
+fr: [i] Adresse GameWorld manuelle définie : 0x{0:X8}
+
+de: Fehler beim Lesen: {0}
+en: Error while reading: {0}
+fr: Erreur de lecture : {0}
+
+de: [!] Fehler beim Lesen: {0}
+en: [!] Error while reading: {0}
+fr: [!] Erreur de lecture : {0}
+
+de: [+] Spielprozess verbunden: {0} (PID {1}),\s
+en: [+] Game process connected: {0} (PID {1}),\s
+fr: [+] Processus du jeu connecté : {0} (PID {1}),\s
+
+de: Modul-Basis: 0x{0:X8}
+en: Module base: 0x{0:X8}
+fr: Base du module : 0x{0:X8}
+
+de: [i] Verwende manuelle GameWorld-Adresse: 0x{0:X8}
+en: [i] Using manual GameWorld address: 0x{0:X8}
+fr: [i] Utilisation de l'adresse GameWorld manuelle : 0x{0:X8}
+
+de: [ ] GameWorld bei 0x{0:X8} noch nicht initialisiert oder ungültig (z. B. Hauptmenü / Laden).
+en: [ ] GameWorld at 0x{0:X8} not yet initialised or invalid (e.g. main menu / loading).
+fr: [ ] GameWorld à 0x{0:X8} pas encore initialisé ou non valide (p. ex. menu principal / chargement).
+
+de: [✓] Spielwelt aktiv: {0:00}.{1:00}, Städte={2}, Kontorplätze={3},\s
+en: [✓] Game world active: {0:00}/{1:00}, towns={2}, office slots={3},\s
+fr: [✓] Monde du jeu actif : {0:00}/{1:00}, villes={2}, places de comptoir={3},\s
+
+de: Städte-Basis=0x{0:X8}
+en: Towns base=0x{0:X8}
+fr: Base des villes=0x{0:X8}
+
+de: Verbunden · {0} · {1} (PID {2})
+en: Connected · {0} · {1} (PID {2})
+fr: Connecté · {0} · {1} (PID {2})
+
+de: Die Verlaufsdatei ist beschädigt oder stammt von einer anderen Fassung.
+en: The history file is damaged or comes from another version.
+fr: Le fichier d'évolution est endommagé ou provient d'une autre version.
+
+de: Der Verlauf konnte nicht gespeichert werden: {0}
+en: The history could not be saved: {0}
+fr: L'évolution n'a pas pu être enregistrée : {0}
+
+de: Der Spielmonat muss zwischen 1 und 12 liegen.
+en: The game month must be between 1 and 12.
+fr: Le mois du jeu doit être compris entre 1 et 12.
+
+de: Der Spieltag muss zwischen 1 und 31 liegen.
+en: The game day must be between 1 and 31.
+fr: Le jour du jeu doit être compris entre 1 et 31.
+
+de: Es gibt keine Routen für den Export.
+en: There are no routes to export.
+fr: Il n'y a pas de routes à exporter.
+
+de: Der Routenname „{0}“ ist ungültig.
+en: The route name “{0}” is invalid.
+fr: Le nom de route « {0} » n'est pas valide.
+
+de: Für {0} fehlen berechnete Warenmengen.
+en: {0} lacks calculated amounts of goods.
+fr: Il manque des quantités calculées pour {0}.
+
+de: Für {0} ist ein ungültiger Stadtindex vorhanden.
+en: {0} contains an invalid town index.
+fr: {0} contient un indice de ville non valide.
+
+de: Für {0} dürfen Start- und Zielstadt nicht identisch sein.
+en: Start and destination of {0} must not be the same.
+fr: Le départ et la destination de {0} ne doivent pas être identiques.
+
+de: Die berechnete Menge für Ware {0} ist negativ.
+en: The calculated amount for goods {0} is negative.
+fr: La quantité calculée pour la marchandise {0} est négative.
+
+de: Für die Stadt „{0}“ ist keine Routenabkürzung verfügbar.
+en: There is no route abbreviation for the town “{0}”.
+fr: Il n'y a pas d'abréviation de route pour la ville « {0} ».
+
+de: Welt
+en: World
+fr: Monde
+
+de: Bevölkerung
+en: Population
+fr: Population
+
+de: Politik
+en: Politics
+fr: Politique
+
+de: Aushang in
+en: Notice in
+fr: Avis à
+
+de: Verwalter: Lohn Vorwoche
+en: Administrator: wages last week
+fr: Administrateur : salaire semaine dernière
+
+de: Verwalter: Lohn je Tag
+en: Administrator: wages per day
+fr: Administrateur : salaire par jour
+
+de: Wachen: Kosten je Tag
+en: Guards: cost per day
+fr: Gardes : coût par jour
+
+de: Gemieteter Lagerraum (Last = Goldstücke je Tag)
+en: Rented storage (loads = gold pieces per day)
+fr: Stockage loué (boisseaux = pièces d'or par jour)
+
+de: Dringend
+en: Urgent
+fr: Urgent
+
+de: Hanseauftrag
+en: Hanse mission
+fr: Mission de la Hanse
+
+de: Produktion je Woche
+en: Production per week
+fr: Production par semaine
+
+de: Bürger je Woche
+en: Citizens per week
+fr: Citoyens par semaine
+
+de: Betriebe je Woche
+en: Businesses per week
+fr: Entreprises par semaine
+
+de: Mauerbau je Woche
+en: Wall construction per week
+fr: Remparts par semaine
+
+de: Bilanz je Woche
+en: Balance per week
+fr: Bilan par semaine
+
+de: Bilanz im Jahresmittel
+en: Balance, annual average
+fr: Bilan en moyenne annuelle
+
+de: Vorrat reicht (Wochen)
+en: Stock lasts (weeks)
+fr: Le stock suffit (semaines)
+
+de: Importe von außerhalb der Hanse
+en: Imports from outside the Hanse
+fr: Importations de l'extérieur de la Hanse
+
+de: Kredit
+en: Loan
+fr: Prêt
+
+de: Aufnehmbar bei
+en: Available from
+fr: Disponible auprès de
+
+de: Vergebbar an
+en: Can be granted to
+fr: Peut être accordé à
+
+de: Zins je Woche (%)
+en: Interest per week (%)
+fr: Intérêt par semaine (%)
+
+de: Ausfallrisiko (%)
+en: Default risk (%)
+fr: Risque de défaut (%)
+
+de: Anteil (%)
+en: Share (%)
+fr: Part (%)
+
+de: Kennzahl / Ware
+en: Figure / goods
+fr: Indicateur / marchandise
+
+de: Stadt-ID
+en: Town ID
+fr: ID ville
+
+de: Einwohner gesamt
+en: Total inhabitants
+fr: Habitants au total
+
+de: Zufriedenheit Reiche
+en: Satisfaction rich
+fr: Satisfaction des riches
+
+de: Zufriedenheit Wohlhabende
+en: Satisfaction wealthy
+fr: Satisfaction des fortunés
+
+de: Zufriedenheit Arme
+en: Satisfaction poor
+fr: Satisfaction des pauvres
+
+de: Produktion/Woche
+en: Production/week
+fr: Production/semaine
+
+de: davon stadteigen
+en: of which town
+fr: dont ville
+
+de: davon eigene Betriebe
+en: of which own businesses
+fr: dont vos entreprises
+
+de: davon Gegner
+en: of which rivals
+fr: dont rivaux
+
+de: Verbrauch/Woche
+en: Consumption/week
+fr: Consommation/semaine
+
+de: davon Bürger
+en: of which citizens
+fr: dont citoyens
+
+de: davon stadteigene Betriebe
+en: of which town businesses
+fr: dont entreprises de la ville
+
+de: davon Betriebe der Gegner
+en: of which rivals' businesses
+fr: dont entreprises des rivaux
+
+de: Schwund/Tag
+en: Loss/day
+fr: Pertes/jour
+
+de: Waffenschmied:\s
+en: Weaponsmith:\s
+fr: Armurier :\s
+
+de: Werft\s
+en: Shipyard\s
+fr: Chantier naval\s
+
+de: Alle Betriebe:\s
+en: All businesses:\s
+fr: Toutes les entreprises :\s
+
+de: Stadtdaten
+en: Town data
+fr: Données des villes
+
+de: Nächster Halt
+en: Next stop
+fr: Prochaine escale
+
+de: Preisgrenze
+en: Price limit
+fr: Limite de prix
+
+de: Routen
+en: Routes
+fr: Routes
+
+de: Schiffe (Anzahl)
+en: Ships (number)
+fr: Navires (nombre)
+
+de: Rolle
+en: Role
+fr: Rôle
+
+de: Kinder (Anzahl)
+en: Children (number)
+fr: Enfants (nombre)
+
+de: Kinder
+en: Children
+fr: Enfants
+
+de: Kontore (Anzahl)
+en: Trading offices (number)
+fr: Comptoirs (nombre)
+
+de: Betriebe (Anzahl)
+en: Businesses (number)
+fr: Entreprises (nombre)
+
+de: Betriebe (Art × Anzahl in Stadt)
+en: Businesses (type × number in town)
+fr: Entreprises (type × nombre à ville)
+
+de: Betriebsdaten-Fehler
+en: Business data errors
+fr: Erreurs des données d'entreprise
+
+de: Rang, Ansehen und Firmenwert
+en: Rank, reputation and company value
+fr: Rang, prestige et valeur de la société
+
+de: Zustand (%)
+en: Condition (%)
+fr: État (%)
+
+de: Städte & Routen-Einstellungen
+en: Towns & route settings
+fr: Villes et réglages des routes
+
+de: Ja
+en: Yes
+fr: Oui
+
+de: Nein
+en: No
+fr: Non
+
+de: Benötigte Lademengen (ohne Waffen, ohne selbst-/unzugeordnete Städte)
+en: Required cargo (without weapons and towns that are unassigned or supply themselves)
+fr: Cargaisons nécessaires (sans armes ni villes non rattachées ou autonomes)
+
+de: Anweisungen an die Kontorverwalter
+en: Instructions to the administrators
+fr: Instructions aux administrateurs
+
+de: Vollversorgung je Woche im Jahresmittel, heute und nach allen empfohlenen Neubauten
+en: Full supply per week, annual average, today and after all recommended new buildings
+fr: Approvisionnement complet par semaine en moyenne annuelle, aujourd'hui et après toutes les constructions conseillées
+
+de: Zufuhr
+en: Incoming
+fr: Entrées
+
+de: Abgabe
+en: Outgoing
+fr: Sorties
+
+de: Versorgt %
+en: Supplied %
+fr: Couvert %
+
+de: Bedarf danach
+en: Demand afterwards
+fr: Besoins ensuite
+
+de: Herstellung danach
+en: Production afterwards
+fr: Production ensuite
+
+de: Zufuhr danach
+en: Incoming afterwards
+fr: Entrées ensuite
+
+de: Abgabe danach
+en: Outgoing afterwards
+fr: Sorties ensuite
+
+de: Versorgt danach %
+en: Supplied afterwards %
+fr: Couvert ensuite %
+
+de: noch nicht gewählt
+en: not chosen yet
+fr: pas encore choisi
+
+de: Empfohlene Reihenfolge des Ausbaus
+en: Recommended building order
+fr: Ordre de construction conseillé
+
+de: Ausgleich der Regionen: Routen zwischen den Lagern
+en: Balancing the regions: routes between the warehouses
+fr: Équilibre des régions : routes entre les entrepôts
+
+de: Ausgleich der Regionen: Waren nach Route
+en: Balancing the regions: goods by route
+fr: Équilibre des régions : marchandises par route
+
+de: Alle Lieferungen je Umlauf
+en: All deliveries per round trip
+fr: Toutes les livraisons par rotation
+
+de: Feld
+en: Field
+fr: Champ
+
+de: Ziel: {0}
+en: Goal: {0}
+fr: Objectif : {0}
+
+de: Die Auslastung muss zwischen 0 und 100% liegen.
+en: The load factor must be between 0 and 100%.
+fr: Le chargement doit être compris entre 0 et 100%.
+
+de: Bilanz Frühling–Herbst
+en: Balance spring–autumn
+fr: Bilan printemps–automne
+
+de: Bilanz im Winter
+en: Balance in winter
+fr: Bilan en hiver
+
+de: Region {0}
+en: Region {0}
+fr: Région {0}
+
+de: Manuelle Aktualisierung
+en: Manual refresh
+fr: Actualisation manuelle
+
+de: Kein Spiel verbunden
+en: No game connected
+fr: Aucun jeu connecté
+
+de: Alle Betriebstypen
+en: All types of business
+fr: Tous les types d'entreprise
+
+de: Noch keine Betriebsdaten geladen. Klicke auf „Jetzt aktualisieren“.
+en: No business data loaded yet. Click “Refresh now”.
+fr: Aucune donnée d'entreprise chargée. Cliquez sur « Actualiser ».
+
+de: Noch keine Händlerdaten geladen. Klicke auf „Jetzt aktualisieren“.
+en: No merchant data loaded yet. Click “Refresh now”.
+fr: Aucune donnée de marchand chargée. Cliquez sur « Actualiser ».
+
+de: Übergeordnete Welt- und Spielerdaten aus dem laufenden Spiel.
+en: General world and player data from the running game.
+fr: Données générales du monde et du joueur, tirées du jeu en cours.
+
+de: Was gerade Aufmerksamkeit braucht: Mangel, Gefahren, Ausbau, Betriebe, Termine und Hanseaufträge.
+en: What needs attention right now: shortages, dangers, development, businesses, events and Hanse missions.
+fr: Ce qui demande votre attention : pénuries, dangers, développement, entreprises, échéances et missions de la Hanse.
+
+de: Mangel und Überschuss jeder Ware in der ganzen Hanse und je Regionallager, dazu die Importe von außerhalb der Hanse.
+en: Shortage and surplus of all goods in the whole Hanse and per regional warehouse, plus the imports from outside the Hanse.
+fr: Pénurie et excédent de chaque marchandise dans toute la Hanse et par entrepôt régional, avec les importations de l'extérieur.
+
+de: Lademengen, Fahrzeiten, Regionallager und Anweisungen an die Kontorverwalter, dazu was zur Vollversorgung noch fehlt.
+en: Cargo, travel times, regional warehouses and instructions to the administrators, plus what is still missing for full supply.
+fr: Cargaisons, durées, entrepôts régionaux et instructions aux administrateurs, et ce qui manque encore pour tout approvisionner.
+
+de: Eine Kennzahl für alle Städte nebeneinander: Waren, Preise, Bevölkerung, Betriebe, Politik, Ausbau und Werften.
+en: One figure for all towns side by side: goods, prices, population, businesses, politics, development and shipyards.
+fr: Un indicateur pour toutes les villes côte à côte : marchandises, prix, population, entreprises, politique, développement et chantiers navals.
+
+de: Bevölkerung, Waren, Betriebe, Politik, Ausbau, Werft und Kneipe einer Stadt.
+en: Population, goods, businesses, politics, development, shipyard and tavern of a town.
+fr: Population, marchandises, entreprises, politique, développement, chantier naval et taverne d'une ville.
+
+de: Entwicklung von Vermögen, Einwohnern, Waren und Preisen als Grafik und Tabelle.
+en: Development of assets, inhabitants, goods and prices as chart and table.
+fr: Évolution du patrimoine, des habitants, des marchandises et des prix en graphique et en tableau.
+
+de: Eigene Produktionsbetriebe und ihre Beschäftigten über alle Städte.
+en: Own production businesses and their employees in all towns.
+fr: Vos entreprises de production et leurs employés dans toutes les villes.
+
+de: Kontostand, Heimatstadt, Familie, Kontore, Schiffe und Betriebe aller Händler.
+en: Cash, home town, family, trading offices, ships and businesses of all merchants.
+fr: Liquidités, ville d'origine, famille, comptoirs, navires et entreprises de tous les marchands.
+
+de: Vergebene und aufgenommene Kredite, aktuelle Angebote der Kreditbüros und Handel mit Firmenanteilen.
+en: Loans granted and taken, current offers of the lenders and trading of company shares.
+fr: Prêts accordés et reçus, offres actuelles des prêteurs et commerce d'actions.
+
+de: Schiffe mit Ladung, Kapitän, Bewaffnung, Konvoi und Autoroute; ausgewählte Schiffe zeigt die Karte.
+en: Ships with cargo, captain, weapons, convoy and automatic trade; the map shows the selected ships.
+fr: Navires avec cargaison, capitaine, armement, convoi et commerce automatique ; la carte montre les navires choisis.
+
+de: Autorouten mit allen Halten und Ladeanweisungen sowie die Schiffe jedes Konvois.
+en: Automatic trade routes with all stops and loading instructions, and the ships of each convoy.
+fr: Routes du commerce automatique avec toutes les escales et instructions, ainsi que les navires de chaque convoi.
+
+de: Kneipen-Suche
+en: Tavern search
+fr: Recherche en taverne
+
+de: Personen und Aufträge in den Kneipen aller Städte.
+en: People and missions in the taverns of all towns.
+fr: Personnes et missions dans les tavernes de toutes les villes.
+
+de: Rechner
+en: Calculators
+fr: Calculs
+
+de: Handelsmengen, Kredite, Feste und Bestechungen. Kreditrisiko und Bestechung sind noch nicht mit der Spielanzeige abgeglichen.
+en: Amounts to trade, loans, celebrations and bribes. Loan risk and bribes have not yet been compared with the game's display.
+fr: Quantités à échanger, prêts, fêtes et pots-de-vin. Le risque des prêts et les pots-de-vin n'ont pas encore été comparés à l'affichage du jeu.
+
+de: Sämtliche Datensätze des Spiels, Angabe für Angabe beschrieben, und die Speicheradressen.
+en: All records of the game, described field by field, and the memory addresses.
+fr: Tous les enregistrements du jeu, décrits donnée par donnée, et les adresses mémoire.
+
+de: Einstellungen
+en: Settings
+fr: Paramètres
+
+de: Aktualisierungsverhalten und Anwendungseinstellungen.
+en: Refreshing and application settings.
+fr: Actualisation et réglages de l'application.
+
+de: Über P3Tool
+en: About P3Tool
+fr: À propos de P3Tool
+
+de: Versionsnummer, Credits und Copyright.
+en: Version number, credits and copyright.
+fr: Numéro de version, crédits et copyright.
+
+de: Warenbestand (Vorrat)
+en: Stock of goods
+fr: Stock de marchandises
+
+de: Kaufpreis je Einheit
+en: Buying price per unit
+fr: Prix d'achat à l'unité
+
+de: Verkaufspreis je Einheit
+en: Selling price per unit
+fr: Prix de vente à l'unité
+
+de: Mangel und Überschuss
+en: Shortage and surplus
+fr: Pénurie et excédent
+
+de: Produktion / Woche: gesamt
+en: Production / week: total
+fr: Production / semaine : total
+
+de: Produktion / Woche: stadteigene Betriebe
+en: Production / week: town businesses
+fr: Production / semaine : entreprises de la ville
+
+de: Produktion / Woche: eigene Betriebe
+en: Production / week: own businesses
+fr: Production / semaine : vos entreprises
+
+de: Produktion / Woche: gegnerische Betriebe
+en: Production / week: rivals' businesses
+fr: Production / semaine : entreprises des rivaux
+
+de: Verbrauch / Woche: gesamt
+en: Consumption / week: total
+fr: Consommation / semaine : total
+
+de: Verbrauch / Woche: Bürger
+en: Consumption / week: citizens
+fr: Consommation / semaine : citoyens
+
+de: Verbrauch / Woche: stadteigene Betriebe
+en: Consumption / week: town businesses
+fr: Consommation / semaine : entreprises de la ville
+
+de: Verbrauch / Woche: eigene Betriebe
+en: Consumption / week: own businesses
+fr: Consommation / semaine : vos entreprises
+
+de: Verbrauch / Woche: gegnerische Betriebe
+en: Consumption / week: rivals' businesses
+fr: Consommation / semaine : entreprises des rivaux
+
+de: Bilanz / Woche (Produktion − Verbrauch)
+en: Balance / week (production − consumption)
+fr: Bilan / semaine (production − consommation)
+
+de: Effizienz (+ / −)
+en: Efficiency (+ / −)
+fr: Efficacité (+ / −)
+
+de: Waffen beim Waffenschmied
+en: Weapons at the weaponsmith
+fr: Armes chez l'armurier
+
+de: Stadtkassen
+en: Town coffers
+fr: Caisses des villes
+
+de: Bürgerzufriedenheit
+en: Citizens' satisfaction
+fr: Satisfaction des citoyens
+
+de: Alle Betriebe
+en: All businesses
+fr: Toutes les entreprises
+
+de: Häuser-Auslastung
+en: Occupancy of houses
+fr: Occupation des maisons
+
+de: Politik, Steuern und Ansehen
+en: Politics, taxes and reputation
+fr: Politique, taxes et prestige
+
+de: Stadtausbau
+en: Town development
+fr: Développement des villes
+
+de: Werften
+en: Shipyards
+fr: Chantiers navals
+
+de: Automatisch (wie das Spiel)
+en: Automatic (same as the game)
+fr: Automatique (comme le jeu)
+
+de: Modus: Automatische Erkennung
+en: Mode: automatic detection
+fr: Mode : détection automatique
+
+de: Schiffstyp
+en: Type of ship
+fr: Type de navire
+
+de: Waffe
+en: Weapon
+fr: Arme
+
+de: Aktueller Marktplatz-Lagerbestand je Ware und Stadt.
+en: Current market stock by goods and town.
+fr: Stock actuel du marché par marchandise et par ville.
+
+de: Kaufpreis je Last bzw. Fass; grün = günstig (höchstens 90% des Grundpreises), rot = Mangel (ab 140% oder kein Vorrat).
+en: Buying price per load or barrel; green = cheap (at most 90% of the base price), red = shortage (from 140% or no stock).
+fr: Prix d'achat par boisseau ou tonneau ; vert = avantageux (90% du prix de base au plus), rouge = pénurie (dès 140% ou sans stock).
+
+de: Verkaufspreis je Last bzw. Fass; rot = Mangel in der Stadt (sie zahlt mindestens 140% des Grundpreises), grün = Überschuss (höchstens 90%).
+en: Selling price per load or barrel; red = shortage in the town (it pays at least 140% of the base price), green = surplus (at most 90%).
+fr: Prix de vente par boisseau ou tonneau ; rouge = pénurie dans la ville (elle paie au moins 140% du prix de base), vert = excédent (90% au plus).
+
+de: Geld in der Stadtkasse. Der Warenmarkt hängt nicht davon ab, wohl aber Sold, Mauerbau und Auslieger.
+en: Money in the town coffers. The goods market does not depend on it, but pay, wall construction and outriggers do.
+fr: Argent dans les caisses de la ville. Le marché n'en dépend pas, mais la solde, les remparts et les navires loués en dépendent.
+
+de: Wöchentliche Produktion aller Betriebe und tägliche Importe von außerhalb der Hanse; leer = die Ware kann dort nicht hergestellt werden.
+en: Weekly production of all businesses and daily imports from outside the Hanse; empty = the goods cannot be produced there.
+fr: Production hebdomadaire de toutes les entreprises et importations quotidiennes ; vide = la marchandise ne peut pas y être produite.
+
+de: Wöchentliche Produktion nur dieser Betriebe; leer = die Ware kann dort nicht hergestellt werden.
+en: Weekly production of these businesses only; empty = the goods cannot be produced there.
+fr: Production hebdomadaire de ces seules entreprises ; vide = la marchandise ne peut pas y être produite.
+
+de: Wöchentlicher Verbrauch der Bürger und aller Betriebe zusammen.
+en: Weekly consumption of the citizens and all businesses together.
+fr: Consommation hebdomadaire des citoyens et de toutes les entreprises.
+
+de: Wöchentlicher Verbrauch nur dieses Verursachers.
+en: Weekly consumption of this group only.
+fr: Consommation hebdomadaire de ce seul groupe.
+
+de: Produktion minus Verbrauch je Woche; grün = die Stadt hat übrig, rot = sie muss versorgt werden.
+en: Production minus consumption per week; green = the town has some to spare, red = it needs supplies.
+fr: Production moins consommation par semaine ; vert = la ville a des excédents, rouge = elle doit être approvisionnée.
+
+de: Vorrat des Waffenschmieds (noch nicht mit der Spielanzeige abgeglichen).
+en: Stock of the weaponsmith (not yet compared with the game's display).
+fr: Stock de l'armurier (pas encore comparé à l'affichage du jeu).
+
+de: Grün = effizient (100%), gelb = ineffizient (75%), leer = dort nicht herstellbar.
+en: Green = efficient (100%), yellow = inefficient (75%), empty = cannot be produced there.
+fr: Vert = efficace (100%), jaune = inefficace (75%), vide = ne peut pas y être produit.
+
+de: Bevölkerung (Reiche, Wohlhabende, Arme, Bettler, Gesamt) je Stadt.
+en: Population (rich, wealthy, poor, beggars, total) per town.
+fr: Population (riches, fortunés, pauvres, mendiants, total) par ville.
+
+de: Zufriedenheit der Reichen, Wohlhabenden und Armen je Stadt (für Bettler führt das Spiel keine).
+en: Satisfaction of the rich, wealthy and poor per town (the game keeps none for beggars).
+fr: Satisfaction des riches, des fortunés et des pauvres par ville (le jeu n'en tient pas pour les mendiants).
+
+de: Eigene Produktionsbetriebe je Stadt (berechnet aus Arbeitsplätzen ÷ 30 bzw. 15 für Ziegelei/Pechkocher).
+en: Own production businesses per town (calculated from jobs ÷ 30, or 15 for brickworks/pitchmakers).
+fr: Vos entreprises de production par ville (calculé : emplois ÷ 30, ou 15 pour briqueterie/fabricant de brai).
+
+de: Fertige Produktionsbetriebe aller Händler je Stadt.
+en: Finished production businesses of all merchants per town.
+fr: Entreprises de production achevées de tous les marchands par ville.
+
+de: Rot: Mangel = weniger als ein Wochenbedarf. Gelb: Preis hoch = die Stadt zahlt mehr als das 1,4-Fache. Grün: Überschuss = ein Teil verschwindet täglich.
+en: Red: shortage = less than one week's demand. Yellow: price high = the town pays more than 1.4 times the base price. Green: surplus = part of it disappears every day.
+fr: Rouge : pénurie = moins d'une semaine de besoins. Jaune : cher = la ville paie plus de 1,4 fois le prix de base. Vert : excédent = une partie disparaît chaque jour.
+
+de: Lage, Bürgermeister, Wahltermin, Badhaus, Auslieger, Steuern sowie dein Rang und Ansehen je Stadt.
+en: Situation, Lord Mayor, election date, bath house, outriggers, taxes and your rank and reputation per town.
+fr: Situation, maire, date d'élection, bains, navires loués, taxes, et votre rang et prestige par ville.
+
+de: Fertige öffentliche Gebäude, Straßen, Kirche und Stadtmauer mit Ausbaustufe; - = dort nicht möglich.
+en: Finished public buildings, roads, church and town wall with level; - = not possible there.
+fr: Bâtiments publics achevés, rues, église et remparts avec leur niveau ; - = impossible à cet endroit.
+
+de: Mögliche Qualitätsstufe (0 bis 3) je Schiffstyp; — = nicht baubar.
+en: Possible quality level (0 to 3) per type of ship; — = cannot be built.
+fr: Niveau de qualité possible (0 à 3) par type de navire ; — = non constructible.
+
+de: Verbunden
+en: Connected
+fr: Connecté
+
+de: Fehler
+en: Error
+fr: Erreur
+
+de: Aktualisiere Spieldaten
+en: Refreshing game data
+fr: Actualisation des données du jeu
+
+de: Bitte gib eine gültige 32-Bit-Hex-Adresse ein (z. B. 006DE4A0 oder 0x006DE4A0).
+en: Please enter a valid 32-bit hex address (e.g. 006DE4A0 or 0x006DE4A0).
+fr: Saisissez une adresse hexadécimale 32 bits valide (p. ex. 006DE4A0 ou 0x006DE4A0).
+
+de: unbekannter Lesefehler
+en: unknown read error
+fr: erreur de lecture inconnue
+
+de: Keine eigenen Betriebe im aktuellen Spielstand gefunden.
+en: No own businesses found in the current game.
+fr: Aucune entreprise à vous dans la partie actuelle.
+
+de: Keine Betriebe für den gewählten Filter.
+en: No businesses for the selected filter.
+fr: Aucune entreprise pour le filtre choisi.
+
+de: Winter
+en: Winter
+fr: Hiver
+
+de: Frühling
+en: Spring
+fr: Printemps
+
+de: Sommer
+en: Summer
+fr: Été
+
+de: Herbst
+en: Autumn
+fr: Automne
+
+de: Keine validierten Händler im aktuellen Spielstand gefunden.
+en: No validated merchants found in the current game.
+fr: Aucun marchand validé dans la partie actuelle.
+
+de: Ohne sichtbares Kontor
+en: Without a visible trading office
+fr: Sans comptoir visible
+
+de: Computer-Gegner
+en: Computer opponent
+fr: Adversaire de l'ordinateur
+
+de: Lesefehler
+en: Read error
+fr: Erreur de lecture
+
+de: nicht verheiratet
+en: not married
+fr: non marié
+
+de: Einzelheiten nicht lesbar
+en: Details not readable
+fr: Détails illisibles
+
+de: Reichen
+en: rich
+fr: riches
+
+de: Wohlhabenden
+en: wealthy
+fr: fortunés
+
+de: Armen
+en: poor
+fr: pauvres
+
+de: Der Speicherpfad für Konvoieinstellungen ist ungültig.
+en: The path for saving the convoy settings is invalid.
+fr: Le chemin d'enregistrement des réglages de convoi n'est pas valide.
+
+de: Der Speicherpfad für Anwendungseinstellungen ist ungültig.
+en: The path for saving the application settings is invalid.
+fr: Le chemin d'enregistrement des réglages de l'application n'est pas valide.
+
+de: Es sind keine Spieldaten verfügbar. Lies zuerst die Spieldaten ein.
+en: No game data available. Read the game data first.
+fr: Aucune donnée du jeu disponible. Lisez d'abord les données du jeu.
+
+de: Das Spieldatum ist nicht verfügbar. Lies zuerst die Spieldaten ein.
+en: The game date is not available. Read the game data first.
+fr: La date du jeu n'est pas disponible. Lisez d'abord les données du jeu.
+
+de: Es sind keine Städte zum Exportieren verfügbar. Lies zuerst die Spieldaten ein.
+en: There are no towns to export. Read the game data first.
+fr: Il n'y a pas de villes à exporter. Lisez d'abord les données du jeu.
+
+de: Die CSV-Vorlage Input_Data_Export_Form.csv wurde nicht gefunden.
+en: The CSV template Input_Data_Export_Form.csv was not found.
+fr: Le modèle CSV Input_Data_Export_Form.csv est introuvable.
+
+de: Schiffsliste
+en: Ship list
+fr: Liste des navires
+
+de: Es sind keine Schiffe zum Exportieren verfügbar.
+en: There are no ships to export.
+fr: Il n'y a pas de navires à exporter.
+
+de: Index;Name;Händler-ID;Händler;Konvoi-ID;Status;Karte-X;Karte-Y;Ladung;Zielhafen;Letzter Hafen;Kapitän;Alter;Handel;Navigation;Kampf;Matrosen;Wochenlohn;Typ;Stufe;Zustand (%);Laderaum (Fass);Beladen (Fass);Warenwert;Bewaffnung;Entermesser;Ankunft;Autoroute;Reparaturhafen
+en: Index;Name;Merchant ID;Merchant;Convoy ID;Status;Map X;Map Y;Cargo;Destination;Last port;Captain;Age;Trading;Navigation;Combat;Sailors;Weekly wages;Type;Level;Condition (%);Capacity (barrels);Loaded (barrels);Value of goods;Weapons;Cutlasses;Arrival;Automatic trade;Repair port
+fr: Indice;Nom;ID marchand;Marchand;ID convoi;Statut;Carte X;Carte Y;Cargaison;Destination;Dernier port;Capitaine;Âge;Commerce;Navigation;Combat;Marins;Salaire hebdomadaire;Type;Niveau;État (%);Capacité (tonneaux);Chargé (tonneaux);Valeur des marchandises;Armement;Sabres d'abordage;Arrivée;Commerce automatique;Port de réparation
+
+de: Distanzmatrix konnte nicht geladen werden: {0}
+en: The distance matrix could not be loaded: {0}
+fr: La matrice des distances n'a pas pu être chargée : {0}
+
+de: Version {0}
+en: Version {0}
+fr: Version {0}
+
+de: Modus: Manuelle Adresse (0x{0:X8})
+en: Mode: manual address (0x{0:X8})
+fr: Mode : adresse manuelle (0x{0:X8})
+
+de: Belegte Wohnplätze je Gruppe (rot ab {0}%, einstellbar) sowie Anzahl der Häuser und ihr Anteil an allen Wohnhäusern.
+en: Occupied housing per group (red from {0}%, adjustable) and the number of houses with their share of all residential houses.
+fr: Logements occupés par groupe (rouge dès {0}%, réglable), avec le nombre de maisons et leur part de toutes les habitations.
+
+de: {0} · {1} Städte · {2} Schiffe · {3}
+en: {0} · {1} towns · {2} ships · {3}
+fr: {0} · {1} villes · {2} navires · {3}
+
+de: Aktualisiert {0}
+en: Refreshed {0}
+fr: Actualisé à {0}
+
+de: Lesefehler bei Betriebsdaten in {0} Stadt/Städten: {1}
+en: Read errors in the business data of {0} towns: {1}
+fr: Erreurs de lecture des entreprises dans {0} villes : {1}
+
+de: {0} eigene Betriebe in {1} Stadt/Städten ({2} Einträge)
+en: {0} own businesses in {1} towns ({2} entries)
+fr: {0} entreprises à vous dans {1} villes ({2} entrées)
+
+de: {0} ({1} nicht lesbar)
+en: {0} ({1} not readable)
+fr: {0} ({1} illisibles)
+
+de: {0} von {1}
+en: {0} of {1}
+fr: {0} sur {1}
+
+de: {0} Händler ({1} Spieler, {2} Computer-Gegner, {3} ohne sichtbares Kontor)
+en: {0} merchants ({1} players, {2} computer opponents, {3} without a visible trading office)
+fr: {0} marchands ({1} joueurs, {2} adversaires de l'ordinateur, {3} sans comptoir visible)
+
+de: {0} · geboren am {1} · aus {2}
+en: {0} · born on {1} · from {2}
+fr: {0} · naissance le {1} · de {2}
+
+de: {0} (unvollständig)
+en: {0} (incomplete)
+fr: {0} (incomplet)
+
+de: Firmenwert {0}
+en: Company value {0}
+fr: Valeur de la société {0}
+
+de: {0} (PID {1})
+en: {0} (PID {1})
+fr: {0} (PID {1})
+
+de: {0} (0x{1:X8})
+en: {0} (0x{1:X8})
+fr: {0} (0x{1:X8})
+
+de: {0} ({1} Einwohner)
+en: {0} ({1} inhabitants)
+fr: {0} ({1} habitants)
+
+de: Den {0} fehlt nichts.
+en: The {0} lack nothing.
+fr: Les {0} ne manquent de rien.
+
+de: Den {0} fehlt am meisten: {1}
+en: The {0} lack most of all: {1}
+fr: Aux {0}, il manque surtout : {1}
+
+de: ID {0}
+en: ID {0}
+fr: ID {0}
+
+de: Nicht verfügbar: {0}
+en: Not available: {0}
+fr: Non disponible : {0}
+
+de: Gespeicherte Konvoieinstellungen konnten nicht gelesen werden: {0}
+en: Saved convoy settings could not be read: {0}
+fr: Les réglages de convoi n'ont pas pu être lus : {0}
+
+de: Konvoieinstellungen konnten nicht gespeichert werden: {0}
+en: Convoy settings could not be saved: {0}
+fr: Les réglages de convoi n'ont pas pu être enregistrés : {0}
+
+de: Anwendungseinstellungen konnten nicht gelesen werden: {0}
+en: Application settings could not be read: {0}
+fr: Les réglages de l'application n'ont pas pu être lus : {0}
+
+de: Anwendungseinstellungen konnten nicht gespeichert werden: {0}
+en: Application settings could not be saved: {0}
+fr: Les réglages de l'application n'ont pas pu être enregistrés : {0}
+
+de: {0:00}{1:00}{2:00}-Gesamtexport
+en: {0:00}{1:00}{2:00}-full-export
+fr: {0:00}{1:00}{2:00}-export-complet
+
+de: Schiffe ({0})
+en: Ships ({0})
+fr: Navires ({0})
+
+de: Betriebe insgesamt ({0})
+en: Businesses in total ({0})
+fr: Entreprises au total ({0})
+
+de: Kinder ({0})
+en: Children ({0})
+fr: Enfants ({0})
+
+de: Alle Regionen
+en: All regions
+fr: Toutes les régions
+
+de: Alle Waren
+en: All goods
+fr: Toutes les marchandises
+
+de: Hier erscheinen Lieferungen, sobald unter „Städte & Routen“ ein Lager markiert ist und die Spieldaten eingelesen sind.
+en: Deliveries appear here once a warehouse is marked under “Towns & routes” and the game data has been read.
+fr: Les livraisons apparaissent ici dès qu'un entrepôt est coché sous « Villes et routes » et que les données du jeu sont lues.
+
+de: Klicke eine Stadt an, um nur ihre Lieferungen mit allen Waren zu sehen.
+en: Click a town to see only its deliveries with all goods.
+fr: Cliquez sur une ville pour ne voir que ses livraisons avec toutes les marchandises.
+
+de: Nur Lieferungen von und nach {0}. Klicke die Stadt noch einmal an, um wieder alle zu sehen.
+en: Only deliveries from and to {0}. Click the town again to see all of them.
+fr: Seulement les livraisons de et vers {0}. Cliquez de nouveau sur la ville pour tout revoir.
+
+de: Zu dieser Auswahl gibt es keine Lieferung. {0}
+en: There is no delivery for this selection. {0}
+fr: Aucune livraison pour ce choix. {0}
+
+de: {0} Lieferungen mit zusammen {1} Fass Laderaum je Umlauf. {2}
+en: {0} deliveries with a total of {1} barrels of capacity per round trip. {2}
+fr: {0} livraisons, au total {1} tonneaux de capacité par rotation. {2}
+
+de: Nichts mehr vom Markt kaufen
+en: Buy nothing more from the market
+fr: Ne plus rien acheter au marché
+
+de: Deine eigenen Betriebe stellen allein her, was den Städten mit ihren heutigen Einwohnern fehlt. Was fremde Betriebe herstellen, bleibt in ihrer Stadt und wird nicht aufgekauft.
+en: Your own businesses alone produce what the towns lack with their present inhabitants. What other businesses produce stays in their town and is not bought up.
+fr: Vos entreprises produisent à elles seules ce qui manque aux villes avec leurs habitants actuels. Ce que produisent les autres entreprises reste dans leur ville et n'est pas acheté.
+
+de: Voll ausgebaute Städte versorgen
+en: Supply fully developed towns
+fr: Approvisionner des villes entièrement développées
+
+de: Jede Stadt hat so viele Einwohner, wie bei der unten gewählten Bauweise hineinpassen. Der Anteil der Reichen, Wohlhabenden und Armen bleibt in jeder Stadt wie heute.
+en: Each town has as many inhabitants as fit in with the way of building chosen below. The share of rich, wealthy and poor stays as it is today in each town.
+fr: Chaque ville a autant d'habitants que le permet la façon de construire choisie ci-dessous. La part des riches, des fortunés et des pauvres reste celle d'aujourd'hui.
+
+de: Möglichst viele Einwohner
+en: As many inhabitants as possible
+fr: Le plus d'habitants possible
+
+de: Jede Stadt hat so viele Einwohner, wie bei der unten gewählten Bauweise hineinpassen; fast alle sind arm, denn in Fachwerkhäuser passen die meisten Menschen. Zuerst kommen die Betriebe, die sie versorgen. Die übrigen Arbeitsplätze entstehen mit Waren, die sonst Reiche und Wohlhabende kaufen.
+en: Each town has as many inhabitants as fit in with the way of building chosen below; nearly all are poor, because half-timbered houses hold the most people. First come the businesses that supply them. The remaining jobs are created with goods that the rich and wealthy would otherwise buy.
+fr: Chaque ville a autant d'habitants que le permet la façon de construire choisie ci-dessous ; presque tous sont pauvres, car les maisons à colombages logent le plus de monde. D'abord viennent les entreprises qui les approvisionnent. Les autres emplois sont créés avec les marchandises qu'achètent d'ordinaire les riches et les fortunés.
+
+de: Organisch (Durchschnittswert für alle Städte)
+en: Organic (average for all towns)
+fr: Organique (moyenne pour toutes les villes)
+
+de: In Sechserblöcken
+en: In blocks of six
+fr: En blocs de six
+
+de: Lückenlos
+en: Gapless
+fr: Sans espace
+
+de: Region\s
+en: Region\s
+fr: Région\s
+
+de: Deine Konvois liefern die fehlenden Baustoffe mit.
+en: Your convoys also deliver the missing materials.
+fr: Vos convois livrent aussi les matériaux manquants.
+
+de: Deine Konvois liefern sie zurzeit nicht: Der Haken „Baustoffe für den Mauerbau mitliefern“ unter „Städte & Routen“ fehlt.
+en: Your convoys do not deliver them at present: “Also deliver materials for wall construction” under “Towns & routes” is not ticked.
+fr: Vos convois ne les livrent pas : la case « Livrer aussi les matériaux des remparts » sous « Villes et routes » n'est pas cochée.
+
+de: Neue Betriebe zusammen
+en: New businesses together
+fr: Nouvelles entreprises au total
+
+de: Arbeitsplätze heute
+en: Jobs today
+fr: Emplois aujourd'hui
+
+de: Arbeitsplätze danach
+en: Jobs afterwards
+fr: Emplois ensuite
+
+de: Einwohner heute
+en: Inhabitants today
+fr: Habitants aujourd'hui
+
+de: Einwohner danach, etwa
+en: Inhabitants afterwards, about
+fr: Habitants ensuite, environ
+
+de: Einwohner voll ausgebaut, geschätzt
+en: Inhabitants when fully developed, estimated
+fr: Habitants à plein développement, estimation
+
+de: Noch frei wählbare Arbeitsplätze
+en: Jobs you can still choose freely
+fr: Emplois encore à choisir librement
+
+de: Hier ist kein neuer Betrieb nötig.
+en: No new business is needed here.
+fr: Aucune nouvelle entreprise n'est nécessaire ici.
+
+de: Wähle zuerst dein Ziel. Danach zeigt P3Tool je Region, welche Betriebe in welcher Stadt fehlen.
+en: First choose your goal. P3Tool then shows for each region which businesses are missing in which town.
+fr: Choisissez d'abord votre objectif. P3Tool montre ensuite par région quelles entreprises manquent dans quelle ville.
+
+de: Für dieses Ziel sind keine neuen Betriebe nötig.
+en: No new businesses are needed for this goal.
+fr: Aucune nouvelle entreprise n'est nécessaire pour cet objectif.
+
+de: {0}: {1} → {2} des Bedarfs
+en: {0}: {1} → {2} of the demand
+fr: {0} : {1} → {2} des besoins
+
+de: {0} {1} Teile (mindestens {2} Wochen)
+en: {0} {1} sections (at least {2} weeks)
+fr: {0} {1} sections (au moins {2} semaines)
+
+de: Offener Mauerbau: {0}. So schnell geht es nur, wenn ständig genug Ziegel, Holz und Eisenwaren in der Stadt liegen.\s
+en: Outstanding wall construction: {0}. It only goes that fast if there are always enough bricks, timber and iron goods in the town.\s
+fr: Remparts à construire : {0}. Cela ne va aussi vite que s'il y a toujours assez de tuiles, de bois et de métal dans la ville.\s
+
+de: {0} neue Betriebe mit {1} Arbeitsplätzen
+en: {0} new businesses with {1} jobs
+fr: {0} nouvelles entreprises avec {1} emplois
+
+de: je {0}
+en: {0} each
+fr: {0} par ville
+
+de: {0} bis {1}
+en: {0} to {1}
+fr: {0} à {1}
+
+de: Damit du nichts mehr vom Markt kaufen musst, fehlen {0} Betriebe. Neue Arbeiter bringen neue Einwohner mit; dann steigt der Bedarf und die Zahl wächst mit.
+en: To stop buying from the market you need {0} more businesses. New workers bring new inhabitants; demand then rises, and so does this number.
+fr: Pour ne plus rien acheter au marché, il manque {0} entreprises. Les nouveaux ouvriers amènent de nouveaux habitants ; les besoins augmentent alors, et ce nombre aussi.
+
+de: Um alle Städte mit {0} Einwohnern zu versorgen, fehlen {1} Betriebe.
+en: To supply all towns with {0} inhabitants you need {1} more businesses.
+fr: Pour approvisionner toutes les villes avec {0} habitants, il manque {1} entreprises.
+
+de: Für Städte mit {0} fast nur armen Einwohnern, zusammen {1}, fehlen {2} Betriebe.
+en: For towns with {0} almost entirely poor inhabitants, {1} in total, you need {2} more businesses.
+fr: Pour des villes de {0} habitants presque tous pauvres, {1} au total, il manque {2} entreprises.
+
+de: In den vorhandenen Betrieben sind {0} Stellen unbesetzt; besetze zuerst diese.
+en: {0} jobs in the existing businesses are vacant; fill these first.
+fr: {0} postes sont vacants dans les entreprises existantes ; pourvoyez-les d'abord.
+
+de: Damit die Städte wirklich so groß werden, sind darüber hinaus {0} Arbeitsplätze nötig; welche Betriebe das sind, kannst du frei wählen.
+en: For the towns to really grow that large, {0} further jobs are needed; you can freely choose the businesses.
+fr: Pour que les villes deviennent vraiment aussi grandes, il faut en plus {0} emplois ; vous choisissez librement les entreprises.
+
+de: Für diese Waren ist in den passenden Städten kein Platz mehr, es fehlen je Woche: {0}.
+en: There is no more space for these goods in the suitable towns; missing per week: {0}.
+fr: Il n'y a plus de place pour ces marchandises dans les villes adaptées ; il manque par semaine : {0}.
+
+de: In keiner Stadt herstellbar und nur durch Importe zu decken: {0} je Woche.
+en: Cannot be produced in any town and can only be covered by imports: {0} per week.
+fr: Ne peut être produit dans aucune ville, seulement importé : {0} par semaine.
+
+de: Alle Städte einzeln
+en: All towns separately
+fr: Toutes les villes séparément
+
+de: Alle Händler einzeln
+en: All merchants separately
+fr: Tous les marchands séparément
+
+de: Alle Waren einzeln
+en: All goods separately
+fr: Toutes les marchandises séparément
+
+de: Tage
+en: Days
+fr: Jours
+
+de: Monate
+en: Months
+fr: Mois
+
+de: Für diese Werte führt das Spiel keinen Verlauf. P3Tool zeichnet sie selbst auf, einen Stand je Spieltag, an dem es Daten liest.
+en: The game keeps no history of these values. P3Tool records them itself, one entry per game day on which it reads data.
+fr: Le jeu ne garde pas l'évolution de ces valeurs. P3Tool les enregistre lui-même, une entrée par jour de jeu où il lit des données.
+
+de: Tag
+en: Day
+fr: Jour
+
+de: Die Statistik des Spiels ist gerade nicht lesbar.
+en: The game's statistics cannot be read at the moment.
+fr: Les statistiques du jeu sont illisibles pour le moment.
+
+de: Aus der Statistik des Spiels. Wochen, Monate und Jahre sind Durchschnitte, Einnahmen, Ausgaben und Schiffsankünfte sind Summen.
+en: From the game's statistics. Weeks, months and years are averages; income, expenses and ship arrivals are totals.
+fr: D'après les statistiques du jeu. Semaines, mois et années sont des moyennes ; recettes, dépenses et arrivées de navires sont des totaux.
+
+de: Rot hinterlegt: Pest, Belagerung, Blockade, Boykott, Piratenangriff, Hungersnot oder Feuer in der Stadt.
+en: Red background: plague, siege, blockade, boycott, pirate attack, famine or fire in the town.
+fr: Fond rouge : peste, siège, blocus, embargo, attaque de pirates, famine ou incendie dans la ville.
+
+de: Ereignisse
+en: Occurrences
+fr: Événements
+
+de: {0} (du)
+en: {0} (you)
+fr: {0} (vous)
+
+de: Für diese Werte führt das Spiel keinen Verlauf. P3Tool zeichnet sie selbst auf, bisher {0}\s
+en: The game keeps no history of these values. P3Tool records them itself, so far {0}\s
+fr: Le jeu ne garde pas l'évolution de ces valeurs. P3Tool les enregistre lui-même, jusqu'ici {0}\s
+
+de: {0} seit dem {1}. Lückenlos wird es mit eingeschalteter Live-Aktualisierung.
+en: {0} since {1}. It is complete when live refresh is on.
+fr: {0} depuis le {1}. Elle est complète quand l'actualisation en direct est activée.
+
+de: In dieser Partie importiert keine Stadt täglich Waren.
+en: No town imports goods daily in this game.
+fr: Aucune ville n'importe de marchandises chaque jour dans cette partie.
+
+de: Zusammen je Tag:\s
+en: Total per day:\s
+fr: Total par jour :\s
+
+de: volle Menge
+en: full amount
+fr: quantité complète
+
+de: fast nichts, der Markt ist voll
+en: almost nothing, the market is full
+fr: presque rien, le marché est plein
+
+de: gebremst, der Markt ist gut gefüllt
+en: reduced, the market is well stocked
+fr: réduit, le marché est bien rempli
+
+de: steigt wieder an
+en: rising again
+fr: remonte
+
+de: {0} {1} {2} (höchstens {3})
+en: {0} {1} {2} (at most {3})
+fr: {0} {1} {2} (au plus {3})
+
+de: Die nächste Lieferung am {0} fällt aus, weil genug Gewürze auf den Märkten liegen. {1}
+en: The next delivery on {0} will not take place because there are enough spices on the markets. {1}
+fr: La prochaine livraison du {0} n'aura pas lieu, car il y a assez d'épices sur les marchés. {1}
+
+de: Alle Händler
+en: All merchants
+fr: Tous les marchands
+
+de: Noch keine Spieldaten geladen.
+en: No game data loaded yet.
+fr: Aucune donnée du jeu chargée.
+
+de: \sDie Karte wurde im Spielordner nicht gefunden; die Städte dienen als Orientierung.
+en: \sThe map was not found in the game folder; the towns serve as orientation.
+fr: \sLa carte est introuvable dans le dossier du jeu ; les villes servent de repère.
+
+de: deine Heimatstadt
+en: your home town
+fr: votre ville d'origine
+
+de: eigenes Kontor
+en: own trading office
+fr: votre comptoir
+
+de: kein eigenes Kontor
+en: no own trading office
+fr: pas de comptoir à vous
+
+de: {0} von {1} Schiffen ausgewählt.
+en: {0} of {1} ships selected.
+fr: {0} navires sur {1} choisis.
+
+de: {0} mit {1} Schiffen
+en: {0} with {1} ships
+fr: {0} avec {1} navires
+
+de: nach {0}
+en: to {0}
+fr: vers {0}
+
+de: Konvoi {0}
+en: Convoy {0}
+fr: Convoi {0}
+
+de: Zusammen
+en: Total
+fr: Total
+
+de: Du hast hier noch kein Kontor.
+en: You have no trading office here yet.
+fr: Vous n'avez pas encore de comptoir ici.
+
+de: Verwalter
+en: Administrator
+fr: Administrateur
+
+de: keiner
+en: none
+fr: aucun
+
+de: Eigener Lagerraum
+en: Own storage
+fr: Stockage propre
+
+de: Rohstoffe
+en: Raw materials
+fr: Matières premières
+
+de: Letzte Woche fehlten einigen Betrieben Rohstoffe.
+en: Some businesses lacked raw materials last week.
+fr: La semaine dernière, des entreprises ont manqué de matières premières.
+
+de: Kontorhandel
+en: Office trade
+fr: Commerce du comptoir
+
+de: Löhne
+en: Wages
+fr: Salaires
+
+de: Summe im Spiel
+en: Total in the game
+fr: Total dans le jeu
+
+de: Ergebnis
+en: Result
+fr: Résultat
+
+de: Diese Woche
+en: This week
+fr: Cette semaine
+
+de: nur zurücklegen
+en: only put aside
+fr: mettre de côté
+
+de: Verkauf ab
+en: Sell from
+fr: Vendre dès
+
+de: Kauf bis
+en: Buy up to
+fr: Acheter jusqu'à
+
+de: Ohne Verwalter gibt es keine Anweisungen.
+en: Without an administrator there are no instructions.
+fr: Sans administrateur, il n'y a pas d'instructions.
+
+de: Der Verwalter hat keine Anweisungen.
+en: The administrator has no instructions.
+fr: L'administrateur n'a pas d'instructions.
+
+de: Verkauft wird, bis nur noch die Menge im Lager liegt; gekauft wird, bis sie erreicht ist. Rot: Der Mindestpreis liegt unter deinen Kosten.
+en: He sells until only the amount is left in stock and buys until it is reached. Red: the minimum price is below your costs.
+fr: Il vend jusqu'à ce qu'il ne reste que la quantité indiquée et achète jusqu'à l'atteindre. Rouge : le prix minimal est inférieur à vos coûts.
+
+de: \s* = Konvois bekommen diese Menge nicht.
+en: \s* = Convoys do not get this amount.
+fr: \s* = Les convois ne reçoivent pas cette quantité.
+
+de: Stufe {0}
+en: Level {0}
+fr: Niveau {0}
+
+de: {0} von {1} (mit Wachen und Verwalter)
+en: {0} of {1} (with guards and administrator)
+fr: {0} sur {1} (avec gardes et administrateur)
+
+de: {0} Last
+en: {0} loads
+fr: {0} boisseaux
+
+de: , {0} Last im Bau (noch {1} Tage)
+en: , {0} loads under construction ({1} more days)
+fr: , {0} boisseaux en construction (encore {1} jours)
+
+de: , dazu {0} Last gemietet
+en: , plus {0} loads rented
+fr: , plus {0} boisseaux loués
+
+de: Mieter: {0}
+en: Tenants: {0}
+fr: Locataires : {0}
+
+de: {0} von {1}, Miete {2}
+en: {0} of {1}, rent {2}
+fr: {0} sur {1}, loyer {2}
+
+de: {0} (ohne Verwalter)
+en: {0} (without administrator)
+fr: {0} (sans administrateur)
+
+de: {0} (Prognose wie im Spiel, ohne Verwalter)
+en: {0} (forecast as in the game, without administrator)
+fr: {0} (prévision comme dans le jeu, sans administrateur)
+
+de: Ausbaustufe
+en: Level of development
+fr: Niveau de développement
+
+de: Baustoffe für den Ausbau
+en: Materials for the extension
+fr: Matériaux pour l'extension
+
+de: nicht erreichbar
+en: unreachable
+fr: inaccessible
+
+de: Vorlauf nicht lesbar
+en: lead time not readable
+fr: délai illisible
+
+de: bis zu +1,5
+en: up to +1.5
+fr: jusqu'à +1,5
+
+de: Ansehen mit dem heutigen Kontorbestand
+en: Reputation with today's office stock
+fr: Prestige avec le stock actuel du comptoir
+
+de: Landesfürst
+en: Prince
+fr: Prince
+
+de: Kauft diesen Monat
+en: Buys this month
+fr: Achète ce mois-ci
+
+de: nichts
+en: nothing
+fr: rien
+
+de: Angebotener Liefervertrag
+en: Delivery contract on offer
+fr: Contrat de livraison proposé
+
+de: keiner (nur für Waren, die er drei Monate in Folge sucht)
+en: none (only for goods he wants three months in a row)
+fr: aucun (seulement pour les marchandises qu'il cherche trois mois de suite)
+
+de: Laufende Lieferverträge
+en: Current delivery contracts
+fr: Contrats de livraison en cours
+
+de: dir
+en: you
+fr: vous
+
+de: Wohlwollen derzeit ohne Bedeutung
+en: Goodwill currently of no importance
+fr: Bienveillance sans importance pour le moment
+
+de: Er bedrängt die Stadt nicht.
+en: He is not threatening the town.
+fr: Il ne menace pas la ville.
+
+de: Der Schwierigkeitsgrad ist nicht lesbar, deshalb fehlt eine Vorhersage.
+en: The difficulty level is not readable, so there is no forecast.
+fr: Le niveau de difficulté est illisible, il n'y a donc pas de prévision.
+
+de: In Kontor- und Faktoreistädten wird nicht gewählt; der Bürgermeister bleibt im Amt.
+en: There are no elections in office and factory towns; the Lord Mayor stays in office.
+fr: Il n'y a pas d'élection dans les villes de comptoir et de factorerie ; le maire reste en fonction.
+
+de: \s(du)
+en: \s(you)
+fr: \s(vous)
+
+de: Es zählen Ansehen und bestochene Ratsherren; ohne Händler unter den Bewerbern entscheidet auch der Zufall.
+en: Reputation and bribed councillors count; if there is no merchant among the candidates, chance also decides.
+fr: Le prestige et les conseillers achetés comptent ; sans marchand parmi les candidats, le hasard joue aussi.
+
+de: In dieser Stadt gibt es keinen Stadtrat.
+en: There is no town council in this town.
+fr: Il n'y a pas de conseil dans cette ville.
+
+de: Stadtmauer ausbauen
+en: Extend the town wall
+fr: Agrandir les remparts
+
+de: nicht möglich
+en: not possible
+fr: impossible
+
+de: Es wird schon gebaut.
+en: Construction is already under way.
+fr: La construction est déjà en cours.
+
+de: vollständig
+en: complete
+fr: complet
+
+de: Kopfsteuer erhöhen
+en: Raise the tax per head
+fr: Augmenter l'impôt par tête
+
+de: Kopfsteuer senken
+en: Lower the tax per head
+fr: Baisser l'impôt par tête
+
+de: Sondersteuer erheben
+en: Levy an extra tax
+fr: Lever une taxe spéciale
+
+de: \sund mehr
+en: \sand more
+fr: \set plus
+
+de: Annahme
+en: Approval
+fr: Acceptation
+
+de: Ablehnung
+en: Rejection
+fr: Rejet
+
+de: nicht nötig
+en: not necessary
+fr: pas nécessaire
+
+de: reicht auch mit allen nicht
+en: not enough even with all of them
+fr: insuffisant même avec tous
+
+de: Annahme ab 1 Ratsherrn
+en: Approval from 1 councillor
+fr: Acceptation dès 1 conseiller
+
+de: niemand mehr bestechlich
+en: nobody left to bribe
+fr: plus personne à acheter
+
+de: Garnison
+en: Garrison
+fr: Garnison
+
+de: Größte erreichbare Garnison
+en: Largest garrison possible
+fr: Plus grande garnison possible
+
+de: Eine feste Obergrenze kennt das Spiel nicht; die Zustimmung hängt von der Einwohnerzahl ab.
+en: The game has no fixed upper limit; approval depends on the number of inhabitants.
+fr: Le jeu n'a pas de limite fixe ; l'accord dépend du nombre d'habitants.
+
+de: In dieser Stadt gibt es keinen Rat, der eine Vergrößerung beschließen könnte.
+en: There is no council in this town that could decide on an enlargement.
+fr: Il n'y a pas de conseil dans cette ville pour décider d'un agrandissement.
+
+de: Waffenschmied
+en: Weaponsmith
+fr: Armurier
+
+de: steht still: Rohstoffe und Arbeiter fehlen
+en: idle: raw materials and workers are missing
+fr: à l'arrêt : il manque des matières premières et des ouvriers
+
+de: Rohstoffe fehlen
+en: raw materials are missing
+fr: il manque des matières premières
+
+de: Arbeiter fehlen
+en: workers are missing
+fr: il manque des ouvriers
+
+de: arbeitet
+en: working
+fr: travaille
+
+de: Kredite
+en: Loans
+fr: Prêts
+
+de: Schulden
+en: Debts
+fr: Dettes
+
+de: Freier Kreditrahmen
+en: Remaining credit limit
+fr: Crédit encore disponible
+
+de: Du bekommst derzeit keinen Kredit.
+en: You cannot get a loan at present.
+fr: Vous n'obtenez pas de prêt pour le moment.
+
+de: Vergeben und aufgenommen
+en: Granted and taken
+fr: Accordés et reçus
+
+de: vergeben
+en: granted
+fr: accordé
+
+de: aufgenommen
+en: taken
+fr: reçu
+
+de: derzeit nichts
+en: nothing at present
+fr: rien pour le moment
+
+de: am Markt
+en: on the market
+fr: sur le marché
+
+de: du
+en: you
+fr: vous
+
+de: Eigene Firma
+en: Own company
+fr: Votre société
+
+de: nichts, 55% musst du behalten
+en: nothing, you must keep 55%
+fr: rien, vous devez garder 55%
+
+de: {0} Last Ziegel, {1} Last Holz, {2} Fass Eisenwaren
+en: {0} loads of bricks, {1} loads of timber, {2} barrels of iron goods
+fr: {0} boisseaux de tuiles, {1} boisseaux de bois, {2} tonneaux de métal
+
+de: bei Ankündigung heute am {0}
+en: if announced today, on {0}
+fr: si elle est annoncée aujourd'hui, le {0}
+
+de: angekündigt für den {0} von {1}
+en: announced for {0} by {1}
+fr: annoncée pour le {0} par {1}
+
+de: Waren für dein Fest am {0} (etwa {1} Gäste)
+en: Goods for your celebration on {0} (about {1} guests)
+fr: Marchandises pour votre fête du {0} (environ {1} invités)
+
+de: {0} {1} (im Kontor: {2})
+en: {0} {1} (in the office: {2})
+fr: {0} {1} (au comptoir : {2})
+
+de: {0} ({1} von 6 Waren reichen)
+en: {0} ({1} of 6 goods are sufficient)
+fr: {0} ({1} marchandises sur 6 suffisent)
+
+de: {0}: {1} je {2}
+en: {0}: {1} per unit ({2})
+fr: {0} : {1} l'unité ({2})
+
+de: Vertrag von {0}
+en: Contract of {0}
+fr: Contrat de {0}
+
+de: {0} {1} {2} zu {3}, noch {4} Lieferungen
+en: {0} {1} {2} at {3}, {4} more deliveries
+fr: {0} {1} {2} à {3}, encore {4} livraisons
+
+de: Wohlwollen {0}
+en: Goodwill {0}
+fr: Niveau de bienveillance {0}
+
+de: Es sinkt täglich. Ohne Geschenke droht ab {0} eine Belagerung.\s
+en: It falls every day. Without gifts there is a threat of siege from {0}.\s
+fr: Ce niveau baisse chaque jour. Sans cadeaux, un siège menace dès {0}.\s
+
+de: Rund {0} Goldstücke Geschenk verschieben sie um etwa 30 Tage; Warenlieferungen helfen ebenso.
+en: A gift of about {0} gold pieces postpones it by about 30 days; goods deliveries help as well.
+fr: Un cadeau d'environ {0} pièces d'or le retarde d'environ 30 jours ; les livraisons de marchandises aident aussi.
+
+de: Nächste Wahl: {0}. So ginge sie aus, wenn sie jetzt stattfände.\s
+en: Next election: {0}. This would be the result if it were held now.\s
+fr: Prochaine élection : {0}. Voici le résultat si elle avait lieu maintenant.\s
+
+de: Stadtmauer auf Stufe {0} ausbauen
+en: Extend the town wall to level {0}
+fr: Agrandir les remparts au niveau {0}
+
+de: erst wenn alle {0} genehmigten Plätze besetzt sind
+en: only when all {0} approved posts are filled
+fr: seulement quand les {0} postes approuvés sont pourvus
+
+de: Stadtwache auf {0} vergrößern
+en: Enlarge the town watch to {0}
+fr: Porter la garde de la ville à {0}
+
+de: bis {0}%
+en: up to {0}%
+fr: jusqu'à {0}%
+
+de: bis {0}{1}
+en: up to {0}{1}
+fr: jusqu'à {0}{1}
+
+de: Über einen heute gestellten Antrag wird am {0} abgestimmt.\s
+en: The vote on a motion put forward today takes place on {0}.\s
+fr: Une motion déposée aujourd'hui sera votée le {0}.\s
+
+de: Ratsherren: {0}
+en: Councillors: {0}
+fr: Conseillers : {0}
+
+de: ; davon {0} von dir bestochen
+en: ; {0} of them bribed by you
+fr: ; dont {0} achetés par vous
+
+de: ; {0} von Gegnern bestochen
+en: ; {0} bribed by rivals
+fr: ; {0} achetés par des rivaux
+
+de: \sBereits angesetzt: {0}.
+en: \sAlready scheduled: {0}.
+fr: \sDéjà fixé : {0}.
+
+de: {0} ({1} zu {2})
+en: {0} ({1} to {2})
+fr: {0} ({1} contre {2})
+
+de: Annahme ab {0} Ratsherren
+en: Approval from {0} councillors
+fr: Acceptation dès {0} conseillers
+
+de: Annahme {0}
+en: Approval {0}
+fr: Acceptation {0}
+
+de: {0} mit {1} Ratsherren
+en: {0} with {1} councillors
+fr: {0} avec {1} conseillers
+
+de: {0} von {1} genehmigten Männern
+en: {0} of {1} approved men
+fr: {0} hommes sur {1} approuvés
+
+de: \s(+ {0} in Ausbildung)
+en: \s(+ {0} in training)
+fr: \s(+ {0} en formation)
+
+de: {0} Goldstücke aus der Stadtkasse
+en: {0} gold pieces from the town coffers
+fr: {0} pièces d'or des caisses de la ville
+
+de: {0} Mann stimmt der Rat ohne Bestechung zu.\s
+en: The council agrees to {0} men without bribes.\s
+fr: Le conseil accepte {0} hommes sans pot-de-vin.\s
+
+de: , bevorzugt {0}
+en: , preferably {0}
+fr: , de préférence {0}
+
+de: {0} (halber Firmenwert abzüglich Schulden)
+en: {0} (half the company value less debts)
+fr: {0} (moitié de la valeur de la société moins les dettes)
+
+de: {0} vergeben ({1} stehen aus),\s
+en: {0} granted ({1} outstanding),\s
+fr: {0} accordés ({1} à recevoir),\s
+
+de: {0} aufgenommen ({1} zu zahlen)
+en: {0} taken ({1} to pay)
+fr: {0} reçus ({1} à payer)
+
+de: {0}% kaufen
+en: buy {0}%
+fr: acheter {0}%
+
+de: {0}% verkaufen
+en: sell {0}%
+fr: vendre {0}%
+
+de: „Überschüsse auf dem Rückweg mitnehmen“ ist unter „Städte & Routen“ ausgeschaltet. Die Routen-Dateien enthalten deshalb keine Rückfracht.
+en: “Take surpluses along on the way back” is switched off under “Towns & routes”. The route files therefore contain no return cargo.
+fr: « Rapporter les excédents au retour » est désactivé sous « Villes et routes ». Les fichiers de route ne contiennent donc pas de cargaison de retour.
+
+de: Alle Anweisungen sind im Spiel schon so eingestellt.
+en: All instructions are already set like this in the game.
+fr: Toutes les instructions sont déjà réglées ainsi dans le jeu.
+
+de: Hier erscheint etwas, sobald unter „Städte & Routen“ ein Lager markiert ist und die Spieldaten eingelesen sind.
+en: Something appears here once a warehouse is marked under “Towns & routes” and the game data has been read.
+fr: Le contenu apparaît ici dès qu'un entrepôt est coché sous « Villes et routes » et que les données du jeu sont lues.
+
+de: Du hast hier kein Kontor.
+en: You have no trading office here.
+fr: Vous n'avez pas de comptoir ici.
+
+de: Stelle zuerst einen Verwalter ein.
+en: First hire an administrator.
+fr: Engagez d'abord un administrateur.
+
+de: Die Menge ist für Konvois gesperrt; hebe die Sperre auf.
+en: The amount is locked for convoys; remove the lock.
+fr: La quantité est bloquée pour les convois ; levez le blocage.
+
+de: Diese Stadt bildet gerade keine Preise.
+en: This town is not forming any prices at the moment.
+fr: Cette ville ne forme pas de prix pour le moment.
+
+de: Heute verkauft der Verwalter diese Ware.
+en: Today the administrator sells these goods.
+fr: Aujourd'hui, l'administrateur vend cette marchandise.
+
+de: Heute kauft der Verwalter diese Ware.
+en: Today the administrator buys these goods.
+fr: Aujourd'hui, l'administrateur achète cette marchandise.
+
+de: Kaufen
+en: Buy
+fr: Acheter
+
+de: Verkaufen
+en: Sell
+fr: Vendre
+
+de: Liegen lassen
+en: Leave in stock
+fr: Laisser en stock
+
+de: höchstens
+en: at most
+fr: au plus
+
+de: mindestens
+en: at least
+fr: au moins
+
+de: nichts aufheben (0)
+en: keep nothing (0)
+fr: ne rien garder (0)
+
+de: bis
+en: up to
+fr: jusqu'à
+
+de: bis noch
+en: down to
+fr: jusqu'à
+
+de: passt
+en: OK
+fr: OK
+
+de: \sBaustoffe für die Mauer bringt er nicht mit; dafür fehlt der Haken unter „Städte & Routen“.
+en: \sIt does not bring materials for the wall; the tick under “Towns & routes” is missing.
+fr: \sIl n'apporte pas de matériaux pour les remparts ; la case sous « Villes et routes » n'est pas cochée.
+
+de: Kein Konvoi braucht etwas davon; es bleibt hier.
+en: No convoy needs any of it; it stays here.
+fr: Aucun convoi n'en a besoin ; cela reste ici.
+
+de: verkaufen ab {0}, Rest {1}
+en: sell from {0}, keep {1}
+fr: vendre dès {0}, garder {1}
+
+de: kaufen bis {0}, Bestand {1}
+en: buy up to {0}, stock {1}
+fr: acheter jusqu'à {0}, stock {1}
+
+de: Heute verkauft er zu viel; es bleiben nur {0}.
+en: Today he sells too much; only {0} remain.
+fr: Aujourd'hui, il vend trop ; il ne reste que {0}.
+
+de: Der Kauf beginnt erst, wenn die Stadt mehr als {0} hat (heute {1}).
+en: Buying only starts when the town has more than {0} (today {1}).
+fr: L'achat ne commence que si la ville a plus de {0} (aujourd'hui {1}).
+
+de: Zu diesem Preis reicht der Marktbestand nur {0} Wochen.
+en: At this price the market stock only lasts {0} weeks.
+fr: À ce prix, le stock du marché ne suffit que {0} semaines.
+
+de: laden je Umlauf {0}
+en: load {0} per round trip
+fr: charger {0} par rotation
+
+de: ; {0} je Woche kaufen
+en: ; buy {0} per week
+fr: ; acheter {0} par semaine
+
+de: bringt {0}
+en: brings {0}
+fr: apporte {0}
+
+de: lädt {0}{1}
+en: loads {0}{1}
+fr: charge {0}{1}
+
+de: , davon {0} gekauft
+en: , of which {0} bought
+fr: , dont {0} achetés
+
+de: \s− {0} Betriebe
+en: \s− {0} businesses
+fr: \s− {0} entreprises
+
+de: \s− {0} Mauerbau
+en: \s− {0} wall construction
+fr: \s− {0} remparts
+
+de: \s= {0} übrig
+en: \s= {0} left over
+fr: \s= {0} en trop
+
+de: \s= {0} fehlen
+en: \s= {0} missing
+fr: \s= {0} manquants
+
+de: {0}, je Umlauf ({1} Wochen) {2}. Der Konvoi bringt {3}.{4}
+en: {0}, {2} per round trip ({1} weeks). The convoy brings {3}.{4}
+fr: {0}, {2} par rotation ({1} semaines). Le convoi apporte {3}.{4}
+
+de: {0}, je Umlauf ({1} Wochen) {2}.\s
+en: {0}, {2} per round trip ({1} weeks).\s
+fr: {0}, {2} par rotation ({1} semaines).\s
+
+de: Der Konvoi lädt {0}
+en: The convoy loads {0}
+fr: Le convoi charge {0}
+
+de: ; mehr wird anderswo nicht gebraucht, {0} bleiben hier.
+en: ; no more is needed elsewhere, {0} stay here.
+fr: ; il n'en faut pas plus ailleurs, {0} restent ici.
+
+de: ; {0} bleiben hier.
+en: ; {0} stay here.
+fr: ; {0} restent ici.
+
+de: Alle Datentabellen des Spiels, jedes Byte einzeln beschrieben.\s
+en: All data tables of the game, every byte described.\s
+fr: Toutes les tables de données du jeu, chaque octet décrit.\s
+
+de: Die wichtigen Angaben stehen aufbereitet auf den übrigen Seiten.
+en: The important information is presented on the other pages.
+fr: Les informations importantes sont présentées sur les autres pages.
+
+de: {0} von {1} Datensätzen
+en: {0} of {1} records
+fr: {0} enregistrements sur {1}
+
+de: \s· {0} freie Plätze sind nicht aufgeführt
+en: \s· {0} free slots are not listed
+fr: \s· {0} places libres ne sont pas listées
+
+de: Bedeutung bekannt: {0} %, vermutet: {1} %, offen: {2} %, vom Spiel ungenutzt: {3} %.\s
+en: Meaning known: {0}%, presumed: {1}%, open: {2}%, not used by the game: {3}%.\s
+fr: Signification connue : {0} %, supposée : {1} %, inconnue : {2} %, inutilisé par le jeu : {3} %.\s
+
+de: Lies zuerst die Spieldaten ein.
+en: Read the game data first.
+fr: Lisez d'abord les données du jeu.
+
+de: Seewege nicht lesbar; es gelten die Fahrzeiten der Datei „Distances.csv“.
+en: Sea routes not readable; the travel times of the file “Distances.csv” apply.
+fr: Trajets en mer illisibles ; les durées du fichier « Distances.csv » s'appliquent.
+
+de: Markiere ein Lager, damit jeder Stadt eine Versorgungsroute zugeordnet wird.
+en: Mark a warehouse so that each town is assigned a supply route.
+fr: Cochez un entrepôt pour que chaque ville reçoive une route d'approvisionnement.
+
+de: Flussstadt: Nur Schniggen und Kraier kommen in den Hafen.
+en: River town: only Snaikkas and Crayers can enter the harbour.
+fr: Ville fluviale : seuls les Snaikkas et les Crayers entrent au port.
+
+de: Benötigter Laderaum
+en: Required capacity
+fr: Capacité nécessaire
+
+de: unbekannter Fehler
+en: unknown error
+fr: erreur inconnue
+
+de: Lies zuerst die Spieldaten ein, bevor du Routen exportierst.
+en: Read the game data before you export routes.
+fr: Lisez les données du jeu avant d'exporter des routes.
+
+de: Es ist keine Stadt für den Export ausgewählt. Kreuze unter „Städte & Routen“ mindestens eine an, die ein anderes Lager versorgt.
+en: No town is selected for the export. Under “Towns & routes”, tick at least one that is supplied by another warehouse.
+fr: Aucune ville n'est choisie pour l'exportation. Cochez sous « Villes et routes » au moins une ville approvisionnée par un autre entrepôt.
+
+de: {0} Tage
+en: {0} days
+fr: {0} jours
+
+de: Betriebstabellen konnten nicht geladen werden: {0}
+en: The business tables could not be loaded: {0}
+fr: Les tableaux des entreprises n'ont pas pu être chargés : {0}
+
+de: Für {0} fehlen die Konvoieinstellungen.
+en: The convoy settings for {0} are missing.
+fr: Il manque les réglages de convoi pour {0}.
+
+de: Das zugeordnete Regionallager von {0} ist nicht verfügbar.
+en: The regional warehouse assigned to {0} is not available.
+fr: L'entrepôt régional attribué à {0} n'est pas disponible.
+
+de: Die berechnete Menge für {0} in {1} ist zu groß.
+en: The calculated amount for {0} in {1} is too large.
+fr: La quantité calculée pour {0} à {1} est trop grande.
+
+de: Lage
+en: Situation
+fr: Situation
+
+de: Piraten in Sicht
+en: Pirates in sight
+fr: Pirates en vue
+
+de: Freie Kapitäne
+en: Captains for hire
+fr: Capitaines disponibles
+
+de: Volle Wohnhäuser
+en: Full houses
+fr: Maisons pleines
+
+de: Betriebe nicht ausgelastet
+en: Understaffed businesses
+fr: Entreprises en sous-effectif
+
+de: Rohstoffe unter Wochenvorrat
+en: Raw materials below one week
+fr: Matières premières sous une semaine
+
+de: Kein eigenes Kontor
+en: No own trading office
+fr: Pas de comptoir
+
+de: Pechvorrat
+en: Pitch stock
+fr: Stock de poix
+
+de: Ohne Konvoi
+en: Without convoy
+fr: Sans convoi
+
+de: Unklarer Schiffsstatus
+en: Unclear ship status
+fr: Statut de navire incertain
+
+de: Mauerbau-Tag
+en: Wall-building day
+fr: Jour des remparts
+
+de: noch frei
+en: still free
+fr: encore libre
+
+de: alle Städte
+en: all towns
+fr: toutes les villes
+
+de: Ziegel, Holz und Eisenwaren für den Mauerbau bereithalten
+en: Have bricks, timber and iron goods ready for wall construction
+fr: Tenez prêts tuiles, bois et métal pour les remparts
+
+de: Hungersnot droht
+en: Threat of famine
+fr: Famine imminente
+
+de: ; es fehlt Getreide, Fleisch oder Fisch
+en: ; grain, meat or fish are missing
+fr: ; il manque des céréales, de la viande ou du poisson
+
+de: Mit Geldgeschenken oder Warenlieferungen an den Landesfürsten lässt sich das abwenden.
+en: Gifts of money or goods deliveries to the prince can avert this.
+fr: Des dons d'argent ou des livraisons au prince permettent de l'éviter.
+
+de: deine Stadt
+en: your town
+fr: votre ville
+
+de: Neue Wohnhäuser lassen die Stadt weiter wachsen.
+en: New houses let the town keep growing.
+fr: De nouvelles maisons permettent à la ville de continuer à grandir.
+
+de: noch keine Pechnasen; aber auch Schützen gießen Pech, bis zu 40 Fass je Belagerung
+en: no pitch shoots yet; but archers pour pitch as well, up to 40 barrels per siege
+fr: pas encore de mâchicoulis ; mais les tireurs versent aussi de la poix, jusqu'à 40 tonneaux par siège
+
+de: Der Warenkauf der Stadt hängt nicht davon ab, wohl aber Sold, Mauerbau und Auslieger.
+en: The town's purchases do not depend on it, but pay, wall construction and outriggers do.
+fr: Les achats de la ville n'en dépendent pas, mais la solde, les remparts et les navires loués en dépendent.
+
+de: Du hast hier noch kein Kontor
+en: You have no trading office here yet
+fr: Vous n'avez pas encore de comptoir ici
+
+de: in keiner deiner aktiven Autorouten
+en: in none of your active automatic trade routes
+fr: dans aucune de vos routes actives de commerce automatique
+
+de: weniger als ein Wochenbedarf
+en: less than one week's demand
+fr: moins d'une semaine de besoins
+
+de: Es fehlen Arbeiter; mehr Zuzug bringen freie Wohnungen für Arme und zufriedene Bürger.
+en: Workers are missing; free housing for the poor and satisfied citizens attract more people.
+fr: Il manque des ouvriers ; des logements libres pour les pauvres et des citoyens satisfaits attirent du monde.
+
+de: Vorrat im Kontor und Wochenbedarf deiner Betriebe, abzüglich eigener Produktion
+en: Stock in the office and weekly demand of your businesses, less own production
+fr: Stock au comptoir et besoins hebdomadaires de vos entreprises, moins votre production
+
+de: Du darfst hier eins bauen.
+en: You may build one here.
+fr: Vous pouvez en construire un ici.
+
+de: \s(im Bau)
+en: \s(under construction)
+fr: \s(en construction)
+
+de: {0} von {1} Hinweisen, {2} davon dringend (rot)
+en: {0} of {1} items, {2} of them urgent (red)
+fr: {0} points sur {1}, dont {2} urgents (rouge)
+
+de: {0} Einwohner
+en: {0} inhabitants
+fr: {0} habitants
+
+de: \s({0} Tage ab Annahme)
+en: \s({0} days from acceptance)
+fr: \s({0} jours dès l'acceptation)
+
+de: Wohlwollen {0}: Belagerung droht ab {1}
+en: Goodwill {0}: threat of siege from {1}
+fr: Niveau de bienveillance {0} : siège à craindre dès {1}
+
+de: {0}: {1} {2} auf dem Markt
+en: {0}: {1} {2} on the market
+fr: {0} : {1} {2} sur le marché
+
+de: Kaufpreis {0}; aus dem ungewöhnlich hohen Bestand abgeleitet
+en: Buying price {0}; inferred from the unusually high stock
+fr: Prix d'achat {0} ; déduit du stock inhabituellement élevé
+
+de: {0} von {1} Fass Pech
+en: {0} of {1} barrels of pitch
+fr: {0} tonneaux de poix sur {1}
+
+de: {0} Pechnasen; eine Belagerung verbraucht bis zu 40 Fass
+en: {0} pitch shoots; a siege uses up to 40 barrels
+fr: {0} mâchicoulis ; un siège utilise jusqu'à 40 tonneaux
+
+de: {0} Goldstücke, weniger als ein Wochensold
+en: {0} gold pieces, less than one week's pay
+fr: {0} pièces d'or, moins d'une semaine de solde
+
+de: bei {0}
+en: near {0}
+fr: près de {0}
+
+de: Karte {0}, {1}
+en: Map {0}, {1}
+fr: Carte {0}, {1}
+
+de: Status 0x{0:X3}: {1}
+en: Status 0x{0:X3}: {1}
+fr: Statut 0x{0:X3} : {1}
+
+de: ganz ausverkauft: {0}
+en: completely sold out: {0}
+fr: entièrement épuisé : {0}
+
+de: {0} {1}% ({2} von {3})
+en: {0} {1}% ({2} of {3})
+fr: {0} {1}% ({2} sur {3})
+
+de: {0} ({1} von\s
+en: {0} ({1} of\s
+fr: {0} ({1} sur\s
+
+de: Dafür musst du hier erst Händler werden: {0}
+en: You must first become a Trader here: {0}
+fr: Vous devez d'abord devenir Marchand ici : {0}
+
+de: Stadtmauer {0}
+en: Town wall {0}
+fr: Remparts {0}
+
+de: Hafenverteidigung {0} von {1}
+en: Harbour defence {0} of {1}
+fr: Défense du port {0} sur {1}
+
+de: Torgeschütze {0} von {1}
+en: Gate guns {0} of {1}
+fr: Pièces des portes {0} sur {1}
+
+de: Pechnasen {0} von {1}
+en: Pitch shoots {0} of {1}
+fr: Mâchicoulis {0} sur {1}
+
+de: Kirche Stufe {0}
+en: Church level {0}
+fr: Église niveau {0}
+
+de: \s(es fehlen {0})
+en: \s(missing: {0})
+fr: \s(il manque {0})
+
+de: Überlandhandel nach {0}
+en: Overland Trade Office to {0}
+fr: Commerce par terre vers {0}
+
+de: Mit nur einer Region gibt es keinen Ausgleich. Markiere unter „Städte & Routen“ mehrere Lager, um die Hanse in Regionen zu teilen.
+en: With only one region there is no balancing. Mark several warehouses under “Towns & routes” to divide the Hanse into regions.
+fr: Avec une seule région, il n'y a rien à équilibrer. Cochez plusieurs entrepôts sous « Villes et routes » pour diviser la Hanse en régions.
+
+de: Zurzeit hat keine Region etwas übrig, das einer anderen fehlt.
+en: At present no region has anything to spare that another one lacks.
+fr: Pour le moment, aucune région n'a en trop ce qui manque à une autre.
+
+de: Hat eine Region mehr von einer Ware, als sie selbst braucht, und fehlt sie einer anderen, plant P3Tool dafür eine Lieferung von Lager zu Lager.\s
+en: If a region has more of some goods than it needs and another region lacks them, P3Tool plans a delivery from warehouse to warehouse.\s
+fr: Si une région a plus d'une marchandise qu'il ne lui en faut et qu'une autre en manque, P3Tool prévoit une livraison d'entrepôt à entrepôt.\s
+
+de: Die Datei enthält die Menge je Umlauf mit der heutigen Herstellung. Exportiere die Routen erneut, wenn neue Betriebe dazugekommen sind.
+en: The file contains the amount per round trip at today's production. Export the routes again when new businesses have been added.
+fr: Le fichier contient la quantité par rotation avec la production actuelle. Exportez de nouveau les routes quand de nouvelles entreprises s'ajoutent.
+
+de: Wird nicht geschrieben: „Auch Routen zwischen den Lagern exportieren“ ist aus.
+en: Not written: “Also export routes between the warehouses” is off.
+fr: Non écrit : « Exporter aussi les routes entre entrepôts » est désactivé.
+
+de: Wird nicht geschrieben: Der Haken „Exportieren“ fehlt.
+en: Not written: “Export” is not ticked.
+fr: Non écrit : la case « Exporter » n'est pas cochée.
+
+de: Wird nicht geschrieben: Heute gibt es noch nichts auszugleichen.
+en: Not written: there is nothing to balance yet today.
+fr: Non écrit : il n'y a encore rien à équilibrer aujourd'hui.
+
+de: „In Routen-Datei exportieren“ schreibt je Lagerpaar eine Datei in den Ordner „{0}“. Damit das Spiel sie findet, kopiere sie in dessen Ordner „Save\AutoRoute“.\s
+en: “Export to route files” writes one file per pair of warehouses to the folder “{0}”. For the game to find it, copy it to the game's folder “Save\AutoRoute”.\s
+fr: « Exporter les fichiers de route » écrit un fichier par paire d'entrepôts dans le dossier « {0} ». Pour que le jeu le trouve, copiez-le dans son dossier « Save\AutoRoute ».\s
+
+de: Keine Aufträge gefunden.
+en: No missions found.
+fr: Aucune mission trouvée.
+
+de: Bei freien Aufträgen gilt die Frist für eine Annahme heute. Das Spiel nennt vor der Annahme nur die Region.
+en: For free missions the deadline applies if you accept today. Before acceptance the game only names the region.
+fr: Pour les missions libres, le délai vaut pour une acceptation aujourd'hui. Avant l'acceptation, le jeu n'indique que la région.
+
+de: Wähle links eine Autoroute.
+en: Choose an automatic trade route on the left.
+fr: Choisissez à gauche une route de commerce automatique.
+
+de: Politik und Termine
+en: Politics and events
+fr: Politique et échéances
+
+de: Eldermann (Hansevorsitzender)
+en: Alderman (head of the Hanse)
+fr: Échevin (président de la Hanse)
+
+de: Nächste Eldermannwahl
+en: Next election of the Alderman
+fr: Prochaine élection de l'échevin
+
+de: Nächste Wahl in der Heimatstadt
+en: Next election in the home town
+fr: Prochaine élection dans la ville d'origine
+
+de: Lieferprämie
+en: Delivery bonus
+fr: Prime de livraison
+
+de: Preisgarantie
+en: Price guarantee
+fr: Garantie de prix
+
+de: kein Verwalter
+en: no administrator
+fr: pas d'administrateur
+
+de: keiner Stadt
+en: no town
+fr: aucune ville
+
+de: Bürgermeister von
+en: Lord Mayor of
+fr: Maire de
+
+de: Stadtherr von
+en: Lord of the town of
+fr: Seigneur de la ville de
+
+de: Angenommener Hanseauftrag
+en: Accepted Hanse mission
+fr: Mission de la Hanse acceptée
+
+de: Ruf bei Matrosen
+en: Reputation among sailors
+fr: Réputation auprès des marins
+
+de: Wachen (Kosten je Tag)
+en: Guards (cost per day)
+fr: Gardes (coût par jour)
+
+de: Gemieteter Lagerraum
+en: Rented storage
+fr: Stockage loué
+
+de: nicht angesetzt
+en: not scheduled
+fr: non fixée
+
+de: heute
+en: today
+fr: aujourd'hui
+
+de: morgen
+en: tomorrow
+fr: demain
+
+de: Die Stadt ist gefallen.
+en: The town has fallen.
+fr: La ville est tombée.
+
+de: zerstört
+en: destroyed
+fr: détruite
+
+de: weder Zu- noch Wegzug
+en: no people moving in or out
+fr: ni arrivées ni départs
+
+de: Zuzug
+en: Moving in
+fr: Arrivées
+
+de: Wegzug
+en: Moving out
+fr: Départs
+
+de: \s(gedrosselt, der Markt ist voll)
+en: \s(reduced, the market is full)
+fr: \s(réduit, le marché est plein)
+
+de: Erfüllte Hanseaufträge
+en: Completed Hanse missions
+fr: Missions de la Hanse accomplies
+
+de: \s· genug für die Eldermannwahl
+en: \s· enough for the election of the Alderman
+fr: \s· assez pour l'élection de l'échevin
+
+de: Zuverlässigkeit
+en: Reliability
+fr: Fiabilité
+
+de: Ruhm
+en: Fame
+fr: Gloire
+
+de: Verbotene Städte
+en: Forbidden towns
+fr: Villes interdites
+
+de: \s· unter 4 melden sich keine neuen Matrosen; fällt auf 0, wenn du einen Kapitän entlässt
+en: \s· below 4 no new sailors sign on; falls to 0 when you dismiss a captain
+fr: \s· sous 4, plus aucun marin ne s'engage ; tombe à 0 si vous renvoyez un capitaine
+
+de: ruhig
+en: quiet
+fr: calme
+
+de: Stadtherr
+en: Lord of the town
+fr: Seigneur de la ville
+
+de: Nächste Wahl
+en: Next election
+fr: Prochaine élection
+
+de: Steuern
+en: Taxes
+fr: Taxes
+
+de: Dein Rang
+en: Your rank
+fr: Votre rang
+
+de: Hunger
+en: Hunger
+fr: Faim
+
+de: Tägliche Importe
+en: Daily imports
+fr: Importations quotidiennes
+
+de: Nächste Gewürzlieferung
+en: Next spice delivery
+fr: Prochaine livraison d'épices
+
+de: Straßen
+en: Roads
+fr: Rues
+
+de: Spitäler
+en: Hospitals
+fr: Hôpitaux
+
+de: Kapellen
+en: Chapels
+fr: Chapelles
+
+de: Hafenverteidigung
+en: Harbour defence
+fr: Défense du port
+
+de: Geschützen
+en: guns
+fr: pièces
+
+de: Torverteidigung
+en: Gate defence
+fr: Défense des portes
+
+de: Pechnasen
+en: Pitch shoots
+fr: Mâchicoulis
+
+de: Gebäude im Bau
+en: Buildings under construction
+fr: Bâtiments en construction
+
+de: vorhanden
+en: exists
+fr: existe
+
+de: fehlt
+en: missing
+fr: manque
+
+de: In dieser Stadt steht keine Werft, die Schiffe baut.
+en: There is no shipyard in this town that builds ships.
+fr: Aucun chantier naval de cette ville ne construit de navires.
+
+de: \s· Flussstadt: nur Schniggen und Kraier
+en: \s· river town: only Snaikkas and Crayers
+fr: \s· ville fluviale : seulement Snaikkas et Crayers
+
+de: nicht baubar
+en: cannot be built
+fr: non constructible
+
+de: Vorrat der Stadt
+en: Stock of the town
+fr: Stock de la ville
+
+de: Kauf kostet
+en: Buying costs
+fr: L'achat coûte
+
+de: Die Stadt hat nicht genug.
+en: The town does not have enough.
+fr: La ville n'en a pas assez.
+
+de: kein Markt
+en: no market
+fr: pas de marché
+
+de: Verkauf bringt
+en: Selling brings
+fr: La vente rapporte
+
+de: Sichere Rückzahlung
+en: Safe repayment
+fr: Remboursement sûr
+
+de: keines
+en: none
+fr: aucun
+
+de: Unter diesem Betrag aussichtslos
+en: Hopeless below this amount
+fr: Sans espoir sous ce montant
+
+de: Reicht immer
+en: Always enough
+fr: Suffit toujours
+
+de: Besonders großzügig
+en: Particularly generous
+fr: Particulièrement généreux
+
+de: Einwohner und Ansehen
+en: Inhabitants and reputation
+fr: Habitants et prestige
+
+de: Preis für die Spielleute
+en: Price of the musicians
+fr: Prix des musiciens
+
+de: Erwartete Gäste
+en: Expected guests
+fr: Invités attendus
+
+de: \s(Hungersnot: doppelter Verbrauch)
+en: \s(famine: double consumption)
+fr: \s(famine : consommation double)
+
+de: alle 6 Waren reichen: +1,5 · 4 bis 5: +1 · 2 bis 3: +0,5 · weniger: −1
+en: all 6 goods are sufficient: +1.5 · 4 to 5: +1 · 2 to 3: +0.5 · fewer: −1
+fr: les 6 marchandises suffisent : +1,5 · 4 à 5 : +1 · 2 à 3 : +0,5 · moins : −1
+
+de: Klicke zuerst auf „Jetzt aktualisieren“.
+en: First click “Refresh now”.
+fr: Cliquez d'abord sur « Actualiser ».
+
+de: \s(vollständig)
+en: \s(complete)
+fr: \s(complet)
+
+de: Häuser gesamt
+en: Houses in total
+fr: Maisons au total
+
+de: , Stadtherr
+en: , lord of the town
+fr: , seigneur de la ville
+
+de: Letzte Sondersteuer
+en: Last extra tax
+fr: Dernière taxe spéciale
+
+de: Eigener Rang
+en: Own rank
+fr: Votre rang
+
+de: Eigenes Ansehen
+en: Own reputation
+fr: Votre prestige
+
+de: Matrosen für dich
+en: Sailors for you
+fr: Marins pour vous
+
+de: Kirche (Stufe)
+en: Church (level)
+fr: Église (niveau)
+
+de: Stadtmauer (Stufe)
+en: Town wall (level)
+fr: Remparts (niveau)
+
+de: Wohnungen: nicht lesbar
+en: Housing: not readable
+fr: Logements : illisible
+
+de: Halte von „{0}“
+en: Stops of “{0}”
+fr: Escales de « {0} »
+
+de: {0} von {1} Einträgen
+en: {0} of {1} entries
+fr: {0} entrées sur {1}
+
+de: {0} aus {1}{2}
+en: {0} from {1}{2}
+fr: {0} de {1}{2}
+
+de: {0} (Frist: {1})
+en: {0} (deadline: {1})
+fr: {0} (délai : {1})
+
+de: Rang und Ansehen in {0}
+en: Rank and reputation in {0}
+fr: Rang et prestige à {0}
+
+de: {0} Last (1 Goldstück je Last und Tag)
+en: {0} loads (1 gold piece per load and day)
+fr: {0} boisseaux (1 pièce d'or par boisseau et par jour)
+
+de: in {0} Tagen
+en: in {0} days
+fr: dans {0} jours
+
+de: {0}, Ansehen {1}
+en: {0}, reputation {1}
+fr: {0}, prestige {1}
+
+de: {0} Angreifer gegen {1} Verteidiger ·\s
+en: {0} attackers against {1} defenders ·\s
+fr: {0} assaillants contre {1} défenseurs ·\s
+
+de: Zähler {0}; die Hungersnot endet unter {1}
+en: Counter {0}; the famine ends below {1}
+fr: Compteur {0} ; la famine cesse sous {1}
+
+de: Zähler {0}; über {1} beginnt eine Hungersnot
+en: Counter {0}; above {1} a famine begins
+fr: Compteur {0} ; au-dessus de {1}, une famine commence
+
+de: {0} im Schnitt {1} je Tag
+en: {0} {1} per day on average
+fr: {0} {1} par jour en moyenne
+
+de: \s· ab {0} kannst du Eldermann werden
+en: \s· from {0} you can become Alderman
+fr: \s· dès {0}, vous pouvez devenir échevin
+
+de: {0}% (dein Ansehen bei der Hanse)
+en: {0}% (your reputation with the Hanse)
+fr: {0}% (votre prestige auprès de la Hanse)
+
+de: als Entdecker {0} von {1:0},\s
+en: as an explorer {0} of {1:0},\s
+fr: comme explorateur {0} sur {1:0},\s
+
+de: im Kampf {0}, Zwielichtigkeit {1} von 250
+en: in combat {0}, shadiness {1} of 250
+fr: au combat {0}, mauvaise réputation {1} sur 250
+
+de: {0} von 20 (zeigt das Spiel nicht an)
+en: {0} of 20 (not shown by the game)
+fr: {0} sur 20 (non affiché par le jeu)
+
+de: Kopfsteuer {0}%
+en: Tax per head {0}%
+fr: Impôt par tête {0}%
+
+de: , letzte Sondersteuer {0}
+en: , last extra tax {0}
+fr: , dernière taxe spéciale {0}
+
+de: {0} Fass am {1}
+en: {0} barrels on {1}
+fr: {0} tonneaux le {1}
+
+de: {0}% ({1} von {2})
+en: {0}% ({1} of {2})
+fr: {0}% ({1} sur {2})
+
+de: {0} (reichen für {1} Einwohner)
+en: {0} (enough for {1} inhabitants)
+fr: {0} (suffit pour {1} habitants)
+
+de: {0} Beschäftigte · Aufschlag für Auslastung: {1}
+en: {0} employees · surcharge for workload: {1}
+fr: {0} employés · supplément selon l'activité : {1}
+
+de: etwa {0}
+en: about {0}
+fr: environ {0}
+
+de: {0} + Material (fehlt in der Stadt)
+en: {0} + material (missing in the town)
+fr: {0} + matériel (absent de la ville)
+
+de: Wohnungen zu {0}% belegt
+en: Housing {0}% occupied
+fr: Logements occupés à {0}%
+
+de: \s(gestellt von {0})
+en: \s(put forward by {0})
+fr: \s(déposée par {0})
+
+de: , {0} Goldstücke je Woche
+en: , {0} gold pieces per week
+fr: , {0} pièces d'or par semaine
+
+de: zurück {0}
+en: repay {0}
+fr: rembourser {0}
+
+de: {0} (im Schnitt {1} je {2})
+en: {0} ({1} per {2} on average)
+fr: {0} ({1} par {2} en moyenne)
+
+de: {0} Goldstücke
+en: {0} gold pieces
+fr: {0} pièces d'or
+
+de: \s· Stufe {0}: {1}% (im Bau)
+en: \s· level {0}: {1}% (under construction)
+fr: \s· niveau {0} : {1}% (en construction)
+
+de: {0} von {1} {2}{3}
+en: {0} of {1} {2}{3}
+fr: {0} sur {1} {2}{3}
+
+de: vorhanden (nach {0})
+en: exists (to {0})
+fr: existe (vers {0})
+
+de: fehlt (nach {0})
+en: missing (to {0})
+fr: manque (vers {0})
+
+de: {0}: Belegung
+en: {0}: occupancy
+fr: {0} : occupation
+
+de: {0}: Häuser (Anteil)
+en: {0}: houses (share)
+fr: {0} : maisons (part)
+
+de: Die Mauerbau-Tonüberwachung wurde bereits gestartet.
+en: The wall-building sound monitor is already running.
+fr: La surveillance sonore des remparts est déjà lancée.
+
+de: Die Mauerbau-Tonüberwachung wurde nicht rechtzeitig beendet.
+en: The wall-building sound monitor did not stop in time.
+fr: La surveillance sonore des remparts ne s'est pas arrêtée à temps.
+
+de: Ping konnte nicht abgespielt werden: {0}
+en: The sound could not be played: {0}
+fr: Le son n'a pas pu être joué : {0}
+
+de: Fehler bei der Mauerbau-Tonüberwachung; Überwachung läuft weiter: {0}
+en: Error in the wall-building sound monitor; it keeps running: {0}
+fr: Erreur de la surveillance sonore des remparts ; elle continue : {0}
+
+de: Schiffe suchen
+en: Search ships
+fr: Rechercher des navires
+
+de: Kneipen durchsuchen
+en: Search taverns
+fr: Rechercher dans les tavernes
+
+de: Die Grundlagen für das P3Tool habe ich in vielen Stunden und durchgemachten Nächten über Monate hinweg (bzw. eigentlich Jahren) mit eigenen Tests und viel Rumprobieren zusammengetragen. Viele Grundlagen stammen auch aus dem Patrizier-Forum (patrizierforum.net) und der „Tippsammlung 2010 & Handbucherweiterung zum Patrizier II-Add-On »Aufschwung der Hanse«“, dem Brasileiro-Tool 2.0 von 2010, einer Tabelle von Hopsing und von p3modding.github.io. Weitere Regeln und Werte wurden direkt aus dem Spiel ermittelt.
+en: I put together the groundwork for P3Tool over many hours and sleepless nights, for months on end (years, actually), with my own tests and a lot of trial and error. Much of it also comes from the Patrizier forum (patrizierforum.net) and the “Tippsammlung 2010 & Handbucherweiterung zum Patrizier II-Add-On »Aufschwung der Hanse«”, the Brasileiro-Tool 2.0 from 2010, a table by Hopsing and p3modding.github.io. Further rules and values were taken directly from the game.
+fr: J'ai réuni les bases de P3Tool pendant de longues heures et des nuits blanches, des mois durant (en fait des années), à force de tests personnels et de tâtonnements. Une grande partie provient aussi du forum Patrizier (patrizierforum.net) et de la « Tippsammlung 2010 & Handbucherweiterung zum Patrizier II-Add-On »Aufschwung der Hanse« », du Brasileiro-Tool 2.0 de 2010, d'un tableau de Hopsing et de p3modding.github.io. D'autres règles et valeurs ont été tirées directement du jeu.
+
+de: P3Tool steht unter der Lizenz CC BY-NC 4.0. Es darf unter Nennung meines Namens, HanseFox, und der Namen der unter Credits genannten Mitglieder des Patrizier-Forums sowie der Community von p3modding.github.io kopiert, verändert und weiterverarbeitet werden, solange dies nicht für kommerzielle Zwecke geschieht.
+en: P3Tool is licensed under CC BY-NC 4.0. It may be copied, changed and built upon as long as my name, HanseFox, the names of the members of the Patrizier forum listed under Credits and the community of p3modding.github.io are given and the use is not commercial.
+fr: P3Tool est publié sous la licence CC BY-NC 4.0. Il peut être copié, modifié et réutilisé à condition de citer mon nom, HanseFox, les noms des membres du forum Patrizier figurant dans les crédits ainsi que la communauté de p3modding.github.io, et tant que ce n'est pas à des fins commerciales.
+
+de: Briefkategorien
+en: Letter categories
+fr: Catégories de lettres
+
+de: Laufender Umlauf
+en: Current round
+fr: Tour en cours
+
+de: Letzter Umlauf
+en: Last round
+fr: Dernier tour
+
+de: Gewinn in 12 Monaten
+en: Profit in 12 months
+fr: Bénéfice sur 12 mois
+
+de: Gewinn und Verlust
+en: Profit and loss
+fr: Bénéfices et pertes
+
+de: Autorouten: Gewinn und Verlust
+en: Trade routes: profit and loss
+fr: Routes commerciales : bénéfices et pertes
+
+de: Jeder Umlauf zählt an dem Tag, an dem er endet. Verkäufe zählen als Einnahme, Einkäufe als Ausgabe; Löhne und Reparaturen sind nicht enthalten. Ein Verlust entsteht auch, wenn eine Route Waren nur ins eigene Kontor bringt.
+en: Each round counts on the day it ends. Sales count as income, purchases as expenses; wages and repairs are not included. A loss also arises when a route only brings goods to your own trading office.
+fr: Chaque tour compte le jour où il se termine. Les ventes comptent comme recettes, les achats comme dépenses ; les salaires et les réparations ne sont pas compris. Une perte apparaît aussi quand une route ne fait qu'apporter des marchandises à votre propre comptoir.
+
+de: Alle Routen zusammen
+en: All routes combined
+fr: Toutes les routes réunies
+
+de: Alle Routen einzeln
+en: All routes separately
+fr: Toutes les routes séparément
+
+de: Es gibt noch keinen Brief „Autohandel“. Er entsteht am Ende jedes Umlaufs einer Autoroute.
+en: There is no “Automatic trade” letter yet. One is written at the end of each round of a trade route.
+fr: Il n'y a pas encore de lettre « Commerce automatique ». Elle est créée à la fin de chaque tour d'une route commerciale.
+
+de: Aus {0} Briefen „Autohandel“ seit dem {1}, die das Spiel aufbewahrt.\s
+en: From {0} “Automatic trade” letters since {1} that the game keeps.\s
+fr: D'après {0} lettres « Commerce automatique » conservées par le jeu depuis le {1}.\s
+
+de: Er hört aus Altersgründen auf und verlässt das Schiff im Hafen. Rechtzeitig für Ersatz sorgen.
+en: He is retiring because of his age and will leave the ship in port. Find a replacement in good time.
+fr: Il prend sa retraite en raison de son âge et quittera le navire au port. Prévoyez un remplaçant à temps.
+
+de: Ab etwa 51½ Jahren kann ein Kapitän seinen Abschied nehmen; mit jedem Jahr wird es wahrscheinlicher.
+en: From about 51½ years of age a captain may retire; it becomes more likely with every year.
+fr: À partir d'environ 51 ans et demi, un capitaine peut prendre sa retraite ; c'est de plus en plus probable chaque année.
+
+de: {0}, {1} Jahre
+en: {0}, aged {1}
+fr: {0}, {1} ans
+
+de: {0}: Der Abschied steht an
+en: {0}: about to retire
+fr: {0} : départ imminent
+
+de: {0}: kann jederzeit aufhören
+en: {0}: may retire at any time
+fr: {0} : peut partir à tout moment
+
+de: Für „{0}“ gibt es noch keinen abgeschlossenen Umlauf.
+en: There is no completed round for “{0}” yet.
+fr: Il n'y a pas encore de tour terminé pour « {0} ».
+
+de: Aktueller Betrag
+en: Current amount
+fr: Montant actuel
+
+de: Zwei Ratsherren sind bestochen: Die Anklage wird fallen gelassen.
+en: Two councillors have been bribed: the charge will be dropped.
+fr: Deux conseillers sont soudoyés : l'accusation sera abandonnée.
+
+de: {0}: Urteil am {1} ({2})
+en: {0}: verdict on {1} ({2})
+fr: {0} : verdict le {1} ({2})
+
+de: Im Badhaus zwei Ratsherren bestechen, dann entfällt die Anklage; mit einem gelingt es in {0} von 100 Fällen.
+en: Bribe two councillors in the bath house and the charge is dropped; with one it works in {0} out of 100 cases.
+fr: Soudoyez deux conseillers aux bains et l'accusation tombe ; avec un seul, cela réussit dans {0} cas sur 100.
+
+de: Ein Ratsherr ist bestochen ({0} von 100 Fällen gehen gut aus); im Badhaus noch einen zweiten bestechen.
+en: One councillor has been bribed ({0} out of 100 cases end well); bribe a second one in the bath house.
+fr: Un conseiller est soudoyé ({0} cas sur 100 finissent bien) ; soudoyez-en un second aux bains.
+
+de: Preis je Ratsherr: {0} bis {1} Goldstücke.
+en: Price per councillor: {0} to {1} gold pieces.
+fr: Prix par conseiller : {0} à {1} pièces d'or.
+
+de: Die Strafe wäre {0} bis {1} Goldstücke, ohne Folgen für dein Ansehen.
+en: The fine would be {0} to {1} gold pieces, with no effect on your reputation.
+fr: L'amende serait de {0} à {1} pièces d'or, sans effet sur votre réputation.
+
+de: So funktioniert der Konvoiplaner
+en: How the convoy planner works
+fr: Comment fonctionne le planificateur de convois
+
+de: Lager wählen
+en: Choose a warehouse
+fr: Choisir un entrepôt
+
+de: Setze unter „Städte & Routen“ bei einer Stadt den Haken „Lager“. Von dort versorgen Konvois alle anderen Städte. Mehrere Lager teilen die Hanse in Regionen.
+en: Under “Towns & routes”, tick “Warehouse” for one town. Convoys supply all other towns from there. Several warehouses divide the Hanse into regions.
+fr: Sous « Villes et routes », cochez « Entrepôt » pour une ville. Des convois y approvisionnent toutes les autres villes. Plusieurs entrepôts divisent la Hanse en régions.
+
+de: Konvois zuordnen
+en: Assign convoys
+fr: Attribuer les convois
+
+de: P3Tool erkennt, welcher Konvoi schon zwischen Lager und Stadt fährt. Fehlt einer, sagt die Spalte „Laderaum“, wie groß er sein muss. Stelle ihn im Spiel zusammen.
+en: P3Tool recognises which convoy already sails between warehouse and town. If there is none, the “Capacity” column says how large it has to be. Put it together in the game.
+fr: P3Tool reconnaît le convoi qui navigue déjà entre l'entrepôt et la ville. S'il n'y en a pas, la colonne « Capacité » indique la taille nécessaire. Formez-le dans le jeu.
+
+de: Im Spiel laden
+en: Load in the game
+fr: Charger dans le jeu
+
+de: Kontorverwalter einstellen
+en: Instruct administrators
+fr: Régler les administrateurs
+
+de: Der Reiter „Kontorverwalter“ sagt Stadt für Stadt, was der Verwalter kaufen und verkaufen soll, damit die Konvois genug laden können.
+en: The “Administrators” tab tells you town by town what the administrator should buy and sell so that the convoys find enough cargo.
+fr: L'onglet « Administrateurs » indique ville par ville ce que l'administrateur doit acheter et vendre pour que les convois aient assez à charger.
+
+de: Export-Ordner öffnen
+en: Open export folder
+fr: Ouvrir le dossier d'export
+
+de: Routenordner des Spiels öffnen
+en: Open the game's route folder
+fr: Ouvrir le dossier des routes du jeu
+
+de: Verlängert jede Lieferung um so viele Tage, falls ein Konvoi später kommt. Richtwerte: 3 bis 5 Tage für Reparaturen und Umwege, mehrere Wochen für Häfen, die im Winter zufrieren oder belagert werden. Schalte dazu „Reste der letzten Lieferung zurückholen“ ein, sonst wächst der Vorrat mit jeder Fahrt.
+en: Makes every delivery last this many days longer in case a convoy is late. Rule of thumb: 3 to 5 days for repairs and detours, several weeks for ports that freeze in winter or are besieged. Also switch on “Take back what is left of the last delivery”, otherwise the stock grows with every trip.
+fr: Prolonge chaque livraison d'autant de jours au cas où un convoi serait en retard. Repères : 3 à 5 jours pour réparations et détours, plusieurs semaines pour les ports pris par les glaces ou assiégés. Activez aussi « Reprendre les restes de la dernière livraison », sinon le stock augmente à chaque voyage.
+
+de: Reserve für alle Städte:
+en: Reserve for all towns:
+fr: Réserve pour toutes les villes :
+
+de: Übernehmen
+en: Apply
+fr: Appliquer
+
+de: Reste der letzten Lieferung zurückholen
+en: Take back what is left of the last delivery
+fr: Reprendre les restes de la dernière livraison
+
+de: Lager
+en: Warehouse
+fr: Entrepôt
+
+de: Reserve (Tage)
+en: Reserve (days)
+fr: Réserve (jours)
+
+de: Auslastung
+en: Load
+fr: Charge
+
+de: Hinfahrt / Rückfahrt, berechnet aus Ladung und Laderaum des Konvois
+en: Outward / return trip, calculated from the cargo and the convoy's hold
+fr: Aller / retour, calculé d'après la cargaison et la cale du convoi
+
+de: Annahme, solange kein Konvoi feststeht: So voll soll er sein. Der Rest ist Luft für wachsende Städte.
+en: Assumption while no convoy is assigned: this is how full it should be. The rest is room for growing towns.
+fr: Hypothèse tant qu'aucun convoi n'est attribué : voici son remplissage prévu. Le reste est une marge pour des villes en croissance.
+
+de: Vorige Stadt
+en: Previous town
+fr: Ville précédente
+
+de: Der Ordner lässt sich nicht öffnen:\n{0}
+en: The folder cannot be opened:\n{0}
+fr: Impossible d'ouvrir le dossier :\n{0}
+
+de: {0} Dateien geschrieben ({1:HH:mm}).
+en: {0} files written ({1:HH:mm}).
+fr: {0} fichiers écrits ({1:HH:mm}).
+
+de: {0} (passt)
+en: {0} (all set)
+fr: {0} (en ordre)
+
+de: {0} ({1} zu ändern)
+en: {0} ({1} to change)
+fr: {0} ({1} à modifier)
+
+de: Der Dateiname nennt Spieldatum, Lager und Stadt, zum Beispiel 071227-Lue-Rig.
+en: The file name gives the game date, warehouse and town, for example 071227-Lue-Rig.
+fr: Le nom du fichier indique la date du jeu, l'entrepôt et la ville, par exemple 071227-Lue-Rig.
+
+de: keiner gefunden
+en: none found
+fr: aucun trouvé
+
+de: noch keiner
+en: none yet
+fr: pas encore
+
+de: Für ungültige Werte werden keine Lademengen berechnet.
+en: No cargo amounts are calculated for invalid values.
+fr: Aucune quantité n'est calculée pour des valeurs non valides.
+
+de: {0} ({1} Schiffe)
+en: {0} ({1} ships)
+fr: {0} ({1} navires)
+
+de: automatisch: {0}
+en: automatic: {0}
+fr: automatique : {0}
+
+de: {0} / {1}%
+en: {0} / {1}%
+fr: {0} / {1}%
+
+de: mindestens {0} Fass
+en: at least {0} barrels
+fr: au moins {0} tonneaux
+
+de: {0} von {1} Fass
+en: {0} of {1} barrels
+fr: {0} sur {1} tonneaux
+
+de: Konvoi zu klein: Es fehlen {0} Fass Laderaum.
+en: Convoy too small: {0} barrels of hold are missing.
+fr: Convoi trop petit : il manque {0} tonneaux de cale.
+
+de: Ohne „Reste zurückholen“ wächst der Vorrat mit jeder Fahrt.
+en: Without “Take back what is left” the stock grows with every trip.
+fr: Sans « Reprendre les restes », le stock augmente à chaque voyage.
+
+de: Die Reserve muss zwischen 0 und {0} Tagen liegen.
+en: The reserve must be between 0 and {0} days.
+fr: La réserve doit être comprise entre 0 et {0} jours.
+
+de: {0} (nicht gefunden)
+en: {0} (not found)
+fr: {0} (introuvable)
+
+de: Fahrzeiten nach der Rechnung des Spiels: Seeweg, langsamstes Schiff und Ladung (voll beladen 15% langsamer). Ein Umlauf ist Hin- und Rückfahrt, dazu je Hafen ein halber Tag für Ein- und Auslaufen und je Halt ein Vierteltag. Die Lademenge deckt für diese Zeit, was der Stadt nach Abzug ihrer gesamten Produktion fehlt.
+en: Travel times follow the game's own calculation: sea route, slowest ship and cargo (15% slower when fully loaded). A round trip is there and back, plus half a day per port for entering and leaving and a quarter of a day per stop. The cargo covers what the town lacks during that time after deducting its entire production.
+fr: Les durées suivent le calcul du jeu : trajet en mer, navire le plus lent et cargaison (15% plus lent à pleine charge). Une rotation comprend l'aller et le retour, plus une demi-journée par port pour l'entrée et la sortie et un quart de journée par escale. La cargaison couvre ce qui manque à la ville pendant ce temps, une fois toute sa production déduite.
+
+de: Steht der Konvoi fest, rechnet P3Tool mit seinem echten Laderaum und seinem langsamsten Schiff: Je voller er ist, desto langsamer fährt er, und desto mehr muss er bringen. Ohne Konvoi gilt die angenommene Auslastung, und „Laderaum“ nennt die Größe, die du brauchst.
+en: Once the convoy is known, P3Tool uses its real hold and its slowest ship: the fuller it is, the slower it sails, and the more it has to bring. Without a convoy the assumed load applies, and “Capacity” tells you the size you need.
+fr: Une fois le convoi connu, P3Tool utilise sa cale réelle et son navire le plus lent : plus il est chargé, plus il est lent, et plus il doit apporter. Sans convoi, la charge supposée s'applique et « Capacité » indique la taille nécessaire.
+
+de: Waren, die täglich von außerhalb der Hanse kommen. Zeige auf eine Stadt, um die Mengen zu sehen. Mehr dazu unter „Warenbilanz“, Reiter „Importe“.
+en: Goods that arrive every day from outside the Hanse. Point at a town to see the amounts. More on this under “Goods balance”, “Imports” tab.
+fr: Marchandises qui arrivent chaque jour de l'extérieur de la Hanse. Pointez une ville pour voir les quantités. Plus de détails sous « Bilan des marchandises », onglet « Importations ».
+
+de: Dein Rang in deiner Heimatstadt
+en: Your rank in your home town
+fr: Votre rang dans votre ville natale
+
+de: Ratsherren im Badhaus
+en: Councillors in the bath house
+fr: Conseillers aux bains
+
+de: Neuer Besuch lohnt
+en: Next visit worthwhile
+fr: Prochaine visite utile
+
+de: Zurzeit da
+en: Present now
+fr: Présents
+
+de: 1 Ratsherr da
+en: 1 councillor there
+fr: 1 conseiller présent
+
+de: {0} Ratsherren da
+en: {0} councillors there
+fr: {0} conseillers présents
+
+de: Wer badet, würfelt das Spiel erst aus, wenn du das Badhaus betrittst: Jeder der vier Ratsherren ist mit {0}% da, mindestens einer mit {1}%. Beim Verlassen beginnt ein Tag Wartezeit, auch nach einem zu frühen Besuch.
+en: The game only decides who is bathing when you enter the bath house: each of the four councillors is there with {0}% probability, at least one with {1}%. Leaving starts a one-day wait, even if you came too early.
+fr: Le jeu ne tire au sort les baigneurs qu’à votre entrée aux bains : chacun des quatre conseillers est présent avec {0}% de probabilité, au moins un avec {1}%. En sortant, une attente d’un jour commence, même si vous êtes venu trop tôt.
+
+de: jetzt
+en: now
+fr: maintenant
+
+de: niemand
+en: nobody
+fr: personne
+
+de: Badhaus: neuer Besuch
+en: Bath house: next visit
+fr: Bains : prochaine visite
+
+de: Neuer Badhausbesuch: {0}.
+en: Next bath house visit: {0}.
+fr: Prochaine visite aux bains : {0}.
+
+de: Dein Ehepartner oder der Stand der Vermittlung, dazu alle Porträts und was sie an Ansehen bringen.
+en: Your spouse or the current state of the matchmaking, plus all portraits and the reputation they bring.
+fr: Votre conjoint ou l'état de l'entremise, avec tous les portraits et le prestige qu'ils apportent.
+
+de: bekannt
+en: known
+fr: connu
+
+de: beliebt
+en: respected
+fr: très apprécié
+
+de: äußerst beliebt
+en: extremely respected
+fr: extrêmement populaire
+
+de: Beste Stufe: Zusagen lohnt sich.
+en: Best level: worth accepting.
+fr: Meilleur niveau : acceptez.
+
+de: Mittlere Stufe: ein kleiner Gewinn an Ansehen. Absagen lohnt nur, wenn du auf eine bessere Partie warten willst.
+en: Middle level: a small gain in reputation. Declining only pays if you want to wait for a better match.
+fr: Niveau moyen : un petit gain de prestige. Refuser n'est utile que si vous voulez attendre un meilleur parti.
+
+de: Bringt kein Ansehen, nur die Mitgift. Wer Ansehen möchte, sagt ab und wartet auf das nächste Angebot.
+en: Brings no reputation, only the dowry. If you want reputation, decline and wait for the next offer.
+fr: N'apporte aucun prestige, seulement la dot. Si vous voulez du prestige, refusez et attendez la prochaine offre.
+
+de: Die Angaben zur Heirat sind nicht lesbar.
+en: The marriage details cannot be read.
+fr: Les données du mariage sont illisibles.
+
+de: Deine Frau
+en: Your wife
+fr: Votre épouse
+
+de: Dein Mann
+en: Your husband
+fr: Votre époux
+
+de: Unverheiratet
+en: Unmarried
+fr: Célibataire
+
+de: Verlobt
+en: Engaged
+fr: Fiançailles
+
+de: Aus
+en: From
+fr: De
+
+de: Brief mit Porträt kommt am
+en: Letter with portrait arrives on
+fr: Lettre avec portrait le
+
+de: Antworten bis
+en: Reply by
+fr: Répondre avant le
+
+de: Vermittler prüft wieder am
+en: Broker checks again on
+fr: Prochain passage de l'entremetteur
+
+de: Chance auf ein Angebot
+en: Chance of an offer
+fr: Chance d'une offre
+
+de: Bei den Bürgern
+en: Among the citizens
+fr: Auprès des habitants
+
+de: Ansehen in {0}
+en: Reputation in {0}
+fr: Prestige à {0}
+
+de: kein Gewinn
+en: no gain
+fr: aucun gain
+
+de: , mit Waren beladen
+en: , loaded with goods
+fr: , avec des marchandises à bord
+
+de: Der Bonus zählt nur in {0}. Er bleibt, solange ihr verheiratet seid, und verblasst nicht.
+en: The bonus only counts in {0}. It lasts as long as you are married and does not fade.
+fr: Le bonus ne compte qu'à {0}. Il dure tant que vous êtes mariés et ne s'estompe pas.
+
+de: Diese Ehe bringt kein Ansehen.
+en: This marriage brings no reputation.
+fr: Ce mariage n'apporte aucun prestige.
+
+de: Suchen kannst du selbst nicht: Der Heiratsvermittler meldet sich per Brief.
+en: You cannot search yourself: the marriage broker contacts you by letter.
+fr: Vous ne pouvez pas chercher vous-même : l'entremetteur vous écrit.
+
+de: Wer es ist, lost das Spiel erst aus, wenn du annimmst. Jede Stufe ist gleich wahrscheinlich.
+en: The game only draws the person once you accept. Every level is equally likely.
+fr: Le jeu ne tire la personne au sort que lorsque vous acceptez. Chaque niveau est aussi probable.
+
+de: Zur Hochzeit gehört ein Fest in {0}: Lege rechtzeitig die Waren in dein Kontor (siehe Rechner „Fest ausrichten“).
+en: The wedding includes a celebration in {0}: store the goods in your trading office in time (see calculator “Hold a celebration”).
+fr: Le mariage comprend une fête à {0} : stockez les marchandises à temps dans votre comptoir (voir le calcul « Organiser une fête »).
+
+de: +{0} Ansehen
+en: +{0} reputation
+fr: +{0} de prestige
+
+de: kein Ansehen
+en: no reputation
+fr: aucun prestige
+
+de: Hohe Anerkennung bei vielen Ratsherren.
+en: High respect among many councillors.
+fr: Grand respect de nombreux conseillers.
+
+de: Nur mit wenigen Ratsherren in Kontakt.
+en: In contact with only a few councillors.
+fr: En contact avec quelques rares conseillers.
+
+de: Hat mit den Ratsherren nichts zu tun.
+en: Has nothing to do with councillors.
+fr: Aucun contact avec les conseillers.
+
+de: Mitgiftschiffe: Zustand {0} bis {1}%
+en: Dowry ships: condition {0} to {1}%
+fr: Navires de la dot : état de {0} à {1}%
+
+de: Kommt in {0} von {1} Fällen
+en: Appears in {0} out of {1} cases
+fr: Apparaît dans {0} cas sur {1}
+
+de: Heiratsvermittler: Antworten bis {0}
+en: Marriage broker: reply by {0}
+fr: Entremetteur : répondre avant le {0}
+
+de: Die Vermittlung kostet {0} Goldstücke. Wer es ist, erfährst du nach dem Annehmen.
+en: The broker charges {0} gold pieces. You learn who it is after accepting.
+fr: L'entremise coûte {0} pièces d'or. Vous saurez de qui il s'agit après avoir accepté.
+
+de: {0}: Brief kommt am {1}
+en: {0}: letter arrives on {1}
+fr: {0} : lettre attendue le {1}
+
+de: {0}: Antworten bis {1}
+en: {0}: reply by {1}
+fr: {0} : répondre avant le {1}
+
+de: +{0} Ansehen in deiner Heimatstadt.\s
+en: +{0} reputation in your home town.\s
+fr: +{0} de prestige dans votre ville natale.\s
+
+de: Wer bringt wie viel Ansehen?
+en: Who brings how much reputation?
+fr: Qui apporte combien de prestige ?
+
+de: Rot umrandet: dein Ehepartner oder das laufende Angebot. Das Ansehen zählt nur in deiner Heimatstadt.
+en: Framed in red: your spouse or the current offer. The reputation only counts in your home town.
+fr: Encadré en rouge : votre conjoint ou l'offre en cours. Le prestige ne compte que dans votre ville natale.
+
+de: So läuft eine Heirat ab
+en: How a marriage works
+fr: Déroulement d'un mariage
+
+de: 1. Etwa alle drei Monate prüft der Heiratsvermittler, ob er dir schreibt. Firmenwert und Ansehen erhöhen die Chance; ab einem Ruf im Kampf von 20 schreibt er nicht mehr.
+en: 1. About every three months the marriage broker decides whether to write to you. Company value and reputation raise the chance; from a combat reputation of 20 he stops writing.
+fr: 1. Tous les trois mois environ, l'entremetteur décide s'il vous écrit. La valeur de l'entreprise et le prestige augmentent la chance ; à partir d'une réputation au combat de 20, il n'écrit plus.
+
+de: 2. Nimmst du an und bezahlst, lost das Spiel aus, wer es ist. Nach 2 bis 8 Tagen kommt der zweite Brief mit dem Porträt; P3Tool zeigt die Person schon vorher.
+en: 2. If you accept and pay, the game draws the person. The second letter with the portrait arrives after 2 to 8 days; P3Tool shows the person even before that.
+fr: 2. Si vous acceptez et payez, le jeu tire la personne au sort. La seconde lettre avec le portrait arrive après 2 à 8 jours ; P3Tool montre la personne dès avant.
+
+de: 3. Den zweiten Brief darfst du ablehnen. Verloren sind nur die Vermittlungskosten; das nächste Angebot kann aber Monate dauern.
+en: 3. You may decline the second letter. You only lose the broker's fee, but the next offer can take months.
+fr: 3. Vous pouvez refuser la seconde lettre. Vous ne perdez que les frais d'entremise, mais la prochaine offre peut prendre des mois.
+
+de: 4. Nach der Zusage ist in 14 bis 21 Tagen Hochzeit. Dann gibt es die Mitgift, und zum Fest sollten genug Waren in deinem Kontor liegen.
+en: 4. The wedding takes place 14 to 21 days after you accept. You then receive the dowry, and enough goods for the celebration should be in your trading office.
+fr: 4. Le mariage a lieu 14 à 21 jours après votre accord. Vous recevez alors la dot, et votre comptoir doit contenir assez de marchandises pour la fête.
+
+de: Spalten dieser Tabelle ein- und ausblenden. Auch per Rechtsklick auf einen Spaltenkopf.
+en: Show or hide columns of this table. You can also right-click a column header.
+fr: Affiche ou masque les colonnes de ce tableau. Fonctionne aussi par clic droit sur un en-tête de colonne.
+
+de: Ware: Bestand in deinen Kontoren
+en: Good: stock in your trading offices
+fr: Marchandise : stock dans vos comptoirs
+
+de: Für deine Heimatstadt führt das Spiel den Verlauf selbst; dort ist er auch ohne Aufzeichnung vollständig.
+en: The game itself keeps this history for your home town, so it is complete there even without recording.
+fr: Pour votre ville natale, le jeu tient lui-même cet historique ; il y est donc complet même sans enregistrement.
+
+de: Kopiere die Dateien in den Routenordner des Spiels. Wähle im Spiel den Konvoi aus, öffne den automatischen Handel (Waage), lade die Route und schalte ihn ein.
+en: Copy the files into the game's route folder. In the game, select the convoy, open automatic trade (scales), load the route and switch it on.
+fr: Copiez les fichiers dans le dossier des routes du jeu. Dans le jeu, choisissez le convoi, ouvrez le commerce automatique (balance), chargez la route et activez-la.
+
+de: Waren anzeigen:
+en: Show goods:
+fr: Afficher les marchandises :
+
+de: Keine Ware
+en: No goods
+fr: Aucune marchandise
+
+de: Jede Ware in eigener Grafik
+en: Separate chart for each good
+fr: Un graphique par marchandise
+
+de: Werte anzeigen:
+en: Show values:
+fr: Afficher les valeurs :
+
+de: Zinsstufe 1
+en: Interest level 1
+fr: Intérêt niveau 1
+
+de: Zinsstufe 2
+en: Interest level 2
+fr: Intérêt niveau 2
+
+de: Zinsstufe 3
+en: Interest level 3
+fr: Intérêt niveau 3
+
+de: Zinsstufe 4
+en: Interest level 4
+fr: Intérêt niveau 4
+
+de: Zinsstufe 5
+en: Interest level 5
+fr: Intérêt niveau 5
+
+de: Wähle mindestens eine Ware aus.
+en: Select at least one good.
+fr: Sélectionnez au moins une marchandise.
+
+de: Für diese Auswahl gibt es noch keine Werte.
+en: There are no values for this selection yet.
+fr: Il n'y a pas encore de valeurs pour cette sélection.
+
+de: Auslastung oder Reserve sind ungültig.
+en: Load or reserve is invalid.
+fr: Charge ou réserve non valide.
+
+de: Auslastung oder Reserve von {0} sind ungültig.
+en: Load or reserve of {0} is invalid.
+fr: Charge ou réserve de {0} non valide.
+
+de: Vergebbare Kredite
+en: Loans you can grant
+fr: Prêts à accorder
+
+de: Verkaufbare Anteile
+en: Shares you can sell
+fr: Parts à vendre
+
+de: Rückkaufbare Anteile
+en: Shares you can buy back
+fr: Parts à racheter
+
+de: {0}% für {1} Goldstücke
+en: {0}% for {1} gold pieces
+fr: {0}% pour {1} pièces d'or
+
+de: Die Auslastung ist ungültig.
+en: The load is invalid.
+fr: Le chargement n'est pas valide.
+
+de: Die nächstgelegenen Lager kommen zuerst an die Reihe. Je Lagerpaar fährt ein Konvoi hin und zurück; Auslastung und langsamstes Schiff gelten für beide Richtungen.\n
+en: The nearest warehouses come first. One convoy per pair of warehouses sails there and back; load and slowest ship apply to both directions.\n
+fr: Les entrepôts les plus proches passent en premier. Un convoi par paire d'entrepôts fait l'aller-retour ; le chargement et le navire le plus lent valent pour les deux sens.\n
+
+de: Die Auslastung der Route {0} – {1} ist ungültig. Ändere sie unter „Ausgleich der Regionen“.
+en: The load of the route {0} – {1} is invalid. Change it under “Balancing the regions”.
+fr: Le chargement de la route {0} – {1} n'est pas valide. Modifiez-le sous « Équilibre des régions ».
+
+de: Setze unter „Städte & Routen“ bei jeder Stadt, für die du eine Routen-Datei brauchst, den Haken „Exportieren“. Der Knopf unten schreibt dann je Stadt eine Datei mit der fertigen Autoroute: alle Halte, Waren und Mengen.
+en: Under “Towns & routes”, tick “Export” for every town that needs a route file. The button below then writes one file per town with the complete automatic route: all stops, goods and amounts.
+fr: Sous « Villes et routes », cochez « Exporter » pour chaque ville qui a besoin d'un fichier de route. Le bouton ci-dessous écrit alors un fichier par ville avec la route automatique complète : escales, marchandises et quantités.
+
+de: Haken gesetzt: „In Routen-Datei exportieren“ schreibt für diese Stadt eine Routen-Datei (.rou) mit der fertigen Autoroute für ihren Konvoi. Ohne Haken entsteht für diese Stadt keine Datei. Berechnet wird sie trotzdem.
+en: Ticked: “Export to route file” writes a route file (.rou) for this town with the complete automatic route for its convoy. Unticked: no file is written for this town. It is still calculated.
+fr: Coché : « Exporter en fichier de route » écrit pour cette ville un fichier de route (.rou) avec la route automatique complète de son convoi. Décoché : aucun fichier n'est écrit pour cette ville. Elle est tout de même calculée.
+
+de: Der Konvoi nimmt in der Stadt zuerst mit, was von der letzten Lieferung übrig ist, und lädt dann genau die berechnete Menge ab. So sammelt sich nichts an, auch nicht mit Reserve. Vier Halte genügen dafür, er braucht aber mehr Laderaum: Die Reserve fährt jedes Mal wieder mit zurück. P3Tool rechnet diesen Platz ein. Rohstoffe für deine Betriebe bleiben im Kontor.
+en: In town the convoy first takes aboard what is left of the last delivery and then unloads exactly the calculated amount. Nothing piles up, not even with a reserve. Four stops are enough, but it needs more hold space: the reserve travels back every time. P3Tool includes this space. Raw materials for your businesses stay in the trading office.
+fr: En ville, le convoi embarque d'abord les restes de la dernière livraison, puis décharge exactement la quantité calculée. Rien ne s'accumule, même avec une réserve. Quatre escales suffisent, mais il lui faut plus de place en cale : la réserve repart à chaque fois. P3Tool compte cette place. Les matières premières de vos entreprises restent au comptoir.
+
+de: Schreibt die Routen-Dateien künftig direkt in den Ordner, aus dem das Spiel sie lädt. Dann musst du nichts mehr kopieren.
+en: From now on, writes the route files straight into the folder the game loads them from. Then there is nothing left to copy.
+fr: Écrit désormais les fichiers de route directement dans le dossier où le jeu les charge. Vous n'avez alors plus rien à copier.
+
+de: Lass deine Kontorverwalter in allen vier Städten kaufen: Die Menge unter „Kaufen bis“ reicht der ganzen Hanse zwei Wochen, also bis spätestens die nächste Lieferung kommt. Der Höchstpreis lässt der Stadt selbst einen Vorrat. Die Routen dieser Städte nehmen die Gewürze mit ins Lager.
+en: Let your administrators buy in all four towns: the amount under “Buy up to” lasts the whole Hanse two weeks, i.e. until the next delivery at the latest. The highest price leaves the town itself a stock. The routes of these towns take the spices to the warehouse.
+fr: Laissez vos administrateurs acheter dans les quatre villes : la quantité sous « Acheter jusqu'à » suffit à toute la Hanse pour deux semaines, donc au plus tard jusqu'à la prochaine livraison. Le prix maximal laisse une réserve à la ville elle-même. Les routes de ces villes emportent les épices à l'entrepôt.
+
+de: Export-Ordner:
+en: Export folder:
+fr: Dossier d'export :
+
+de: Ordner des Spiels
+en: Game folder
+fr: Dossier du jeu
+
+de: Das Spiel findet die Dateien dort direkt.\s
+en: The game finds the files there directly.\s
+fr: Le jeu y trouve directement les fichiers.\s
+
+de: Damit das Spiel die Dateien findet, kopiere sie nach „{0}“ oder wähle diesen Ordner gleich als Export-Ordner.\s
+en: For the game to find the files, copy them to “{0}” or choose that folder as the export folder.\s
+fr: Pour que le jeu trouve les fichiers, copiez-les dans « {0} » ou choisissez ce dossier comme dossier d'export.\s
+
+de: In {0} liegen {1} Fass mehr als eine Lieferung. Der Konvoi holt sie in mehreren Fahrten zurück und hat solange weniger Platz für Überschüsse.
+en: {0} holds {1} barrels more than one delivery. The convoy brings them back over several trips and meanwhile has less room for surpluses.
+fr: {0} contient {1} tonneaux de plus qu'une livraison. Le convoi les rapporte en plusieurs voyages et a entre-temps moins de place pour les excédents.
+
+de: lädt bis zu {0}
+en: loads up to {0}
+fr: charge jusqu'à {0}
+
+de: Alle {0} bis {1} Tage bekommt eine von vier Städten eine Gewürzlieferung, vielleicht diese. {2} reichen der ganzen Hanse bis zur nächsten. Der Stadt selbst bleibt nach dem Kauf ein Vorrat.
+en: Every {0} to {1} days one of four towns receives a spice delivery, perhaps this one. {2} last the whole Hanse until the next. After buying, the town itself keeps a stock.
+fr: Tous les {0} à {1} jours, l'une de quatre villes reçoit une livraison d'épices, peut-être celle-ci. {2} suffisent à toute la Hanse jusqu'à la suivante. Après l'achat, la ville garde elle-même une réserve.
+
+de: Je Woche {0} hergestellt
+en: Per week {0} produced
+fr: Par semaine {0} produits
+
+de: \s+ {0} Importe
+en: \s+ {0} imports
+fr: \s+ {0} importations
+
+de: \s− {0} Bürger
+en: \s− {0} citizens
+fr: \s− {0} citoyens
+
+de: Gewürzlieferungen
+en: Spice deliveries
+fr: Livraisons d'épices
+
+de: Alle {0} bis {1} Tage bekommt eine dieser vier Städte eine Gewürzlieferung; das Spiel lost sie jedes Mal neu aus. Sie füllt alle Märkte der Hanse zusammen auf {2} Tagesverbräuche auf. Was in deinen Kontoren liegt, zählt nicht mit.
+en: Every {0} to {1} days one of these four towns receives a spice delivery; the game draws the town anew each time. It tops up all Hanse markets together to {2} days of consumption. What lies in your trading offices does not count.
+fr: Tous les {0} à {1} jours, l'une de ces quatre villes reçoit une livraison d'épices ; le jeu la tire au sort à chaque fois. Elle complète l'ensemble des marchés de la Hanse à {2} jours de consommation. Ce qui se trouve dans vos comptoirs ne compte pas.
+
+de: Zurzeit ist keine Gewürzlieferung geplant.\s
+en: No spice delivery is planned at the moment.\s
+fr: Aucune livraison d'épices n'est prévue pour le moment.\s
+
+de: nein, die Stadt braucht alles
+en: no, the town needs it all
+fr: non, la ville a besoin de tout
+
+de: Menge (Fass)
+en: Amount (barrels)
+fr: Quantité (tonneaux)
+
+de: In deinem Kontor
+en: In your trading office
+fr: Dans votre comptoir
+
+de: Kaufen bis (Fass)
+en: Buy up to (barrels)
+fr: Acheter jusqu'à (ton.)
+
+de: Höchstpreis
+en: Highest price
+fr: Prix maximal
+
+de: Heute eingestellt
+en: Set today
+fr: Réglage actuel
+
+de: Vom Lager zur Stadt: {0} Fass
+en: From the warehouse to the town: {0} barrels
+fr: De l'entrepôt à la ville : {0} tonneaux
+
+de: In der Stadt, Lieferung und Reste zusammen: {0} Fass
+en: In the town, delivery and leftovers together: {0} barrels
+fr: Dans la ville, livraison et restes ensemble : {0} tonneaux
+
+de: Von der Stadt zum Lager: {0} Fass
+en: From the town to the warehouse: {0} barrels
+fr: De la ville à l'entrepôt : {0} tonneaux
+
+de: Der größte Wert muss in den Konvoi passen.
+en: The largest value has to fit into the convoy.
+fr: La plus grande valeur doit tenir dans le convoi.
+
+de: Der größte Wert zählt; dazu kommt Platz, damit der Konvoi nur zu {0}% voll ist.
+en: The largest value counts, plus room so that the convoy is only {0}% full.
+fr: La plus grande valeur compte, plus de la place pour que le convoi ne soit rempli qu'à {0}%.
+
+de: Freikauf
+en: Buying the town free
+fr: Rachat de la ville
+
+de: nicht mehr möglich, der Landesfürst verhandelt nicht mehr
+en: no longer possible, the prince refuses to negotiate
+fr: plus possible, le prince ne négocie plus
+
+de: mindestens {0} aus der Stadtkasse
+en: at least {0} from the town treasury
+fr: au moins {0} de la caisse de la ville
+
+de: \s(reicht derzeit nicht)
+en: \s(not enough at present)
+fr: \s(insuffisant actuellement)
+
+de: \s· nur noch ein Angebot möglich
+en: \s· only one more offer possible
+fr: \s· une seule offre encore possible
+
+de: \s· unter {0} bricht der Landesfürst die Verhandlung sofort ab
+en: \s· below {0} the prince ends the negotiation at once
+fr: \s· en dessous de {0}, le prince rompt aussitôt la négociation
+
+de: Katapulte
+en: Catapults
+fr: Catapultes
+
+de: Die Angreifer plündern noch etwa {0} Tage und ziehen dann ab.
+en: The attackers will plunder for about {0} more days and then withdraw.
+fr: Les assaillants pillent encore environ {0} jours, puis se retirent.
+
+de: \sDas kann nur der Bürgermeister veranlassen.
+en: \sOnly the mayor can order this.
+fr: \sSeul le maire peut l'ordonner.
+
+de: Die Stadt wehrt den Angriff voraussichtlich ab.
+en: The town will probably repel the attack.
+fr: La ville repoussera probablement l'attaque.
+
+de: Empfehlung: Abwarten
+en: Recommendation: wait
+fr: Conseil : attendre
+
+de: \sKein Ausfall: Er würde jetzt mit einer Niederlage enden.
+en: \sNo sortie: it would end in defeat now.
+fr: \sPas de sortie : elle se solderait maintenant par une défaite.
+
+de: \sEin Ausfall jetzt würde auch gelingen (etwa {0} Tage), übrig blieben {1} statt {2} Stadtwachen.
+en: \sA sortie now would succeed too (about {0} days), leaving {1} instead of {2} town guards.
+fr: \sUne sortie maintenant réussirait aussi (environ {0} jours) ; il resterait {1} gardes au lieu de {2}.
+
+de: \sOhne Pech auf dem Markt würde die Stadt fallen.
+en: \sWithout pitch on the market the town would fall.
+fr: \sSans poix sur le marché, la ville tomberait.
+
+de: Empfehlung: Ausfall
+en: Recommendation: sortie
+fr: Conseil : sortie
+
+de: Durch Abwarten würde die Stadt fallen, ein Ausfall jetzt gelingt voraussichtlich.
+en: If you wait the town will fall; a sortie now will probably succeed.
+fr: En attendant, la ville tomberait ; une sortie maintenant réussira probablement.
+
+de: Empfehlung: Ausfall in etwa {0} Tagen
+en: Recommendation: sortie in about {0} days
+fr: Conseil : sortie dans environ {0} jours
+
+de: Ohne Ausfall würde die Stadt fallen. Bis dahin schwächen Schützen und Pech die Angreifer.
+en: Without a sortie the town will fall. Until then, marksmen and pitch weaken the attackers.
+fr: Sans sortie, la ville tomberait. D'ici là, les tireurs et la poix affaiblissent les assaillants.
+
+de: Empfehlung: Freikaufen
+en: Recommendation: buy the town free
+fr: Conseil : racheter la ville
+
+de: Die Stadt würde voraussichtlich in etwa {0} Tagen fallen, auch mit einem Ausfall.
+en: The town will probably fall in about {0} days, even with a sortie.
+fr: La ville tombera probablement dans environ {0} jours, même avec une sortie.
+
+de: Kampfbeginn
+en: Battle begins
+fr: Début du combat
+
+de: in etwa {0} Tagen
+en: in about {0} days
+fr: dans environ {0} jours
+
+de: Dauer
+en: Duration
+fr: Durée
+
+de: ziehen die Angreifer ab
+en: the attackers withdraw
+fr: les assaillants se retirent
+
+de: fällt die Stadt
+en: the town falls
+fr: la ville tombe
+
+de: Stadttor
+en: Town gate
+fr: Porte de la ville
+
+de: Ramme
+en: Battering ram
+fr: Bélier
+
+de: im Einsatz
+en: in action
+fr: en action
+
+de: keine am angegriffenen Tor
+en: none at the attacked gate
+fr: aucun à la porte attaquée
+
+de: Pech auf dem Markt
+en: Pitch on the market
+fr: Poix au marché
+
+de: {0} Fass, der Kampf braucht noch etwa {1}
+en: {0} barrels; the battle needs about {1} more
+fr: {0} tonneaux ; le combat en demande encore environ {1}
+
+de: , zu {0}% intakt
+en: , {0}% intact
+fr: , intacte à {0}%
+
+de: , das beschossene zu {0}% intakt
+en: , the one under fire {0}% intact
+fr: , celle visée intacte à {0}%
+
+de: offen
+en: open
+fr: ouverte
+
+de: Empfehlung: Stadtwache nachrüsten
+en: Recommendation: reinforce the militia
+fr: Conseil : renforcer la garde
+
+de: Ohne Verstärkung würde die Stadt voraussichtlich fallen. Jetzt anwerben: {0}.\s
+en: Without reinforcements the town will probably fall. Recruit now: {0}.\s
+fr: Sans renforts, la ville tombera probablement. À recruter maintenant : {0}.\s
+
+de: Je Truppenart wird nur ein Mann pro Woche fertig, deshalb sofort anwerben.
+en: Only one man of each type finishes training per week, so recruit at once.
+fr: Un seul homme par type termine sa formation chaque semaine : recrutez sans attendre.
+
+de: Niederlage droht
+en: Defeat looms
+fr: Défaite en vue
+
+de: Die Stadt würde voraussichtlich in etwa {0} Tagen fallen, und Freikaufen ist nicht möglich.
+en: The town will probably fall in about {0} days and cannot be bought free.
+fr: La ville tombera probablement dans environ {0} jours et ne peut être rachetée.
+
+de: \sNachrüsten geht nicht: Alle genehmigten Plätze der Stadtwache sind besetzt.
+en: \sReinforcing is not possible: all approved places in the militia are taken.
+fr: \sRenfort impossible : toutes les places autorisées de la garde sont occupées.
+
+de: \sNachrüsten geht nicht: Es fehlen Waffen; als Bürgermeister brauchst du sie im eigenen Kontor.
+en: \sReinforcing is not possible: weapons are missing; as mayor you need them in your own trading office.
+fr: \sRenfort impossible : il manque des armes ; en tant que maire, il vous les faut dans votre comptoir.
+
+de: \sAuch Nachrüsten reicht nicht mehr aus.
+en: \sReinforcements are no longer enough either.
+fr: \sMême des renforts ne suffisent plus.
+
+de: \sNachrüsten geht nicht: Je Mann braucht es {0} Bettler, in der Stadt sind {1}. Während der Belagerung kommen nur 15 je gefallenem Verteidiger dazu.
+en: \sReinforcing is not possible: each man needs {0} beggars, the town has {1}. During the siege only 15 are added per fallen defender.
+fr: \sRenfort impossible : il faut {0} mendiants par homme, la ville en compte {1}. Pendant le siège, il ne s'en ajoute que 15 par défenseur tombé.
+
+de: kein Zuzug während der Belagerung
+en: no arrivals during the siege
+fr: aucune arrivée pendant le siège
+
+de: \sVerstärke die Stadtwache vorher: Während einer Belagerung ziehen keine Bettler zu, die du dafür brauchst.
+en: \sReinforce the militia beforehand: during a siege no new beggars arrive, and you need them for that.
+fr: \sRenforcez la garde avant : pendant un siège, aucun mendiant n'arrive, or il vous en faut pour cela.
+
+de: nicht aufgezeichnet
+en: not recorded
+fr: non enregistré
+
+de: Gestrichelt: In dieser Zeit hat P3Tool nichts aufgezeichnet, etwa weil es geschlossen war.
+en: Dashed: P3Tool recorded nothing during this time, for example because it was closed.
+fr: Pointillés : P3Tool n'a rien enregistré pendant cette période, par exemple parce qu'il était fermé.
+
+de: \sEin Ausfall jetzt würde ebenso gelingen (etwa {0} Tage), am Ende blieben gleich viele Stadtwachen übrig ({1}).
+en: \sA sortie now would succeed just as well (about {0} days), leaving the same number of town guards ({1}).
+fr: \sUne sortie maintenant réussirait tout autant (environ {0} jours) et laisserait autant de gardes ({1}).
+
+de: noch etwa {0} Tage bis zum {1}, dann\s
+en: about {0} more days until {1}, then\s
+fr: encore environ {0} jours jusqu'au {1}, puis\s
+
+de: Dein Beitrag zur nächsten Stadtmauer
+en: Your contribution to the next town wall
+fr: Ta contribution aux prochains remparts
+
+de: keiner (keine eigenen Gebäude)
+en: none (no buildings of your own)
+fr: aucune (aucun bâtiment à toi)
+
+de: keiner, solange du Bürgermeister bist (sonst {0})
+en: none while you are Lord Mayor (otherwise {0})
+fr: aucune tant que tu es maire (sinon {0})
+
+de: keiner, solange ein Händler Bürgermeister ist (sonst {0})
+en: none while a merchant is Lord Mayor (otherwise {0})
+fr: aucune tant qu’un marchand est maire (sinon {0})
+
+de: \sAnträge stellen und abstimmen darfst du hier erst ab dem Rang Ratsherr.
+en: \sYou can only table motions and vote here from the rank of Councillor.
+fr: \sTu ne peux déposer une motion et voter ici qu’à partir du rang de conseiller.
+
+de: \sDeine Stimme ist mitgezählt. Sie und die bestochenen Ratsherren zählen nur, wenn du in der Sitzung selbst abstimmst.
+en: \sYour vote is included. It and the bribed councillors only count if you vote in the session yourself.
+fr: \sTa voix est comptée. Elle et les conseillers soudoyés ne comptent que si tu votes toi-même pendant la séance.
+
+de: \sDeine {0} Stimmen sind mitgezählt. Sie und die bestochenen Ratsherren zählen nur, wenn du in der Sitzung selbst abstimmst.
+en: \sYour {0} votes are included. They and the bribed councillors only count if you vote in the session yourself.
+fr: \sTes {0} voix sont comptées. Elles et les conseillers soudoyés ne comptent que si tu votes toi-même pendant la séance.
+
+de: {0} für Stufe {1} ({2} eigene Gebäude; beim Geldverleiher fällig {3} Tage, nachdem das letzte Mauerteil begonnen wurde)
+en: {0} for level {1} ({2} buildings of your own; due at the lender {3} days after the last wall section is started)
+fr: {0} pour le niveau {1} ({2} bâtiments à toi ; à payer chez le prêteur {3} jours après le début du dernier tronçon)
+
+de: Nächster Ausbau
+en: Next extension
+fr: Prochaine extension
+
+de: Spenden ab {0} möglich (100 Tage nach dem letzten Baubeginn)
+en: donations possible from {0} (100 days after the last construction began)
+fr: dons possibles à partir du {0} (100 jours après le début des derniers travaux)
+
+de: Auf dem Markt fehlen
+en: Missing on the market
+fr: Il manque au marché
+
+de: {0} (die Kirche holt sich die Baustoffe täglich vom Markt, lässt der Stadt aber eine Reserve)
+en: {0} (the church takes the materials from the market daily but leaves the town a reserve)
+fr: {0} (l'église prend chaque jour les matériaux au marché, mais laisse une réserve à la ville)
+
+de: Baubeginn
+en: Construction starts
+fr: Début des travaux
+
+de: beim nächsten Tageswechsel, alle Baustoffe sind da
+en: at the next change of day, all materials are there
+fr: au prochain changement de jour, tous les matériaux sont là
+
+de: Sold je Woche
+en: Pay per week
+fr: Solde par semaine
+
+de: \s(Spende vollständig, wartet auf Baustoffe)
+en: \s(donation complete, waiting for materials)
+fr: \s(don au complet, en attente des matériaux)
+
+de: Es fehlen noch
+en: Still missing
+fr: Il manque encore
+
+de: {0} von {1} Goldstücken
+en: {0} of {1} gold pieces
+fr: {0} pièces d'or sur {1}
+
+de: \s(Spende vollständig)
+en: \s(donation complete)
+fr: \s(don au complet)
+
+de: Eine einzige dieser Waren genügt, du musst nicht alle spenden.
+en: Just one of these goods is enough, you don't have to donate all of them.
+fr: Une seule de ces marchandises suffit, inutile de toutes les donner.
+
+de: Die Tabelle zeigt, wie viel du von der gewählten Ware mindestens brauchst. Sie muss in deinem Kontor oder auf einem Schiff in der Stadt liegen.
+en: The table shows the least you need of the goods you choose. They must be in your trading office or on a ship in the town.
+fr: Le tableau indique le minimum nécessaire de la marchandise choisie. Elle doit se trouver dans votre comptoir ou sur un navire dans la ville.
+
+de: Eine dieser Waren
+en: One of these goods
+fr: Une de ces marchandises
+
+de: , {0} bis {1} {2} je Lieferung, 6 Lieferungen am 7. und 21.
+en: , {0} to {1} {2} per delivery, 6 deliveries on the 7th and 21st
+fr: , de {0} à {1} {2} par livraison, 6 livraisons les 7 et 21
+
+de: Ton anhören
+en: Play sound
+fr: Écouter le son
+
+de: Ausfall {0}%
+en: Default {0}%
+fr: Défaut {0}%
+
+de: Ausfallquote
+en: Default rate
+fr: Taux de défaut
+
+de: 100% – fällt sicher aus
+en: 100% – certain to default
+fr: 100% – défaut certain
+
+de: 0% (beim Vergeben {0}%)
+en: 0% (when granted {0}%)
+fr: 0% (à l'octroi {0}%)
+
+de: Kreditgesuche liegen in jeder Stadt aus. Vergeben kannst du den Kredit im Kreditbüro vor Ort, wenn du den Betrag in bar hast. Je Zinsstufe stehen Zins je Woche und Rückzahlung, darunter die Ausfallquote. Rot: fällt sicher aus.
+en: There are loan requests in every town. You can grant a loan at the local money lender's if you have the amount in cash. Each interest level shows weekly interest and repayment, with the default rate below. Red: certain to default.
+fr: Il y a des demandes de prêt dans chaque ville. Vous pouvez accorder le prêt chez le prêteur sur place si vous avez la somme en espèces. Chaque niveau indique l'intérêt par semaine et le remboursement, avec le taux de défaut en dessous. En rouge : défaut certain.
+
+de: Eldermannwahl, wenn heute gewählt würde
+en: Election of Alderman if it were held today
+fr: Élection de l'échevin si elle avait lieu aujourd'hui
+
+de: Mit deinen Stimmen
+en: With your votes
+fr: Avec vos voix
+
+de: Bei Händlern zählt das Ansehen in der ganzen Hanse, bei Ratsherren die Größe ihrer Stadt.\s
+en: For merchants, reputation throughout the Hanse counts; for Councillors, the size of their town.\s
+fr: Pour les marchands, c'est le prestige dans toute la Hanse qui compte ; pour les conseillers, la taille de leur ville.\s
+
+de: Deine {0} Stimmen (mit den von dir bestochenen Ratsherren) zählen nur, wenn du selbst abstimmst; die letzte Spalte zeigt das Ergebnis für den, den du wählst.\s
+en: Your {0} votes (including the Councillors you have bribed) only count if you vote yourself; the last column shows the result for the candidate you choose.\s
+fr: Vos {0} voix (y compris les conseillers que vous avez corrompus) ne comptent que si vous votez vous-même ; la dernière colonne indique le résultat du candidat que vous choisissez.\s
+
+de: Du bist kein Bewerber: Deine Heimatstadt hat keinen Rat.
+en: You are not a candidate: your home town has no council.
+fr: Vous n'êtes pas candidat : votre ville natale n'a pas de conseil.
+
+de: Du bist kein Bewerber: Dir fehlen erfüllte Hanseaufträge ({0} von {1}).
+en: You are not a candidate: you have not completed enough Hanse missions ({0} of {1}).
+fr: Vous n'êtes pas candidat : il vous manque des missions de la Hanse accomplies ({0} sur {1}).
+
+de: Du bist kein Bewerber: Dein Ansehen in der Hanse beträgt {0}, nötig sind mindestens {1}.\s
+en: You are not a candidate: your reputation in the Hanse is {0}; at least {1} is needed.\s
+fr: Vous n'êtes pas candidat : votre prestige dans la Hanse est de {0}, il faut au moins {1}.\s
+
+de: Handel, Spenden und Feste in allen Städten zählen zusammen.
+en: Trade, donations and celebrations in all towns count together.
+fr: Le commerce, les dons et les fêtes dans toutes les villes comptent ensemble.
+
+de: Dein Ansehen in der Hanse: {0}.
+en: Your reputation in the Hanse: {0}.
+fr: Votre prestige dans la Hanse : {0}.
+
+de: Bei Pfändung
+en: If impounded
+fr: En cas de saisie
+
+de: nicht gezahlt – Pfändung nur bis zu diesem Tag
+en: not paid – impounding only until this day
+fr: non payé – saisie jusqu'à ce jour seulement
+
+de: kein Schiff, Waren für {0} (zwei von: {1})
+en: no ship, goods worth {0} (two of: {1})
+fr: pas de navire, marchandises pour {0} (deux parmi : {1})
+
+de: Zahlt der Schuldner nicht, bringt eine Pfändung 50 bis 80% der Rückzahlung. Ein Schiff ist ab {0:N0} Rückzahlung möglich und ab {1:N0} sicher, ein Kraier statt einer Schnigge ab {2:N0} möglich und ab {3:N0} sicher.
+en: If the debtor does not pay, impounding yields 50 to 80% of the repayment. A ship is possible from a repayment of {0:N0} and certain from {1:N0}; a crayer instead of a snaikka is possible from {2:N0} and certain from {3:N0}.
+fr: Si le débiteur ne paie pas, une saisie rapporte 50 à 80% du remboursement. Un navire est possible à partir de {0:N0} de remboursement et certain à partir de {1:N0} ; un crayer au lieu d'une snaikka est possible à partir de {2:N0} et certain à partir de {3:N0}.
+
+de: {0}, dazu Waren für {1} (zwei von: {2})
+en: {0} plus goods worth {1} (two of: {2})
+fr: {0} et marchandises pour {1} (deux parmi : {2})
+
+de: kein Schiff
+en: no ship
+fr: pas de navire
+
+de: fällt nicht aus
+en: will not default
+fr: pas de défaut
+
+de: Nur Kredite mit Chance auf ein Schiff
+en: Only loans with a chance of a ship
+fr: Seulement les prêts avec une chance d'obtenir un navire
+
+de: Pfändung bei Zinsstufe 5
+en: Impounding at interest level 5
+fr: Saisie au niveau d'intérêt 5
+
+de: Was du pfänden kannst, wenn der Kredit bei der höchsten Zinsstufe ausfällt, mit Wahrscheinlichkeit. Der Laderaum richtet sich nach der Werft der Stadt am Tag der Pfändung.
+en: What you can impound if the loan defaults at the highest interest level, with probability. The cargo space depends on the town's shipyard on the day of impounding.
+fr: Ce que vous pouvez saisir si le prêt n'est pas remboursé au niveau d'intérêt le plus élevé, avec la probabilité. La capacité dépend du chantier naval de la ville le jour de la saisie.
+
+de: Vergebbare Kredite (evtl. Pfändung Schiff möglich)
+en: Loans you can grant (ship may be impounded)
+fr: Prêts à accorder (saisie d'un navire possible)
+
+de: Öffne im Spiel im Kreditbüro ein Kreditgesuch: Dann steht hier, ob der Kredit ausfällt und was du pfänden kannst. Das Spiel würfelt das vor dem Vergeben aus, und bei jeder Änderung der Zinsstufe neu.
+en: Open a loan request at the moneylender in the game: this line then shows whether the loan will default and what you can impound. The game rolls this before you grant the loan, and again whenever you change the interest level.
+fr: Ouvrez une demande de prêt chez le prêteur dans le jeu : cette ligne indique alors si le prêt sera remboursé et ce que vous pourrez saisir. Le jeu le tire au sort avant l'octroi, puis à chaque changement du niveau d'intérêt.
+
+de: Jetzt im Kreditbüro: {0}, Zins {1}, Rückzahlung {2}.
+en: Now at the moneylender: {0}, interest {1}, repayment {2}.
+fr: En ce moment chez le prêteur : {0}, intérêt {1}, remboursement {2}.
+
+de: Fällt aus. Bei Pfändung: {0}.
+en: Will default. If impounded: {0}.
+fr: Ne sera pas remboursé. En cas de saisie : {0}.
+
+de: Wird zurückgezahlt.
+en: Will be repaid.
+fr: Sera remboursé.
+
+de: {0} an {1} für {2} Wochen, Ausfallquote: {3}%
+en: {0} to {1} for {2} weeks, default rate: {3}%
+fr: {0} à {1} pour {2} semaines, taux de défaut : {3}%
+
+de: {0} ({1} Fass)
+en: {0} ({1} barrels)
+fr: {0} ({1} tonneaux)
+
+de: {0}, {1} Fass Laderaum möglich.
+en: {0}, {1} barrels of cargo space possible.
+fr: {0}, {1} tonneaux de cale possibles.
+
+de: {0}, {1} Fass oder {2}, {3} Fass Laderaum möglich.
+en: {0}, {1} barrels or {2}, {3} barrels of cargo space possible.
+fr: {0}, {1} tonneaux ou {2}, {3} tonneaux de cale possibles.
+
+de: zeitweise: {0}
+en: at times: {0}
+fr: par moments : {0}
+
+de: Ereignisse wie Belagerung oder Pest siehst du, wenn du auf die Grafik zeigst. Das Spiel merkt sich nur, dass es sie in dem Monat oder Jahr gab, nicht wie lange.
+en: Point at the chart to see events such as sieges or plague. The game only remembers that they happened in that month or year, not for how long.
+fr: Passez la souris sur le graphique pour voir les événements comme un siège ou la peste. Le jeu retient seulement qu'ils ont eu lieu ce mois-là ou cette année-là, pas leur durée.
+
+de: [!] Das Spiel läuft, aber P3Tool kann es nicht erkennen. Das passiert, wenn das Spiel mit Administratorrechten oder im Kompatibilitätsmodus für Windows XP läuft. Beende das Spiel, öffne die Eigenschaften seiner Programmdatei, wähle unter „Kompatibilität“ Windows 7 und schalte „Programm als Administrator ausführen“ aus.
+en: [!] The game is running, but P3Tool cannot detect it. This happens when the game runs with administrator rights or in compatibility mode for Windows XP. Close the game, open the properties of its program file, choose Windows 7 under “Compatibility” and turn off “Run this program as an administrator”.
+fr: [!] Le jeu est lancé, mais P3Tool ne peut pas le détecter. Cela arrive quand le jeu a les droits d'administrateur ou tourne en mode de compatibilité Windows XP. Fermez le jeu, ouvrez les propriétés de son fichier programme, choisissez Windows 7 sous « Compatibilité » et désactivez « Exécuter ce programme en tant qu'administrateur ».
+
+de: Spiel nicht erkannt: Es läuft mit Administratorrechten oder Windows-XP-Kompatibilität. Starte es stattdessen mit Windows-7-Kompatibilität.
+en: Game not detected: it runs with administrator rights or Windows XP compatibility. Start it with Windows 7 compatibility instead.
+fr: Jeu non détecté : il a les droits d'administrateur ou la compatibilité Windows XP. Lancez-le plutôt avec la compatibilité Windows 7.

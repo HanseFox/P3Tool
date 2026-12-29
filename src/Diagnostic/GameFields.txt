@@ -1,0 +1,1998 @@
+# Feldkatalog: beschreibt jedes Byte der Spieldaten. Der Datenbrowser zeigt die Datensätze danach an,
+# src/Tests prüft, dass jeder Datensatz lückenlos und ohne Überschneidung beschrieben ist.
+#
+# [schlüssel|Titel|Größe]
+# Offset;Typ*Anzahl;Reihe;Art;Stand;Name;Erklärung
+#   Typ     u8 i8 u16 i16 u32 i32 f32, text (Zeichen), roh (Bytes), block (Bytes, als eine Zeile gezeigt), @schlüssel (eingebetteter Datensatz)
+#   Reihe   wonach eine Reihe zählt: ware, stadt, gruppe, einwohner, schiffswaffe, schiffstyp, tag, nr; „ware:8“ = 8 Werte je Ware
+#   Art     zahl hex bits menge fass effizienz fest8 fest16 fest16p punkte zeit tagzahl monat monat1 monatjahr jahr stadt stadtid ware haendler schiff konvoi
+#           betrieb betriebsart gebaeudeart geb gebliste termin brief vorname nachname schiffsname geschlecht rang jein zeiger punkt
+#           briefmonat terminart briefart schiffstyp schiffsstatus waffenplatz stufe person kontor kontorstadt stadtbits auftrag bewerber betriebsware
+#           von:kleinster:größter Wert, z. B. „von:0:20“
+#           oder eine Aufzählung „0=…,1=…“
+#   Stand   g am Spiel oder an Aufnahmen geprüft, c aus dem Spielcode, v vermutet, o Bedeutung offen, - ungenutzt
+
+[spielwelt|Spielwelt|0xDD4]
+000;u8;;zahl;g;Tag im Monat;
+001;u8;;monat;g;Monat;
+002;u16;;jahr;g;Jahr;
+004;u16;;zahl;g;Tag im Jahr;Zählt ab 0
+006;u16;;zahl;c;Plätze für Betriebe;Größe der Tabelle, nicht die Zahl der Betriebe
+008;u16;;zahl;g;Plätze für Kontore;Größe der Tabelle, nicht die Zahl der Kontore
+00A;u16;;zahl;g;Zahl der Händler;
+00C;u32;;zeit;c;Beginn der Partie;Grundlage für die zeitliche Siegbedingung
+010;u32;;zahl;g;Zahl der Städte;
+014;u32;;zeit;g;Spielzeit;
+018;u8*40;nr;stadtid;g;Stadt auf Platz;
+040;u8*40;nr;zahl;v;Zweite Reihenfolge der Städte;Wohl geographisch sortiert; vom Spiel sonst nicht gelesen
+068;u32;;zeiger;g;Städte;
+06C;u32;;zeiger;c;Entfernungstabelle;Laufzeit von Nachrichten zwischen den Städten in Tagen
+070;u32;;zeiger;g;Betriebe;
+074;u32;;zeiger;g;Kontore;
+078;u32;;zeiger;g;Händler;
+07C;u16;;zahl;c;Erster freier Betriebsplatz;
+07E;u16;;zahl;c;Erster freier Kontorplatz;
+080;roh*9;;hex;-;Ungenutzt;
+089;u8;;hex;o;Merker;
+08A;u8;;hex;o;Merker;
+08B;u8;;zahl;c;Höchster bisheriger Piratenwert;
+08C;u8;;zahl;c;Kostenstufe;Verteuert den Kirchenausbau; steigt mit den Jahren
+08D;u8;;haendler;g;Eldermann;Werte über der Händlerzahl: Ratsherr
+08E;u8;;stadt;g;Stadt des Eldermanns;
+08F;u8;;stadt;v;Zufällig gewählte Stadt;
+090;@aushang*7;nr;;g;Aushang im Rathaus;
+0E4;u32;;zeiger;c;Laufende Fernhandelsgeschäfte;Kette von Datensätzen zu 20 Byte
+0E8;u32*640;stadt:16;bits;c;Ereignisse der letzten 16 Tage;Grundlage der Nachrichten aus anderen Städten
+AE8;u8*8;nr;haendler;c;Menschlicher Spieler;
+AF0;u32*8;nr;zeiger;c;Alter der Nachrichten je Spieler;40 Byte: Tage je Stadt
+B10;@uebersee*15;nr;;c;Übersee-Ort;
+DA4;roh*44;;hex;-;Ungenutzt;
+DD0;u32;;zeiger;g;Landesfürsten;
+
+[aushang|Rathaus-Aushang|12]
+000;u8;;stadt;g;Stadt;255 = Platz ist leer
+001;u8;;ware;g;Ware;
+002;u8;;0=Preisgarantie,1=Lieferprämie;g;Art;
+003;u8;;zahl;g;Menge;Last bzw. Fass
+004;u32;;zeit;g;Frist;
+008;i32;;zahl;g;Preis je Einheit;
+
+[uebersee|Übersee-Ort|0x2C]
+000;u8;;ware;c;Bietet an 1;255 = nichts
+001;u8;;ware;c;Bietet an 2;255 = nichts
+002;u8;;ware;c;Kauft 1;
+003;u8;;ware;c;Kauft 2;
+004;u8;;zahl;c;Punkt auf der Übersee-Karte;
+005;u8;;0=Mittelmeer,1=fern,2=Neue Welt;v;Art des Orts;Die Benennung der Arten ist vermutet
+006;u8;;haendler;c;Entdeckt von;255 = noch niemand
+007;u8;;zahl;-;Ungenutzt;
+008;u32;;zeit;c;Entdeckt oder zuletzt besucht am;
+00C;i32*2;nr;zahl;c;Vorrat der angebotenen Ware;Rohwert
+014;i32*2;nr;zahl;o;Zahlenpaar;Bisher immer 0 gesehen
+01C;u16;;zahl;o;Zähler;Bisher immer 0 gesehen
+01E;roh*6;;hex;-;Ungenutzt;
+024;u32;;zeiger;c;Handelsaufträge der Expeditionen;
+028;u32;;zahl;c;Zahl der Handelsaufträge;
+
+[stadt|Stadt|0x9F8]
+000;u16;;zahl;c;Rohstoffmangel laufende Woche;Ungleich 0: Betrieben fehlten Rohstoffe
+002;u16;;zahl;c;Rohstoffmangel letzte Woche;
+004;i32*24;ware;menge;g;Bestand;
+064;i32*24;ware;menge;g;Verbrauch der städtischen Betriebe je Tag;
+0C4;i32*24;ware;menge;g;Herstellung der städtischen Betriebe je Tag;
+124;i32*6;schiffswaffe;zahl;c;Schiffswaffen beim Waffenschmied;Teiler 1000, große Waffen und Bombarde 2000
+13C;u16*192;ware:8;zahl;c;Verlauf der Herstellung;
+2BC;i32;;zahl;c;Entermesser beim Waffenschmied;
+2C0;u8;;zahl;g;Listenplatz;
+2C1;u8;;stadtid;g;Stadt;
+2C2;u8;;zahl;v;Platz in der zweiten Reihenfolge;Wohl geographisch
+2C3;u8;;zahl;c;Hungerzähler;Täglich +1 je fehlendem Getreide, Fleisch, Fisch, sonst −8. Über 80 beginnt eine Hungersnot, unter 10 endet sie
+2C4;u16;;hex;o;Nur gespeichert;Wird im Spielcode sonst nicht benutzt
+2C6;u16;;zahl;g;Grundsteuer;
+2C8;u32;;bits;g;Ereignisse und Merkmale;
+2CC;u32;;effizienz;c;Leistung der Tranherstellung;
+2D0;u32;;zeit;c;Letztes gelungenes Fest;
+2D4;i32;;zahl;g;Einwohner;
+2D8;i32*4;einwohner;zahl;g;Einwohner;
+2E8;i32*4;einwohner;zahl;g;Einwohner am Vortag;
+2F8;u16*3;gruppe;zahl;g;Wohnraum;
+2FE;u16;;zahl;-;Ungenutzt;
+300;i16*3;gruppe;zahl;g;Zufriedenheit;−40 bis 80
+306;i16;;zahl;c;Anziehung für Bettler;Bestimmt den Zuzug
+308;i16*3;gruppe;zahl;c;Versorgung;Im Testfenster des Spiels „Vers“; unter −10 droht Unzufriedenheit
+30E;u16;;zahl;-;Ungenutzt;
+310;i32*24;ware;menge;g;Verbrauch der Bürger je Tag;
+370;i32*24;ware;menge;c;Lieferungen durch Schiffe;
+3D0;i32*24;ware;menge;c;Bestand am Vortag;
+430;i32*24;ware;menge;c;Mittlere Bestandsabnahme je Tag;Über etwa 14 Tage geglättet
+490;i32*24;ware;menge;g;Produktionswert;
+4F0;i32*96;ware:4;zahl;g;Preisschwellen;Rohmengen; Grundlage der Marktpreise
+670;i32*24;ware;menge;c;Unterwegs zur Stadt;Ware in den Konvois der Computer-Händler
+6D0;u8;;0=keine,20=Schwert,21=Bogen,22=Armbrust,23=Büchse;c;Bevorzugte Ware des Waffenschmieds;Nur Handwaffen; 0 = keine
+6D1;roh*3;;hex;-;Ungenutzt;
+6D4;u8*4;nr;vorname;g;Ratsherr, Vorname;
+6D8;u8*4;nr;nachname;g;Ratsherr, Nachname;
+6DC;u8*4;nr;haendler;c;Ratsherr bestochen von;255 = von niemandem
+6E0;u8*4;nr;zahl;c;Ratsherr, Bild und Vermögen;
+6E4;u8*4;nr;rang;c;Ratsherr, Rang;
+6E8;u8*4;nr;vorname;c;Weiterer Bewerber, Vorname;
+6EC;u8*4;nr;nachname;c;Weiterer Bewerber, Nachname;
+6F0;u8;;ware;c;Von der Stadt gesuchte Ware;255 = keine
+6F1;u8;;haendler;g;Bürgermeister;Werte über der Händlerzahl: Ratsherr
+6F2;u8;;zahl;-;Ungenutzt;
+6F3;u8;;zahl;c;Amtszeiten des Bürgermeisters in Folge;
+6F4;i32;;zahl;g;Letzte Sondersteuer;
+6F8;u32;;zeit;g;Letzte Sondersteuer am;Das unterste Byte ist der Kopfsteuersatz in Prozent
+6FC;u32;;zeit;c;Nächster Ratsantrag möglich ab;
+700;i32;;zahl;g;Stadtkasse;
+704;@monat;;;c;Stadtkasse dieser Monat;
+730;@monat;;;c;Stadtkasse letzter Monat;
+75C;u32;;zeiger;g;Gebäudeliste;
+760;u16;;gebliste;c;Erster freier Gebäudeplatz;
+762;u16;;gebliste;g;Erstes Gebäude im Bau;
+764;u16;;gebliste;g;Erstes fertiges Gebäude;
+766;u16;;gebliste;c;Erstes offenes Mauerteil;
+768;u16;;gebliste;c;Erstes Gebäude der Mauern, Türme und Straßen;
+76A;u16;;gebliste;c;Erstes brennendes oder beschädigtes Gebäude;
+76C;u32;;bits;c;Vorhandene Bauwerke;
+770;u8;;zahl;c;Kapellen geplant und gebaut;
+771;u8;;zahl;c;Kapellen fertig;
+772;u8;;zahl;c;Spitäler geplant und gebaut;
+773;u8;;zahl;c;Spitäler fertig;
+774;i8;;zahl;v;Wert für die Bauplatzsuche;Bis 0 gilt eine Vorgabe des Spiels
+775;u8;;bits;c;Stillstand des Waffenschmieds;Bit 0 bis 3: Rohstoff fehlt; Bit 4: keine Arbeiter
+776;u16;;zahl;g;Plätze der Gebäudeliste;
+778;u16*3;gruppe;zahl;c;Bewohner;
+77E;u16*3;gruppe;zahl;c;Wohnraum fertiger Häuser;
+784;u16;;kontor;g;Erstes Kontor der Stadt;
+786;u16;;zahl;c;Punkte für Türme und Tore;
+788;u8;;zahl;c;Geschütze und Türme;
+789;u8;;zahl;g;Brunnen;
+78A;roh*2;;hex;-;Ungenutzt;
+78C;u16;;zahl;c;Mauerteile fertig;
+78E;u16;;zahl;c;Mauerteile gesamt;
+790;u16;;zahl;g;Straßen gebaut;
+792;u16;;zahl;g;Straßen gesamt;
+794;@kirche;;;c;Kirche;
+7A4;u32;;zeiger;c;Stadtkarte;
+7A8;u32;;zahl;c;Breite der Stadtkarte;
+7AC;u32;;zahl;c;Höhe der Stadtkarte;
+7B0;u8*8;punktnr;zahl;c;Lage besonderer Gebäude 1;x und y auf der Stadtkarte, 255 = nicht vorhanden
+7B8;u8*8;punktnr;zahl;c;Lage besonderer Gebäude 2;x und y auf der Stadtkarte, 255 = nicht vorhanden
+7C0;u8*4;punktnr;zahl;c;Lage besonderer Gebäude 3;x und y auf der Stadtkarte, 255 = nicht vorhanden
+7C4;u8*12;punktnr;zahl;g;Freier Platz für einen Hafenturm;x und y auf der Stadtkarte, 255 = vergeben
+7D0;u8*32;punktnr;zahl;c;Liegeplatz im Hafen;x und y auf der Stadtkarte, 255 = nicht vorhanden
+7F0;u8*16;nr;zahl;v;Reihenfolge der Plätze;
+800;u8*12;punktnr;zahl;c;Lage besonderer Gebäude 4;x und y auf der Stadtkarte
+80C;u32;;zeiger;c;Raster der Stadtkarte;
+810;u32;;zahl;c;Werft, gesammelte Bauerfahrung;Bestimmt die Qualitätsstufen
+814;u32;;zahl;c;Werft, Arbeit in der laufenden Woche;
+818;f32;;zahl;g;Werft, Auslastungsaufschlag;
+81C;u16;;schiff;c;Werft, erstes Schiff in Reparatur;
+81E;u16;;schiff;c;Werft, erstes Schiff im Ausbau;
+820;u16;;konvoi;c;Werft, erster Konvoi in Reparatur;
+822;u16;;zahl;-;Ungenutzt;
+824;u8*4;schiffstyp;zahl;g;Werft, Qualitätsstufe;255 = Typ wird nicht gebaut
+828;u8*4;schiffstyp;zahl;c;Werft, Zusatzpunkte;
+82C;u8;;zahl;c;Kneipe, Informant;Unter 20: anwesend
+82D;u8;;zahl;o;Kneipe, weiterer Wert;
+82E;u16;;person;g;Kneipe, erster Kapitän oder Pirat;
+830;u16*2;nr;termin;c;Kneipe, Auftrag;
+834;u8;;stadt;g;Reisender, Ziel;
+835;u8;;zahl;c;Unbezahlter Sold der Stadtwache;
+836;u16;;zahl;g;Reisender, Bezahlung;
+838;u32;;zeit;g;Reisender, Ankunft bis;
+83C;u8;;haendler;c;Einbrecher vergeben an;
+83D;u8;;haendler;c;Waffenhändler vergeben an;
+83E;u8;;haendler;c;Händler vergeben an;
+83F;u8;;haendler;c;Reisender vergeben an;
+840;@anlage*21;betriebsart;;g;Städtische Betriebe;
+990;u32;;zahl;c;Wöchentliche Zahlung an den Auslieger;Fehlt das Geld, wird er entlassen
+994;u16;;schiff;g;Auslieger;
+996;u16;;zahl;c;Schiffsankünfte;
+998;u8*4;truppe;zahl;g;Garnison;
+99C;u8*4;truppe;zahl;c;Garnison in Ausbildung;
+9A0;u16;;zahl;c;Genehmigte Größe der Garnison;
+9A2;u16;;termin;c;Laufende Versteigerung;
+9A4;i16*8;tag;zahl;c;Zu- und Abzug der Bettler;
+9B4;u32;;zeiger;g;Tägliche Warenimporte;Kette von Datensätzen zu 20 Byte
+9B8;u32;;zahl;c;Wetter, Grundwert;
+9BC;u8;;zahl;c;Wetter heute;
+9BD;u8;;zahl;c;Wetter morgen;
+9BE;u16;;zahl;-;Ungenutzt;
+9C0;u32;;zahl;c;Wetter, Dauer;
+9C4;u8;;jein;c;Zufällig gewählte Stadt;
+9C5;u8;;zahl;-;Ungenutzt;
+9C6;@angebot*3;nr;;c;Kredit zum Aufnehmen;
+9D8;@angebot*3;nr;;c;Kredit zum Vergeben;
+9EA;u16;;zahl;-;Ungenutzt;
+9EC;u32*3;nr;zeit;v;Letzte Ermittlung;
+
+[monat|Monatsabrechnung der Stadt|0x2C]
+000;i32;;zahl;c;Kopfsteuer;
+004;i32;;zahl;c;Grundsteuer;
+008;i32;;zahl;c;Sondersteuer;
+00C;i32;;zahl;c;Spenden;
+010;i32;;zahl;c;Weitere Einnahmen;Fehlen im Spielfenster
+014;i32;;zahl;c;Stadtwache;
+018;i32;;zahl;c;Mauern und Türme;
+01C;i32;;zahl;c;Auslieger;
+020;i32;;zahl;c;Belagerungen;
+024;i32;;zahl;c;Entnahmen;
+028;i32;;zahl;c;Sonstiges;
+
+[kirche|Kirche|0x10]
+000;i32;;zahl;c;Geld für die Armen;Sinkt täglich um 100
+004;i32;;zahl;c;Gesammeltes Ausbaugeld;
+008;i32;;zahl;c;Tage seit dem letzten Ausbau;
+00C;u8;;zahl;c;Eingelagertes Holz;
+00D;u8;;zahl;c;Eingelagerte Eisenwaren;
+00E;u8;;zahl;c;Eingelagerte Ziegel;
+00F;u8;;zahl;c;Ausbaustufe;
+
+[anlage|Städtischer Betrieb|0x10]
+000;u32;;effizienz;g;Leistung;Beim Fischer je Stadt abweichend
+004;u16;;zahl;g;Beschäftigte;
+006;u8;;betriebsart;g;Art;
+007;u8;;stadt;c;Stadt;
+008;u16;;effizienz;g;Effizienz am Ort;0 = in der Stadt nicht vorhanden
+00A;u16;;zahl;c;Arbeitsplätze;
+00C;u32;;hex;c;Rechenwert der Herstellung;
+
+[angebot|Kreditangebot|6]
+000;u8;;rang;c;Rang;
+001;u8;;vorname;c;Vorname;
+002;u8;;nachname;c;Nachname;
+003;u8;;zahl;c;Laufzeit in Wochen;
+004;u16;;zahl;c;Grundbetrag;
+
+[gebaeude|Gebäude|8]
+000;u8;;zahl;g;x auf der Stadtkarte;
+001;u8;;zahl;g;y auf der Stadtkarte;
+002;u8;;haendler;g;Besitzer;255, 254 und 253: Stadt bzw. Mauerring 1 bis 3
+003;u8;;gebaeudeart;g;Art;Bit 7 ist ein Merker
+004;u16;;geb;g;Nächstes Gebäude der Kette;
+006;u8;;zahl;c;Rest bis zur Fertigstellung oder Schaden;0 = fertig und heil
+007;u8;;hex;c;Merker;
+
+[kontor|Kontor|0x44C]
+000;u16;;zahl;c;Rohstoffmangel laufende Woche;Ungleich 0: Betrieben fehlten Rohstoffe
+002;u16;;zahl;c;Rohstoffmangel letzte Woche;
+004;i32*24;ware;menge;g;Bestand;
+064;i32*24;ware;menge;g;Verbrauch der Betriebe je Tag;
+0C4;i32*24;ware;menge;g;Herstellung der Betriebe je Tag;
+124;i32*6;schiffswaffe;zahl;c;Schiffswaffen;Rohwert
+13C;u16*192;ware:8;zahl;c;Verlauf der Herstellung;
+2BC;i32;;zahl;c;Entermesser;
+2C0;u32;;zeit;v;Gründung des Kontors;
+2C4;u16;;haendler;g;Besitzer;65535 = Platz ist frei
+2C6;u8;;stadt;g;Stadt;
+2C7;u8;;zahl;g;Wachen;
+2C8;u16;;kontor;g;Nächstes Kontor des Händlers;
+2CA;u16;;kontor;g;Nächstes Kontor der Stadt;
+2CC;u16;;betrieb;g;Erster Betrieb;
+2CE;u16;;zahl;g;Erstes Betriebsgebäude in der Gebäudeliste;
+2D0;u16;;zahl;g;Erstes Wohnhaus in der Gebäudeliste;
+2D2;u16;;zahl;g;Betriebe;
+2D4;u16;;zahl;g;Wohnhäuser;
+2D6;u16;;bits;c;Merker;1 Verwalter handelt, 2 Art des Einkaufs, 16 Computer-Kontor
+2D8;u16*3;gruppe;zahl;c;Mietplätze;
+2DE;u16*3;gruppe;zahl;c;Mieter;
+2E4;u8*3;gruppe;zahl;c;Miethöhe;0 bis 4
+2E7;u8;;zahl;-;Ungenutzt;
+2E8;i32;;zahl;c;Lagerraum für Waffen;Rohwert
+2EC;u16;;zahl;g;Eigener Lagerraum in Last;
+2EE;u16;;zahl;c;Lagerraum im Bau;
+2F0;u16;;zahl;c;Resttage des Lagerbaus;
+2F2;u16;;person;g;Verwalter;
+2F4;i32*24;ware;zahl;g;Verwalterpreis;Positiv: Verkauf ab diesem Preis, negativ: Kauf bis zu diesem Preis
+354;i32*24;ware;menge;g;Verwaltermenge;Rücklage beim Verkauf, Ziel beim Kauf
+3B4;u32;;bits;c;Rücklage für Konvois gesperrt;Ein Bit je Ware
+3B8;f32*24;ware;zahl;c;Mittlere Kosten je Rohmenge;
+418;i32;;zahl;g;Mieteinnahmen laufende Woche;
+41C;i32;;zahl;g;Mieteinnahmen letzte Woche;
+420;i32;;zahl;g;Kontorhandel laufende Woche;Ausgaben positiv
+424;i32;;zahl;g;Kontorhandel letzte Woche;
+428;i32;;zahl;g;Löhne laufende Woche;
+42C;i32;;zahl;g;Löhne letzte Woche;
+430;i32;;zahl;c;Verwalter laufende Woche;
+434;i32;;zahl;g;Verwalter letzte Woche;
+438;i32;;zahl;g;Grundsteuer laufende Woche;
+43C;i32;;zahl;g;Grundsteuer letzte Woche;
+440;i32;;zahl;c;Sonstiges laufende Woche;
+444;i32;;zahl;c;Sonstiges letzte Woche;
+448;u16;;zahl;c;Beschäftigte mit Wachen und Verwalter;
+44A;u16;;zahl;c;Arbeitsplätze mit Wachen und Verwalter;
+
+[haendler|Händler|0x650]
+000;i32;;zahl;g;Bargeld;
+004;u32;;zeit;c;Badhaus;Letzter Besuch; bestimmt nur die Begrüßung im Badhaus. Ein frisch geladenes Spiel setzt den Wert 10 Tage in die Zukunft
+008;u16;;0=Mensch,1=Computer-Händler,5=örtlicher Kleinhändler;c;Art;Bit 4: kein sichtbares Kontor, Bit 8: besonderer Gegner
+00A;u16;;brief;c;Neuester Brief;
+00C;u16;;kontorstadt;g;Erstes Kontor;
+00E;u16;;schiff;g;Erstes Schiff;
+010;u32;;zeit;g;Geburtstag;
+014;u16;;fest8;c;Entdeckerruhm;0 bis 200; steigt durch entdeckte Übersee-Orte
+016;i16;;fest8;c;Kampfruf;Steigt durch Siege über Piraten und Hilfe bei Belagerungen, klingt täglich ab
+018;u8;;zahl;c;Spielstufe;
+019;u8;;stadt;g;Heimatstadt;
+01A;u8;;geschlecht;g;Geschlecht;
+01B;u8;;von:0:250;c;Zwielichtigkeit;Steigt durch Piraterie und Straftaten
+01C;u8;;vorname;g;Vorname;
+01D;u8;;nachname;g;Nachname;
+01E;u8;;zahl;c;Wochen schlechter Zahlungsmoral;
+01F;u8;;von:0:20;c;Ruf bei Matrosen;
+020;i8;;zahl;c;Kurzfristige Ansehensänderung;
+021;u8;;zahl;o;Zähler, wird regelmäßig auf 0 gesetzt;
+022;i16;;von:-30000:30000;c;Zuverlässigkeit;Ansehen bei der Hanse
+024;u8;;zahl;v;Zähler für den Rangaufstieg;
+025;u8;;zahl;o;Zähler, wird regelmäßig auf 0 gesetzt;
+026;u8;;bits;c;Briefeinstellung;Bit 0 bis 2: Ton bei amtlichen Schreiben, persönlichen Briefen und Handelsinfos; Bit 3 bis 5: Einblendung am Bildschirmrand
+027;u8;;zahl;g;Ehepartner, Porträt;Nummer aus Gesichter.ini, 255 = keiner
+028;u32;;zeit;g;Ehepartner, Geburtstag;
+02C;u32;;zeit;g;Hochzeitstag;
+030;u8;;vorname;g;Ehepartner, Vorname;
+031;u8;;stadt;g;Ehepartner, Heimatstadt;
+032;u8;;zahl;g;Ehepartner, Ansehensbonus;
+033;u8;;zahl;v;Ehepartner, weitere Eigenschaft;Aus dem Heiratsangebot, wird später nicht mehr gelesen
+034;u16;;person;g;Jüngstes Kind;
+036;u8;;zahl;g;Kinder;
+037;u8;;zahl;c;Erfüllte Eldermann-Aufgaben;Ab 4 Kandidat bei der Eldermannwahl
+038;u8*8;nr;hex;c;Briefeinstellungen je Gruppe;
+040;u32*40;stadt;bits;v;Erlaubnisse und Hinweise je Stadt;Gesetzt beim Kontorbau
+0E0;u8;;zahl;-;Ungenutzt;
+0E1;u8;;termin;c;Genehmigter Ort für eine Stadtgründung;Ab 40: keiner
+0E2;roh*2;;hex;-;Ungenutzt;
+0E4;u32;;zeiger;g;Text des Nachnamens;
+0E8;u32;;zeiger;g;Text des Vornamens;
+0EC;u32;;zeiger;c;Zusatzdaten der Computer-Händler;
+0F0;u8*40;stadt;zahl;c;Anheuerbare Matrosen;
+118;u8;;jein;g;Kontore sichtbar;
+119;roh*3;;hex;-;Ungenutzt;
+11C;@ansehen*40;stadt;;c;Ansehensanteile;
+2FC;f32*40;stadt;zahl;g;Ansehen;
+39C;u8*40;stadt;rang;g;Rang;
+3C4;f32*40;stadt;zahl;c;Ansehen vor der letzten Berechnung;
+464;f32;;zahl;c;Ansehensfaktor;
+468;u32;;stadtbits;c;Mitglied der Gilde in;
+46C;i32;;zahl;g;Firmenwert;
+470;i32;;zahl;g;Laderaum aller Schiffe;Rohwert, 200 = 1 Fass
+474;u32;;zahl;c;Matrosen;
+478;u16;;zahl;c;Schiffe;
+47A;u16;;zahl;c;Mittlerer Zustand der Schiffe;
+47C;u32;;zahl;c;Schiffe einschließlich im Bau;
+480;i32;;zahl;c;Löhne laufende Woche;
+484;i32;;zahl;c;Löhne letzte Woche;
+488;i32;;zahl;c;Mieteinnahmen laufende Woche;
+48C;i32;;zahl;c;Mieteinnahmen letzte Woche;
+490;i32;;zahl;c;Schiffslohn laufende Woche;
+494;i32;;zahl;c;Schiffslohn letzte Woche;
+498;i32;;zahl;c;Zinsen und Kreditschulden;
+49C;i32;;zahl;c;Verkauf außerhalb des Markts heute;
+4A0;i32;;zahl;c;Einkauf außerhalb des Markts heute;
+4A4;i32;;zahl;c;Grundsteuer letzte Woche;
+4A8;i32;;zahl;c;Grundsteuer laufende Woche;
+4AC;i32;;zahl;c;Reparaturen heute;
+4B0;i32;;zahl;c;Warenverkauf heute;
+4B4;i32;;zahl;c;Wareneinkauf heute;
+4B8;i32;;zahl;c;Entnahmen heute;
+4BC;i32;;zahl;c;Spenden heute;
+4C0;i32;;zahl;c;Baukosten heute;
+4C4;i32;;zahl;c;Schiffbau heute;
+4C8;i32;;zahl;c;Prämien heute;
+4CC;i32;;zahl;c;Lagermiete letzte Woche;
+4D0;i32;;zahl;c;Lagermiete laufende Woche;
+4D4;u32;;hex;o;Zwischenwert der Abrechnung;
+4D8;roh*96;;hex;c;Entdeckte Punkte der Seekarte;Ein Bit je Punkt
+538;u32;;bits;c;Besuchte Städte;Ein Bit je Listenplatz
+53C;i32;;zahl;c;Computer-Händler, Budget für neue Schiffe;
+540;f32;;zahl;c;Summe der Schiffsauslastungen;
+544;u16;;zahl;c;Zahl der gewerteten Fahrten;
+546;u8;;zahl;c;Computer-Händler, Gewinnsucht;Name aus dem Testfenster des Spiels
+547;u8;;zahl;c;Computer-Händler, Abstand der Entscheidungen;Name aus dem Testfenster des Spiels
+548;u16*48;ware:2;zahl;c;Vorgabepreis der Schiffe;Je Ware Kauf und Verkauf
+5A8;u16*48;ware:2;zahl;c;Zuletzt benutzter Verwalterpreis;Je Ware Kauf und Verkauf
+608;u32;;bits;c;Verbotene Städte;Ein Bit je Listenplatz; Folge eines Gerichtsurteils
+60C;roh*24;;hex;c;Computer-Händler, Handelsliste 1;
+624;roh*44;;hex;c;Computer-Händler, Handelsliste 2;
+
+[ansehen|Ansehensanteile|12]
+000;f32;;zahl;c;Bleibend;
+004;f32;;zahl;c;Abklingend;Fest, Spenden, Bestechung; sinkt täglich auf 99 %
+008;f32;;zahl;c;Handel;
+
+[schiff|Schiff|0x180]
+000;u8;;haendler;g;Besitzer;
+001;u8;;zahl;c;Drehrichtung auf der Karte;0 bis 15 zu je 22,5 Grad; 5 = Norden, weiter im Uhrzeigersinn
+002;u16;;zahl;-;Ungenutzt;
+004;u16;;schiff;g;Nächstes Schiff des Händlers;
+006;u16;;schiff;c;Nächstes Schiff im Konvoi;
+008;u16;;konvoi;g;Konvoi;
+00A;u16;;schiff;c;Linker Nachbar auf der Karte;Für die Suche nach Begegnungen
+00C;u16;;schiff;c;Rechter Nachbar auf der Karte;Für die Suche nach Begegnungen
+00E;u8;;schiffstyp;g;Schiffstyp;
+00F;u8;;zahl;g;Ausbaustufe;0 bis 2
+010;i32;;fass;g;Laderaum;
+014;i32;;zahl;g;Zustand, Höchstwert;
+018;i32;;zahl;g;Zustand;
+01C;i32;;fest16;g;Karte x;
+020;i32;;fest16;g;Karte y;
+024;u32;;zeiger;c;Weg;
+028;i32;;zahl;c;Schritt x je Zeiteinheit;
+02C;i32;;zahl;c;Schritt y je Zeiteinheit;
+030;i32;;zahl;c;Rest des Wegstücks;
+034;u16;;zahl;c;Wegpunkt;
+036;u8;;zahl;c;Geschwindigkeit;
+037;u8;;stadt;c;Startstadt;
+038;u8;;stadt;g;Zielstadt;
+039;u8;;stadt;g;Letzte Stadt;255 = keine
+03A;u16;;schiff;c;Verfolgtes Schiff;
+03C;u16;;bits;c;Änderungsmerker der Anzeige;Was das Spielfenster neu zeichnen muss
+03E;i16;;zahl;g;Wartung;Höchstens 1792; unter 512 liegt das Schiff länger im Hafen
+040;u16;;zahl;g;Matrosen;
+042;u16;;person;g;Kapitän;
+044;u32;;zeit;c;Zuletzt fortgeschrieben;
+048;u32;;zeit;g;Ankunft;Bleibt nach der Ankunft stehen
+04C;u32;;zeit;c;Reparatur fertig;
+050;u16;;schiff;c;Gesichtetes Schiff 1;
+052;u16;;schiff;c;Gesichtetes Schiff 2;
+054;i32*24;ware;menge;g;Ladung;
+0B4;f32*24;ware;zahl;g;Einkaufspreis je Rohmenge;
+114;i32;;zahl;g;Einkaufswert der Ladung;
+118;i32;;fass;g;Beladung mit Waren;
+11C;i32;;fass;g;Von Waffen und Mannschaft belegt;
+120;i32;;zahl;c;Waffenstärke;
+124;i32;;zahl;c;Aufgelaufener Handelsgewinn der Route;Steht im Brief „Autohandel“
+128;u32;;zahl;-;Ungenutzt;
+12C;f32;;zahl;c;Summe der Auslastungen;
+130;u16;;zahl;c;Gewertete Fahrten;
+132;u16;;termin;g;Aktueller Routenhalt;Nummer in der Routentabelle
+134;u16;;schiffsstatus;g;Status;
+136;u16;;bits;g;Merker;1 = automatischer Handel
+138;u16;;zahl;c;Zähler im jetzigen Status;
+13A;u8;;stadt;c;Heimathafen;
+13B;u8;;stadt;c;Endziel;
+13C;u8*24;nr;waffenplatz;g;Waffenplatz;
+154;i32;;zahl;g;Entermesser;
+158;u8;;zahl;c;Seekampf;Nummer des Kampfs, 255 = keiner
+159;u8;;stadt;v;Verfolgtes Ziel;255 = keins
+15A;roh*2;;hex;-;Ungenutzt;
+15C;u8;;jein;c;Fährt unter falscher Flagge;
+15D;u8;;zahl;c;Spieler im Seekampf;
+15E;u16;;zahl;c;Nummer in der Liste der Schiffsnamen;
+160;text*32;;text;g;Name;
+
+[konvoi|Konvoi|0x3C]
+000;u8;;haendler;c;Besitzer;
+001;u8;;bits;c;Merker der Schiffe;Alle Schiffe zusammengefasst
+002;u16;;termin;c;Angriffs- oder Blockadeauftrag;
+004;i32;;fass;c;Laderaum;
+008;u16;;konvoi;c;Nächster Konvoi;
+00A;u16;;schiff;c;Erstes Schiff;
+00C;u32;;zahl;c;Geschwindigkeit des langsamsten Schiffs;
+010;u16;;schiff;c;Führendes Schiff;
+012;u16;;schiffsstatus;c;Status;
+014;u16;;bits;c;Merker;2 = privat
+016;u16;;zahl;c;Lade- und Wartezeit;
+018;u32;;bits;c;Änderungsmerker der Anzeige;
+01C;u16;;stadt;c;Stadt;255 = auf See
+01E;u8;;stadt;c;Startstadt;
+01F;u8;;stadt;c;Zielstadt;
+020;i32;;zahl;c;Expeditionskasse;
+024;i16*8;punktnr;zahl;c;Expeditionsziel;x und y; 32767 = leer
+034;u8*4;nr;bits;c;Handel am Expeditionsziel;
+038;u32;;zahl;c;Art der Expedition;
+
+[person|Person|0x10]
+000;u16;;person;g;Nächste Person der Kette;
+002;u8;;vorname;g;Vorname;
+003;u8;;nachname;g;Nachname;
+004;u32;;zeit;g;Geburtstag;
+008;u8;;zahl;v;Rolle und Höchstwert;Bis 32 Kapitän, darüber Pirat; geht in den Lohn ein
+009;u8;;punkte;g;Navigation;
+00A;u8;;punkte;g;Handel;
+00B;u8;;punkte;g;Kampf;
+00C;u16;;zahl;g;Tageslohn;
+00E;u8;;jein;c;Abschied steht an;Der Kapitän hört aus Altersgründen auf und verlässt das Schiff im Hafen
+00F;u8;;haendler;g;Dienstherr;
+
+[betrieb|Betrieb|0x14]
+000;u32;;effizienz;c;Leistung;
+004;u16;;zahl;g;Beschäftigte;
+006;u8;;betriebsart;g;Art;
+007;u8;;stadt;g;Stadt;
+008;u16;;betrieb;g;Nächster Betrieb;
+00A;u16;;zahl;g;Arbeitsplätze ohne Winterpause;
+00C;u16;;zahl;g;Arbeitsplätze;
+00E;u16;;zahl;g;Arbeitsplätze fertiger Betriebe;
+010;f32;;zahl;c;Lohn- und Auslastungsfaktor;
+
+[halt|Routenhalt|220]
+000;u16;;zahl;g;Nächster Halt;
+002;u8;;stadt;g;Stadt;
+003;u8;;bits;g;Merker;1 Reparatur, 4 Start, 8 auslassen
+004;u8*24;nr;ware;g;Reihenfolge der Waren;
+01C;i32*24;ware;zahl;g;Preis;
+07C;i32*24;ware;zahl;g;Menge;Rohwert; sehr große Werte bedeuten „alles“
+
+[fuerst|Landesfürst|0x1024]
+000;u32;;zeit;c;Letzte Belagerung;
+004;u8;;stadt;c;Stadt;
+005;roh*3;;hex;-;Ungenutzt;
+008;u32;;zeiger;g;Laufende Belagerung;0 = keine
+00C;u32*2;nr;zeiger;c;Hilfsliste der Belagerung;
+014;block*4080;;hex;c;Figuren der Belagerungsansicht;Zeiger auf die gezeichneten Soldaten, 1.020 Plätze; ohne Einfluss auf die Belagerung
+1004;u16*3;nr;zahl;c;Gezeichnete Soldaten je Gruppe;
+100A;roh*4;;hex;c;Hilfswerte der Belagerung;
+100E;u8*2;nr;zahl;c;Länge der Hilfsliste;
+1010;u8*4;nr;ware;g;Gesuchte Ware;255 = Ende der Liste
+1014;u8*4;nr;zahl;c;Monate in Folge gesucht;Höchstens 3; ab dem dritten Monat bietet der Landesfürst für diese Ware einen Liefervertrag an
+1018;u16;;zahl;c;Wohlwollen;Sinkt täglich, bei 0 beginnt eine Belagerung; Geschenke heben es bis 20.479
+101A;u8;;2=noch nicht verhandelt,1=Angebot abgelehnt,0=beendet;c;Verhandlung am Stadttor;Freikauf während einer Belagerung; sagt nichts über die Stärke des Heeres
+101B;u8;;zahl;c;Wochen bis zum eigenen Einkauf;255 = keine Heimatstadt eines Spielers, dort kauft der Landesfürst nicht selbst ein
+101C;u32;;zeiger;c;Lieferverträge;Kette von Datensätzen zu 12 Byte
+1020;u32;;zeiger;c;Warenkredite;Kette von Datensätzen zu 20 Byte
+
+[vertrag|Liefervertrag mit dem Landesfürsten|12]
+000;u8;;ware;c;Ware;
+001;u8;;zahl;c;Verbleibende Lieferungen;
+002;u8;;zahl;c;Erfüllte Lieferungen;
+003;u8;;haendler;c;Händler;
+004;u16;;zahl;c;Menge;
+006;u16;;zahl;c;Preis;
+008;u32;;zeiger;c;Nächster Vertrag;
+
+[warenkredit|Warenkredit des Landesfürsten|20]
+000;u32;;zeit;c;Fälligkeit;
+004;u8;;zahl;v;Ware;
+005;u8;;haendler;c;Händler;
+006;u8;;stadt;c;Stadt;
+007;u8;;jein;c;Angenommen;
+008;u8;;zahl;o;Merker;
+009;u8;;jein;c;Durch Belagerung hinfällig;
+00A;u16;;zahl;v;Menge;
+00C;u32;;zahl;v;Betrag;
+010;u32;;zeiger;c;Nächster Kredit;
+
+[import|Täglicher Warenimport|20]
+000;u32;;zeiger;c;Nächster Import;
+004;u32;;zahl;g;Heute eingeführt;Rohmenge; kommt auf den Markt der Stadt
+008;u32;;zahl;g;Verbrauch der ganzen Hanse je Tag;Rohmenge dieser Ware, Bürger und städtische Betriebe
+00C;u16;;effizienz;g;Höchster Anteil am Verbrauch;
+00E;u16;;effizienz;g;Derzeitiger Anteil am Verbrauch;Steigt um 10 je Tag bis zum Höchstwert, sinkt bei vollem Markt um 2; bei vollem Markt kommt sofort weniger an
+010;u8;;betriebsware;g;Ware;
+011;u8;;stadt;g;Stadt;
+012;u16;;zahl;-;Ungenutzt;
+
+[schiffstabelle|Schiffstabelle|0x100]
+000;u32;;zeiger;g;Personen;
+004;u32;;zeiger;g;Schiffe;
+008;u32;;zeiger;g;Konvois;
+00C;u32*5;nr;zeiger;c;Laufender Seekampf;
+020;@unwetter*16;nr;;c;Unwetter;
+0E0;u16*4;nr;zahl;c;Zähler;Piraten und Unwetter
+0E8;u16;;zahl;c;Erster freier Schiffsplatz;
+0EA;u16;;zahl;c;Erster freier Konvoiplatz;
+0EC;u16;;konvoi;c;Erster Konvoi;
+0EE;u16;;zahl;c;Zuletzt vergebener Schiffsname;
+0F0;u16;;zahl;c;Schrittweite in der Namenliste;
+0F2;u16;;zahl;g;Plätze für Personen;
+0F4;u16;;zahl;g;Plätze für Schiffe;
+0F6;u16;;zahl;g;Plätze für Konvois;
+0F8;u16;;zahl;c;Hilfszähler;
+0FA;u16*3;nr;zahl;c;Zeitmaß der Schiffsbewegung;
+
+[unwetter|Unwetter|12]
+000;u16;;schiff;c;Schiffsdatensatz;65535 = Platz ist frei
+002;u16;;zahl;c;Restdauer;
+004;u16;;zahl;c;Karte x;
+006;u16;;zahl;c;Karte y;
+008;u32;;0=Sturm,1=Flaute,2=Eisberg;v;Art;Eisberg ist vermutet: kam nur im Winter vor
+
+[einstellungen|Spieleinstellungen|0x4C]
+000;u16;;jahr;g;Startjahr;
+002;roh*2;;hex;-;Ungenutzt;
+004;u32;;zahl;c;Jahre bis zum Spielziel;
+008;u8;;zahl;v;Karte;
+009;u8;;zahl;c;Startkapital;
+00A;u8;;zahl;c;Schiffe zu Beginn;
+00B;u8;;zahl;v;Kartenangabe;
+00C;u8;;zahl;c;Spieler;
+00D;u8;;zahl;c;Spielziel;
+00E;u8*2;nr;zahl;c;Startangabe;
+010;u8;;stufe;c;Schwierigkeit Handel;
+011;u8;;stufe;c;Schwierigkeit Ansehen;
+012;u8;;stufe;c;Schwierigkeit Seekampf;
+013;u8;;stufe;c;Schwierigkeit Piraten;
+014;u8*2;nr;stufe;v;Weitere Schwierigkeit;
+016;u8;;stufe;c;Aktivität der Landesfürsten;
+017;u8;;stufe;c;Bedürfnisse der Bürger;
+018;u8;;zahl;v;Weitere Vorgabe;
+019;u8;;0=realistisch,1=zufällig;c;Stadtproduktion;
+01A;u8;;zahl;g;Spielstand, Tag;
+01B;u8;;monat1;g;Spielstand, Monat;
+01C;u16;;jahr;g;Spielstand, Jahr;
+01E;u8;;stadt;c;Heimatstadt;
+01F;u8*6;nr;zahl;o;Weitere Startangabe;
+025;u8*2;nr;zahl;o;Merker;
+027;text*20;;text;g;Name der Heimatstadt;
+03B;u8;;hex;c;Rang und Geschlecht;Untere Bits Rang, Bit 7 Geschlecht
+03C;roh*16;;hex;-;Ungenutzt;
+
+[brief|Brief|0x10]
+000;u8;;zahl;g;Tag;
+001;u8;;briefmonat;g;Monat;Bit 7 = noch nicht gelesen
+002;u16;;jahr;g;Jahr;
+004;u8;;briefart;g;Art;
+005;u8;;stadt;g;Stadt;
+006;u16;;brief;c;Nächstälterer Brief;
+008;@brief.;;;c;Inhalt;
+
+[termin|Termin|0x18]
+000;u32;;zeit;g;Zeitpunkt;
+004;u16;;termin;g;Nächster Termin;
+006;u16;;terminart;g;Art;
+008;@termin.;;;c;Inhalt;
+
+[belagerung|Belagerung|0x650]
+000;i32;;fest16p;c;Zustand des Tors;Ausgangswert 100 %; bei 0 ist das Tor offen
+004;i32;;fest16p;c;Zustand der Ramme;Ausgangswert 100 %; leidet nur durch Pechnasen, 0 = zerstört
+008;u16*2;punktnr;zahl;c;Lage des Tors innen;x und y auf der Stadtkarte
+00C;u16*2;punktnr;zahl;c;Lage des Tors außen;x und y auf der Stadtkarte
+010;roh*38;;hex;c;Bewegung der dargestellten Truppen;Nur bei geöffneter Stadtansicht
+036;u16*2;punktnr;zahl;c;Sammelpunkt;
+03A;u16;;zahl;c;Schritte bis zum Abzug;Zählt nach dem Kampf herunter
+03C;u16;;zahl;c;Schritte der Plünderung;
+03E;u16*2;punktnr;zahl;c;Ziel der Angreifer;
+042;u16;;zahl;c;Schritte bis zum Kampfbeginn;256 Schritte = 1 Tag
+044;u16;;zahl;c;Schritte bis zum Eintreffen;
+046;roh*32;;hex;c;Bilddaten;Nur bei geöffneter Stadtansicht
+066;u16;;zahl;c;Dauer des Anmarschs;Geht in den Betrag zum Freikaufen ein
+068;u16;;zahl;c;Dauer der Plünderung;
+06A;u16;;zahl;c;Dauer des Abzugs;
+06C;u8;;zahl;c;Beschossenes Geschütz;
+06D;u8;;zahl;v;Angegriffenes Tor;
+06E;u8;;zahl;v;Zahl der Gruppen;
+06F;u8;;hex;o;Merker;
+070;roh*7;;hex;c;Bilddaten;
+077;u8;;jein;c;Stadtansicht geöffnet;
+078;u8;;jein;c;Tor ist offen;
+079;u8;;jein;c;Stadt ist gefallen;
+07A;roh*418;;hex;c;Dargestellte Truppen;Nur bei geöffneter Stadtansicht
+21C;i32*5;angreifer;fest16;g;Angreifer;
+230;i32*4;truppe;fest16;g;Verteidiger;
+240;i32;;fest16;g;Torgeschütze;
+244;u32*3;nr;zahl;v;Zwischenwerte des Kampfs;Vermutlich Verluste und Ausgangsstärke
+250;u32;;zeiger;c;Geschütze am Tor;
+254;u32*8;nr;zahl;v;Lage am Tor;
+274;roh*772;;zeiger;c;Bildzeiger;Nur bei geöffneter Stadtansicht
+578;u8;;zahl;c;Ausgewählte Truppe;
+579;roh*3;;hex;-;Ungenutzt;
+57C;u32;;zahl;c;Kampfstärke der Angreifer;Zuletzt berechnet
+580;u32;;zahl;c;Kampfstärke der Verteidiger;Zuletzt berechnet, mit Geschützen
+584;u32;;tagzahl;c;Beginn;
+588;roh*24;;hex;c;Bilddaten;
+5A0;u16;;hex;c;Bilddaten;
+5A2;u16*4;punktnr;zahl;v;Weg der Angreifer;
+5AA;roh*32;;hex;c;Bilddaten;
+5CA;u16*4;punktnr;zahl;v;Weg der Ramme;
+5D2;u8;;hex;c;Merker;
+5D3;u8;;stadt;g;Stadt;
+5D4;u8;;zahl;c;Größe der Darstellung;Zahl der Angreifer durch 6, zwischen 1 und 6
+5D5;roh*3;;hex;-;Ungenutzt;
+5D8;roh*64;;hex;c;Bild- und Tonzeiger;
+618;u32;;zeit;c;Zeit der Stadtansicht;
+61C;u8;;jein;c;Ausgang schon gemeldet;
+61D;roh*15;;hex;c;Hilfswerte;
+62C;u8;;zahl;c;Angebrochenes Pech;In 1/256 Rohmenge
+62D;roh*35;;hex;c;Bild- und Tonzeiger;
+
+# Inhalt der Termine (16 Byte ab +8), Schlüssel = Terminart; termin.* gilt für alle übrigen
+[termin.*|Unbekannter Termin|16]
+000;roh*16;;hex;o;Inhalt;
+
+[termin.00|Lieferung von Gewürzen|16]
+000;u32;;zeit;c;Grundtermin;
+004;u32;;zahl;c;Menge;Rohwert; 200 = 1 Fass
+008;u8;;stadt;c;Stadt;
+009;roh*7;;hex;-;Ungenutzt;
+
+[termin.01|Kredit|16]
+000;i32;;zahl;c;Rückzahlung;
+004;u32;;zeit;c;Vergeben am;Ist das niedrigste Byte nicht 0, fällt der Kredit aus, eine Pfändung bringt dann (256 − Byte) / 256 der Rückzahlung
+008;u8;;haendler;c;Gläubiger;
+009;u8;;haendler;c;Schuldner;
+00A;u8;;zahl;c;Zins je Woche;In Promille, 0 nach dem ersten Termin
+00B;u8;;zahl;c;Laufzeit in Wochen;
+00C;u8;;stadt;c;Stadt;
+00D;u8;;rang;c;Rang;
+00E;u8;;vorname;c;Vorname;
+00F;u8;;nachname;c;Nachname;
+
+[termin.02|Bürgermeisterwahl|16]
+000;u32;;zahl;c;Tag im Jahr;Zählt ab 0
+004;roh*2;;hex;-;Ungenutzt;
+006;u8;;stadt;c;Stadt;
+007;u8;;zahl;c;Tag;
+008;u32;;monat1;c;Monat;
+00C;roh*4;;hex;-;Ungenutzt;
+
+[termin.03|Tagesabschluss|16]
+000;u32;;zahl;c;Zähler 1;
+004;u32;;zahl;c;Zähler 2;
+008;u32;;zahl;c;Zähler 3;
+00C;roh*4;;hex;-;Ungenutzt;
+
+[termin.04|Planung eines Computer-Händlers|16]
+000;u16;;haendler;c;Händler;Etwa alle ein bis zwei Tage plant der Händler neu: Vorräte, Schiffe, Wohnhäuser, Kredit bei Geldmangel, Beitritt zur Gilde
+002;i16;;zahl;v;Vorgabewert 1;
+004;i16;;zahl;v;Vorgabewert 2;
+006;u8;;zahl;c;Zähler für den Hausbau;Der Händler baut Wohnhäuser für die Bevölkerungsgruppe mit dem größten Mangel
+007;u8;;zahl;c;Startwert;
+008;u8;;zahl;c;Prüfungen seit der letzten Vorratsplanung;Nach jeder vierten legt er fest, welche Waren und Mengen seine Kontore vorhalten
+009;u8;;zahl;c;Prüfungen seit der letzten Schiffsplanung;Nach jeder 31. verteilt er seine Schiffe neu auf seine Städte
+00A;roh*2;;hex;-;Ungenutzt;
+00C;roh*4;;hex;-;Ungenutzt;
+
+[termin.05|Ermittlung|16]
+000;u8;;haendler;c;Beschuldigter;
+001;u8;;stadt;c;Stadt der Tat;
+002;u8;;haendler;c;Geschädigter;
+003;u8;;stadt;c;Stadt des Gerichts;
+004;u32;;zeit;c;Tatzeit;
+008;u8;;0=Treffen mit Kriminellen,1=Bruch eines Boykotts,2=Piraterie,3=Einbruch,4=Unterstützung von Piraten,5=Unzüchtiges Verhalten,6=Ketzerei,7=Behauptung von der runden Erde,8=Schädigung der Hanse;c;Art der Tat;9 bis 15: Piraterie
+009;u8;;0=noch nicht zugestellt,1=Urteil steht aus;c;Stand der Ermittlung;
+00A;u16;;zahl;c;Zufallswert für den Ausgang;Zählt nur, wenn genau ein Ratsherr bestochen ist: bis 20.000 Freispruch
+00C;u16;;zahl;c;Zufallswert für die Strafe;
+00E;u16;;hex;v;Einzelheit für die Briefe;
+
+[termin.06|Prüfung der Werftqualität|16]
+000;roh*16;;hex;-;Ungenutzt;
+
+[termin.07|Stadtfest|16]
+000;u32;;haendler;c;Händler;
+004;u32;;stadt;c;Stadt;
+008;u32;;zahl;v;Gäste;
+00C;roh*4;;hex;-;Ungenutzt;
+
+[termin.08|Kapitäne ergänzen|16]
+000;u32;;zahl;c;Zähler 1;
+004;u32;;zahl;c;Zähler 2;
+008;u32;;zahl;c;Zähler 3;
+00C;u32;;zahl;c;Zähler 4;
+
+[termin.09|Missernte|16]
+000;u32;;zahl;c;Stufe;
+004;u32;;zahl;c;Dauer in Tagen;
+008;u16;;stadt;c;Stadt;
+00A;u16;;ware;c;Ware;
+00C;u8;;jein;c;Gute Ernte;
+00D;roh*3;;hex;-;Ungenutzt;
+
+[termin.0A|Schiffsversteigerung|16]
+000;u16;;hex;c;Los 1;Schiffsnummer; mit Bit 15 ein Gebäude
+002;u16;;hex;c;Los 2;65535 = keines
+004;u16;;hex;c;Los 3;65535 = keines
+006;u16;;zahl;c;Gebot;
+008;u16;;zahl;v;Mindestgebot;
+00A;u16;;hex;o;Angabe;
+00C;u8;;zahl;c;Stand;
+00D;u8;;stadt;c;Stadt;
+00E;u8;;hex;o;Angabe;
+00F;u8;;haendler;c;Höchstbietender;
+
+[termin.0B|Schiffsneubau eines Computer-Händlers|16]
+000;u16;;haendler;c;Händler;
+002;u16;;schiffstyp;c;Schiffstyp;
+004;u32;;zahl;c;Bereits geprüfte Städte;Ein Bit je Listenplatz
+008;u16;;zahl;c;Verbleibende Versuche;
+00A;u16;;zahl;c;Tage zwischen den Versuchen;
+00C;roh*4;;hex;-;Ungenutzt;
+
+[termin.0C|Landtransport|16]
+000;u8;;stadt;c;Von;
+001;u8;;stadt;c;Nach;
+002;u8;;haendler;c;Händler;
+003;u8;;zahl;c;Verlust bei einem Überfall;Prozent mal 2; Bit 0 = Händler bekommt Nachrichten
+004;roh*4;;hex;-;Ungenutzt;
+008;u16;;zahl;c;Kosten;
+00A;u16;;zahl;c;Menge;Rohwert
+00C;u8;;ware;c;Ware;
+00D;u8;;zahl;c;Abschnitt der Reise;
+00E;u8;;zahl;c;Fortschritt des Abschnitts;Von 0 bis 255
+00F;u8;;hex;-;Ungenutzt;
+
+[termin.0D|Wetter|16]
+000;u32;;zahl;c;Zähler;
+004;roh*12;;hex;-;Ungenutzt;
+
+[termin.0E|Prüfung der Siegbedingung|16]
+000;u16;;zahl;c;Siegbedingung;Nummer 1 bis 6
+002;u16;;zahl;c;Zeitvorgabe;Nummer 0 bis 18
+004;roh*4;;hex;-;Ungenutzt;
+008;roh*8;;hex;-;Ungenutzt;
+
+[termin.0F|Einbruch|16]
+000;u16;;zahl;c;Stärke;
+002;u8;;haendler;c;Auftraggeber;
+003;u8;;stadt;c;Stadt;
+004;u8;;haendler;c;Geschädigter;
+005;roh*11;;hex;-;Ungenutzt;
+
+[termin.10|Reisender|16]
+000;u16;;konvoi;c;Konvoi;
+002;u8;;stadt;c;Von;
+003;u8;;stadt;c;Nach;
+004;u16;;zahl;c;Bezahlung;
+006;roh*2;;hex;-;Ungenutzt;
+008;u32;;zeit;c;Ankunft bis;
+00C;roh*4;;hex;-;Ungenutzt;
+
+[termin.11|Lieferauftrag|16]
+000;u8;;stadt;c;Stadt;
+001;u8;;ware;c;Ware;
+002;u8;;nachname;c;Auftraggeber (Nachname);
+003;u8;;vorname;c;Auftraggeber (Vorname);
+004;roh*4;;hex;-;Ungenutzt;
+008;u16;;zahl;c;Menge;
+00A;u16;;zahl;c;Restmenge;
+00C;u16;;zahl;c;Preis je Einheit;
+00E;u8;;haendler;c;Lieferant;
+00F;u8;;zahl;v;Fester Vertrag;Ungleich 0: Versäumen kostet mehr Zuverlässigkeit
+
+[termin.12|Expedition|16]
+000;u16;;konvoi;c;Konvoi;
+002;u16;;zahl;c;Stand;65535 vor dem Auslaufen, danach 4
+004;u32;;zeit;c;Abfahrt;
+008;u32;;hex;o;Angabe 1;
+00C;u32;;hex;o;Angabe 2;
+
+[termin.13|Handelsangebot unter Mitspielern|16]
+000;u32;;zahl;c;Nummer des Angebots;
+004;roh*4;;hex;-;Ungenutzt;
+008;u32;;haendler;c;Anbieter;
+00C;u32;;haendler;c;Empfänger;
+
+[termin.14|Wechsel des Mitspielers|16]
+000;u32;;zeit;c;Zeitpunkt der Runde;
+004;u16;;haendler;c;Händler;
+006;roh*10;;hex;-;Ungenutzt;
+
+[termin.15|Hochzeit|16]
+000;roh*4;;hex;-;Ungenutzt;
+004;u16;;zahl;c;Alter des Ehepartners in Tagen;
+006;u8;;zahl;c;Mitgift: Waren an Bord;Zwei Warennummern zu je 4 Bit; die Bits 0 und 1 bestimmen auch die Zahl der Matrosen
+007;u8;;zahl;c;Porträt;
+008;u8;;vorname;c;Vorname des Ehepartners;
+009;u8;;nachname;c;Nachname des Ehepartners;
+00A;u8;;stadt;c;Heimat des Ehepartners;
+00B;u8;;zahl;c;Ansehensbonus;
+00C;u8;;zahl;c;Abzug beim Zustand des Mitgiftschiffs;
+00D;u8;;haendler;c;Händler;
+00E;roh*2;;hex;-;Ungenutzt;
+
+[termin.16|Heiratsvermittler|16]
+000;u16;;zahl;c;Zufallswert für die Heimat;
+002;u16;;zahl;c;Zufallswert für den Vornamen;
+004;u16;;zahl;c;Zufallswert für den Nachnamen;
+006;u8;;zahl;c;Umlauf;1 bis 8
+007;u8;;hex;-;Ungenutzt;
+008;roh*8;;hex;-;Ungenutzt;
+
+[termin.17|Heiratsangebot|16]
+000;u16;;zahl;c;Vermittlungskosten;
+002;u16;;zahl;c;Brief;
+004;u16;;zahl;c;Zufallswert für Porträt und Ansehensbonus;
+006;u16;;zahl;c;Zufallswert für den Vornamen;
+008;u16;;zahl;c;Zufallswert für den Nachnamen;
+00A;u8;;stadt;c;Heimat;
+00B;u8;;haendler;c;Händler;
+00C;u8;;stadt;c;Stadt des Vermittlers;
+00D;u8;;vorname;c;Vorname des Vermittlers;
+00E;u8;;nachname;c;Nachname des Vermittlers;
+00F;u8;;jein;c;Rechtzeitig angenommen;
+
+[termin.18|Firmenanteil|16]
+000;u32;;zeit;c;Letzter Verkauf;
+004;u32;;zahl;c;Firmenwert beim letzten Termin;
+008;u8;;haendler;c;Firma;
+009;u8;;haendler;c;Inhaber;255 = am Markt
+00A;u8;;zahl;c;Anteil in Prozent;
+00B;u8;;jein;c;Handelbar;
+00C;u8;;zahl;c;Zähler;
+00D;roh*3;;hex;-;Ungenutzt;Wird nur auf 0 gesetzt
+
+[termin.19|Kreditangebote erneuern|16]
+000;u32;;stadt;c;Nächste Stadt;
+004;roh*12;;hex;-;Ungenutzt;
+
+[termin.1A|Matrosen ergänzen|16]
+000;roh*16;;hex;-;Ungenutzt;
+
+[termin.1B|Auftrag oder Geschichtsereignis|16]
+000;u32;;zeiger;c;Zeiger auf die Auftragsart;
+004;u32;;zeiger;c;Zeiger auf die Auftragsdaten;
+008;u16;;auftrag;c;Auftrag;Kurzgeschichte aus dem Ordner missions_addon des Spiels
+00A;u16;;zahl;v;Merkplätze des Auftrags;
+00C;u16;;zahl;c;Nächster Schritt;Nummer der Anweisung, mit der die Geschichte zu diesem Termin weitergeht
+00E;u16;;hex;o;Angabe;
+
+[termin.1C|Seuche|16]
+000;u8*4;nr;zahl;c;Abstand der Schritte;Wechselt viermal reihum; 256 = 1 Tag
+004;u32;;zeit;c;Ende;
+008;u16;;zahl;c;Opfer am laufenden Tag;
+00A;u16;;zahl;v;Stärke;
+00C;u16;;zahl;c;Opfer insgesamt;
+00E;u8;;stadt;c;Stadt;
+00F;roh*1;;hex;-;Ungenutzt;
+
+[termin.1D|Feuer|16]
+000;u32;;zeit;c;Ausbruch;
+004;u16;;zahl;v;Bisher verbrannte Gebäude;
+006;u16;;zahl;v;Vorgesehene Gebäude;
+008;u8;;zahl;c;x auf der Stadtkarte;
+009;u8;;zahl;c;y auf der Stadtkarte;
+00A;u8;;stadt;c;Stadt;
+00B;roh*5;;hex;-;Ungenutzt;
+
+[termin.1E|Aktion der Stadt|16]
+000;u32;;zeit;c;Ende;
+004;u32;;zeit;c;Prüfung am;
+008;u8;;zahl;c;Stand;
+009;u8;;stadt;c;Stadt;
+00A;u16;;zahl;c;Frühere Grundsteuer;Wird danach wieder eingesetzt; 65535 = keine
+00C;u8;;zahl;c;Resttage;
+00D;u8;;zahl;v;Tage bis zur nächsten Stufe;
+00E;u8;;haendler;c;Händler;
+00F;u8;;zahl;v;Vergleichswert des Händlers;
+
+[termin.1F|Stadtentwicklung|16]
+000;u8*8;nr;stadt;c;Stadt;255 = frei
+008;u8*8;nr;zahl;c;Stand je Stadt;
+
+[termin.20|Eldermannwahl|16]
+000;u8*4;nr;bewerber;g;Bewerber;
+004;u8*4;nr;zahl;g;Stimmen;
+008;u8*4;nr;zahl;c;Stimmen des laufenden Wahlgangs;
+00C;u8;;zahl;c;Spieler mit abgegebener Stimme;Ein Bit je Spieler
+00D;u8;;zahl;c;Stimmen;
+00E;u8;;zahl;c;Wahlgang;
+00F;u8;;stadt;c;Stadt;
+
+[termin.21|Hansetag|16]
+000;u8;;stadt;c;Tagungsort;
+001;u8;;stadt;c;Stadt;
+002;u8;;zahl;c;Antrag;
+003;u8;;zahl;c;Anzahl;
+004;u8;;zahl;c;Anzahl;
+005;u8;;zahl;c;Anzahl;
+006;u8;;zahl;c;Einzelheit des Antrags;
+007;u8;;zahl;c;Anzahl;
+008;u8;;zahl;c;Offene Stimmen dafür;
+009;u8;;zahl;c;Offene Stimmen dagegen;
+00A;u8;;zahl;c;Stimmen dafür;
+00B;u8;;zahl;c;Stimmen dagegen;
+00C;u8;;zahl;c;Runde;
+00D;u8;;zahl;c;Restliche Runden;
+00E;u8;;zahl;c;Spieler mit abgegebener Stimme;Ein Bit je Spieler
+00F;u8;;hex;-;Ungenutzt;
+
+[termin.22|Angebote der Stadt erneuern|16]
+000;u32;;zahl;c;Nächster Listenplatz;
+004;u32;;zahl;c;Schrittweite;
+008;roh*8;;hex;-;Ungenutzt;
+
+[termin.23|Boykott|16]
+000;u8*4;nr;haendler;c;Teilnehmer;255 = keiner
+004;u32;;hex;o;Angabe;
+008;u32;;zeit;c;Ende;
+00C;u8;;stadt;c;Stadt;
+00D;u8;;zahl;c;Stand;
+00E;u16;;zahl;v;Gebildete Flotte;
+
+[termin.24|Blockade|16]
+000;u8*4;nr;haendler;c;Teilnehmer;255 = keiner
+004;u16;;konvoi;c;Konvoi;
+006;u16;;hex;o;Angabe;
+008;u32;;zeit;c;Ende;
+00C;u8;;stadt;c;Stadt;
+00D;u8;;zahl;c;Stand;
+00E;u16;;zahl;v;Gebildete Flotte;
+
+[termin.25|Feuer an einem Turm|16]
+000;u16;;gebliste;c;Gebäude;
+002;u16;;zahl;c;Schaden;
+004;u16;;zahl;c;x auf der Stadtkarte;
+006;u16;;zahl;c;y auf der Stadtkarte;
+008;u8;;stadt;c;Stadt;
+009;u8;;jein;c;Neu ausgebrochen;
+00A;roh*6;;hex;-;Ungenutzt;
+
+[termin.26|Feuer durch Belagerung|16]
+000;u16;;gebliste;c;Gebäude;
+002;u16;;zahl;c;Schaden;
+004;u16;;zahl;c;x auf der Stadtkarte;
+006;u16;;zahl;c;y auf der Stadtkarte;
+008;u8;;stadt;c;Stadt;
+009;u8;;jein;c;Neu ausgebrochen;
+00A;roh*6;;hex;-;Ungenutzt;
+
+[termin.27|Abschied eines Kapitäns|16]
+000;u32;;schiff;c;Schiff;
+004;u32;;person;c;Kapitän;
+008;u32;;stadt;c;Stadt;
+00C;roh*4;;hex;-;Ungenutzt;
+
+[termin.28|Abwerbung eines Kapitäns|16]
+000;u32;;schiff;c;Schiff;
+004;u32;;person;c;Kapitän;
+008;u32;;zahl;c;Angebot;
+00C;u32;;haendler;c;Abwerbender Händler;
+
+[termin.29|Kapitän wird wieder frei|16]
+000;u32;;stadt;c;Stadt;
+004;u32;;person;c;Kapitän;
+008;roh*8;;hex;-;Ungenutzt;
+
+[termin.2A|Neues Kontor eines Computer-Händlers|16]
+000;roh*16;;hex;-;Ungenutzt;
+
+[termin.2B|Neues Schiff eines Computer-Händlers|16]
+000;roh*16;;hex;-;Ungenutzt;
+
+[termin.2C|Neuer Betrieb eines Computer-Händlers|16]
+000;u32;;zahl;c;Grenzwert 1;
+004;u32;;zahl;c;Grenzwert 2;
+008;u32;;zeit;c;Letzte Prüfung;
+00C;roh*4;;hex;-;Ungenutzt;
+
+[termin.2D|Gebot eines Mitspielers|16]
+000;u32;;zahl;c;Gebot;
+004;u16;;zahl;c;Nummer des Termins der Versteigerung;
+006;u16;;hex;c;Los;Wie bei der Versteigerung
+008;u8;;haendler;c;Bieter;
+009;u8;;stadt;c;Stadt;
+00A;roh*6;;hex;-;Ungenutzt;
+
+[termin.2E|Sitzung des Stadtrats|16]
+000;u32;;zeit;c;Grundtermin;
+004;u8;;stadt;c;Stadt;
+005;u8;;zahl;c;Antrag;0 Sondersteuer, 1 Stadtmauer, 2 Stadtwache, 3 Kopfsteuer
+006;u8;;zahl;c;Noch offene Ja-Stimmen;
+007;u8;;zahl;c;Noch offene Nein-Stimmen;
+008;u8;;zahl;c;Abgegebene Ja-Stimmen;
+009;u8;;zahl;c;Abgegebene Nein-Stimmen;
+00A;u8;;hex;o;Angabe;
+00B;u8;;zahl;c;Spieler mit abgegebener Stimme;Ein Bit je Spieler
+00C;u8;;zahl;c;Einzelheit 1 des Antrags;Zum Beispiel die verlangte Zahl der Wachen
+00D;u8;;zahl;c;Einzelheit 2 des Antrags;
+00E;u16;;hex;v;Weitere Einzelheit;
+
+[termin.2F|Geldverleiher|16]
+000;u32;;zahl;c;Schon versorgte Geldverleiher;1 = erster, 256 = zweiter
+004;u32;;stadt;c;Stadt;
+008;u32;;hex;-;Ungenutzt;Wird nur auf 0 gesetzt
+00C;u32;;zeit;c;Zuletzt geprüft;
+
+[termin.30|Anlass für einen Hansetag|16]
+000;u32;;zeit;c;Ereignis am;
+004;u8;;zahl;c;Stand;
+005;u8;;hex;o;Angabe;
+006;u16;;hex;o;Angabe;
+008;u16;;hex;o;Angabe;
+00A;u8;;zahl;c;Art;
+00B;u8;;zahl;c;Einzelheit 1;Bedeutung je nach Art
+00C;u8;;zahl;c;Einzelheit 2;Bedeutung je nach Art
+00D;u8;;zahl;c;Einzelheit 3;Bedeutung je nach Art
+00E;roh*2;;hex;-;Ungenutzt;
+
+[termin.31|Sondersteuer einziehen|16]
+000;u32;;zeit;c;Grundtermin;
+004;u8;;stadt;c;Stadt;
+005;roh*3;;hex;-;Ungenutzt;
+008;u32;;zahl;v;Summe;
+00C;roh*4;;hex;-;Ungenutzt;
+
+[termin.32|Aufgabe des Eldermanns|16]
+000;u32;;zeit;c;Frist;
+004;u8;;zahl;c;Art;0 Stadtgründung, 1 Landweg, 2 Pirat, 3 Piratennest, 4 Notversorgung, 5 hinfällig
+005;u8;;haendler;c;Händler;
+006;u8;;zahl;c;Wochen im Angebot;
+007;u8;;jein;c;Angenommen;
+008;u8;;zahl;c;Einzelheit 1;Bedeutung je nach Art, zum Beispiel eine Stadt
+009;u8;;zahl;c;Einzelheit 2;
+00A;u16;;zahl;c;Einzelheit 3;
+00C;u16;;zahl;c;Einzelheit 4;
+00E;u8;;zahl;c;Einzelheit 5;Bei einer Stadtgründung der neue Ort
+00F;u8;;hex;o;Angabe;
+
+[termin.33|Gewöhnlicher Einbruch|16]
+000;roh*6;;hex;-;Ungenutzt;
+006;u8;;haendler;c;Geschädigter;
+007;u8;;stadt;c;Stadt;
+008;roh*8;;hex;-;Ungenutzt;
+
+[termin.34|Hansische Kriegsflotte|16]
+000;u8*4;nr;haendler;c;Teilnehmer;255 = keiner
+004;u8;;zahl;c;Gesuchter Pirat (Vorname);
+005;u8;;zahl;c;Gesuchter Pirat (Nachname);
+006;u8;;zahl;v;Vorgabewert;
+007;u8;;hex;-;Ungenutzt;
+008;u32;;zeit;c;Ende;
+00C;u8;;stadt;c;Stadt;
+00D;u8;;zahl;c;Stand;
+00E;u16;;zahl;v;Gebildete Flotte;
+
+[termin.35|Hafen wird eisfrei|16]
+000;u32;;stadt;c;Stadt;
+004;roh*12;;hex;-;Ungenutzt;
+
+[termin.36|Hausversteigerung|16]
+000;u16;;hex;c;Los 1;Gebäudenummer mit Bit 15
+002;u16;;hex;c;Los 2;65535 = keines
+004;u16;;hex;c;Los 3;65535 = keines
+006;u16;;zahl;c;Gebot;
+008;u16;;zahl;v;Mindestgebot;
+00A;u16;;hex;o;Angabe;
+00C;u8;;zahl;c;Stand;
+00D;u8;;stadt;c;Stadt;
+00E;u8;;hex;o;Angabe;
+00F;u8;;haendler;c;Höchstbietender;
+
+[termin.37|Ende eines Stadtverbots|16]
+000;u32;;stadt;c;Stadt;
+004;u32;;haendler;c;Händler;
+008;roh*8;;hex;-;Ungenutzt;
+
+[termin.38|Entscheidung über ein Denkmal|16]
+000;u8;;stadt;c;Stadt;
+001;u8;;haendler;c;Händler;
+002;roh*14;;hex;-;Ungenutzt;
+
+[termin.39|Selbsttätiger Mauerausbau|16]
+000;u8;;stadt;c;Stadt;
+001;roh*15;;hex;-;Ungenutzt;
+
+# Inhalt der Briefe (8 Byte ab +8), Schlüssel = Briefart. Manche Briefe belegen mehrere Einträge
+[brief.*|Folgeeintrag|8]
+000;roh*8;;hex;o;Inhalt;
+
+[brief.00|Neues Schiff|8]
+000;roh*2;;hex;-;Ungenutzt;
+002;u16;;schiffstyp;c;Schiffstyp;
+004;u32;;hex;-;Ungenutzt;
+
+[brief.01|Reparatur beginnt|8]
+000;u16;;schiffstyp;c;Schiffstyp;
+002;u16;;zahl;c;Zustand in Prozent;
+004;u32;;zahl;c;Rechnung;
+
+[brief.02|Reparatur abgelehnt|8]
+000;u16;;schiff;c;Schiff;
+002;u16;;schiffstyp;c;Schiffstyp;
+004;i32;;zahl;c;Vereinbarter Preis;0 = kein Schaden gefunden
+
+[brief.03|Neues Gebäude|8]
+000;u16;;gebaeudeart;c;Gebäudeart;
+002;u16;;gebliste;v;Platz in der Gebäudeliste;
+004;roh*4;;hex;-;Ungenutzt;
+
+[brief.04|Kapitän angeheuert|8]
+000;u16;;person;c;Kapitän;
+002;u16;;schiff;c;Schiff;
+004;roh*4;;hex;-;Ungenutzt;
+
+[brief.05|Kapitän geht|8]
+000;u16;;person;c;Kapitän;
+002;u16;;schiff;c;Schiff;
+004;roh*4;;hex;-;Ungenutzt;
+
+[brief.06|Karrierestufe|8]
+000;roh*2;;hex;-;Ungenutzt;
+002;u16;;rang;c;Neuer Rang;
+004;u16;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+006;u16;;haendler;c;Händler;
+
+[brief.07|Autohandel|8]
+000;u16;;schiffsname;c;Schiff oder Konvoi;Mit Bit 15 ein Konvoi
+002;u8;;nachname;c;Kapitän (Nachname);
+003;u8;;vorname;c;Kapitän (Vorname);
+004;i32;;zahl;c;Gewinn;
+
+[brief.08|Gute oder schlechte Ernte|8]
+000;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+004;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+
+[brief.09|Ernte, Chronik|8]
+000;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+004;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+
+[brief.0A|Anklage|8]
+000;u16;;vorname;c;Vorname;
+002;u16;;nachname;c;Nachname;
+004;u16;;0=Treffen mit Kriminellen,1=Bruch eines Boykotts,2=Piraterie,3=Einbruch,4=Unterstützung von Piraten,5=Unzüchtiges Verhalten,6=Ketzerei,7=Behauptung von der runden Erde,8=Schädigung der Hanse;c;Art des Vorwurfs;
+006;u16;;hex;-;Ungenutzt;
+
+[brief.0B|Hansetag|8]
+000;u16;;stadt;c;Betroffene Stadt;
+002;u8;;zahl;c;Antrag;
+003;u8;;zahl;c;Einzelheit des Antrags;
+004;u16;;zahl;v;Stimmen dagegen;
+006;u16;;zahl;v;Stimmen dafür;
+
+[brief.0C|Aufnahme in die Gilde|8]
+000;u16;;haendler;c;Händler;
+002;u16;;rang;c;Rang;
+004;u16;;zahl;c;Ruf;
+006;roh*2;;hex;-;Ungenutzt;
+
+[brief.0D|Neues Kontor|8]
+000;u16;;haendler;c;Händler;
+002;u16;;rang;c;Rang;
+004;u16;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+006;u16;;zahl;c;Ruf;
+
+[brief.0E|Umzug|8]
+000;u16;;haendler;c;Händler;
+002;u16;;stadt;c;Bisherige Stadt;
+004;u16;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+006;roh*2;;hex;-;Ungenutzt;
+
+[brief.0F|Wochenabrechnung, Löhne|8]
+000;u32;;zahl;c;Heuer der Matrosen;
+004;u32;;zahl;c;Löhne in Kontoren und Betrieben;
+
+[brief.10|Wochenabrechnung, Mieten|8]
+000;u32;;zahl;g;Mieteinnahmen;
+004;u32;;zahl;g;Miete für zusätzliche Lagerräume;
+
+[brief.11|Wochenabrechnung|8]
+000;u32;;zahl;c;Steuern für Kontore und Betriebe;
+004;u32;;zahl;c;Grundsteuer für Mietshäuser;Die übrigen Beträge stehen in den beiden zugehörigen Einträgen desselben Tages
+
+[brief.12|Kredit wird fällig|8]
+000;u16;;zahl;c;Betrag;
+002;u16;;jahr;c;Aufgenommen: Jahr;
+004;u16;;monat1;c;Aufgenommen: Monat;
+006;u16;;zahl;c;Aufgenommen: Tag;
+
+[brief.13|Pfändung|8]
+000;u16;;schiffsname;c;Schiffsname;
+002;u8;;jein;c;Mit Schiff;
+003;u8;;jein;v;Reicht nicht aus;
+004;u32;;zahl;c;Betrag;
+
+[brief.14|Neubau gestrichen|8]
+000;i32;;zahl;c;Erstattung;
+004;u8;;zahl;v;Tag;
+005;u8;;zahl;c;Monat;
+006;u16;;jahr;c;Jahr;
+
+[brief.15|Einbruch gelungen|8]
+000;u8;;nachname;c;Nachname des Opfers;
+001;u8;;vorname;c;Vorname des Opfers;
+002;u16;;ware;c;Vernichtete Ware;
+004;u16;;zahl;c;Beute;
+006;u16;;zahl;c;Vernichtete Menge;
+
+[brief.16|Einbruch misslungen|8]
+000;u16;;vorname;c;Vorname des Opfers;
+002;u16;;nachname;c;Nachname des Opfers;
+004;roh*4;;hex;-;Ungenutzt;
+
+[brief.17|Reisender kommt an Bord|8]
+000;u16;;stadt;c;Ziel;
+002;u16;;zahl;c;Bezahlung;
+004;u16;;zahl;c;Frist;
+006;u16;;schiff;c;Schiff;
+
+[brief.18|Reisender ist angekommen|8]
+000;u8;;zahl;c;Wortlaut;Nummer der Textfassung
+001;u8;;hex;-;Ungenutzt;
+002;u16;;zahl;c;Bezahlung;
+004;u16;;stadt;c;Angekommen in;
+006;roh*2;;hex;-;Ungenutzt;
+
+[brief.19|Anklage, Einzelheiten|8]
+000;u8;;vorname;c;Vorname;
+001;u8;;nachname;c;Nachname;
+002;u8;;0=Treffen mit Kriminellen,1=Bruch eines Boykotts,2=Piraterie,3=Einbruch,4=Unterstützung von Piraten,5=Unzüchtiges Verhalten,6=Ketzerei,7=Behauptung von der runden Erde,8=Schädigung der Hanse;c;Art des Vorwurfs;9 bis 15: Piraterie
+003;u8;;stadt;c;Stadt;
+004;u16;;schiffsname;c;Schiffsname;Je nach Art stattdessen der Name des Opfers
+006;u8;;hex;-;Ungenutzt;
+007;u8;;hex;-;Ungenutzt;
+
+[brief.1A|Lieferauftrag|8]
+000;u8;;nachname;c;Auftraggeber (Nachname);
+001;u8;;vorname;c;Auftraggeber (Vorname);
+002;u16;;ware;c;Ware;
+004;u16;;zahl;c;Menge;
+006;u16;;zahl;g;Frist: Tag im Jahr;Zählt ab 0
+
+[brief.1B|Schiff gesunken|8]
+000;u8;;schiffstyp;c;Schiffstyp;
+001;roh*1;;hex;-;Ungenutzt;
+002;u16;;vorname;c;Vorname des Kapitäns;
+004;u16;;zahl;c;Matrosen;
+006;u8;;nachname;c;Nachname des Kapitäns;
+007;u8;;hex;o;Schiffsname;Fortsetzung im Folgeeintrag
+
+[brief.1C|Expedition, Entdeckung|8]
+000;u8;;haendler;c;Händler;
+001;u8;;rang;c;Rang;
+002;u8;;hex;o;Angabe;
+003;u8;;hex;o;Angabe;
+004;u32;;hex;o;Angabe;
+
+[brief.1D|Expedition zu Ende|8]
+000;u32;;hex;o;Angabe;
+004;u32;;hex;o;Angabe;
+
+[brief.1E|Handelsangebot erhalten|8]
+000;u32;;hex;o;Angabe;
+004;u16;;haendler;c;Anbieter;
+006;u16;;haendler;c;Empfänger;
+
+[brief.1F|Handelsangebot verschickt|8]
+000;u32;;hex;o;Angabe;
+004;u16;;haendler;c;Anbieter;
+006;u16;;haendler;c;Empfänger;
+
+[brief.20|In das Kontor eingebrochen|8]
+000;roh*2;;hex;-;Ungenutzt;
+002;u16;;ware;c;Ware;
+004;u16;;zahl;c;Vernichtete Menge;
+006;u16;;zahl;c;Gestohlen;
+
+[brief.21|Heiratsvermittler, erster Brief|8]
+000;u16;;vorname;c;Vorname des Vermittlers;
+002;u16;;nachname;c;Nachname des Vermittlers;
+004;u16;;zahl;c;Kosten;
+006;u16;;zahl;c;Antwortfrist;Tag des Jahres; 0 = beantwortet
+
+[brief.22|Heiratsvermittler, zweiter Brief|8]
+000;u8;;vorname;c;Vorname des Vermittlers;
+001;u8;;nachname;c;Nachname des Vermittlers;
+002;u8;;zahl;c;Ansehensbonus;
+003;u8;;stadt;c;Heimat;
+004;u8;;vorname;c;Vorname;
+005;u8;;nachname;c;Nachname;
+006;u8;;zahl;c;Porträt;
+007;u8;;zahl;c;Antwortfrist;In Tagen; 0 = beantwortet
+
+[brief.23|Heirat|8]
+000;u16;;haendler;c;Händler;
+002;u8;;nachname;c;Nachname;
+003;u8;;vorname;c;Vorname;
+004;u16;;stadt;c;Heimat des Händlers;
+006;u16;;zahl;c;Alter und Heimat;
+
+[brief.24|Fest|8]
+000;roh*2;;hex;-;Ungenutzt;
+002;u16;;stadt;c;Stadt;
+004;u16;;zahl;c;Gäste;
+006;roh*2;;hex;-;Ungenutzt;
+
+[brief.25|Mitgift|8]
+000;u16;;schiffstyp;c;Schiffstyp 1;
+002;u16;;schiffstyp;c;Schiffstyp 2;
+004;u16;;zahl;c;Ladung 1;
+006;u16;;zahl;c;Ladung 2;
+
+[brief.26|Kredit zurückgezahlt|8]
+000;u16;;zahl;c;Betrag;
+002;u16;;jahr;g;Vergeben: Jahr;
+004;u16;;monat1;c;Vergeben: Monat;
+006;u16;;zahl;c;Vergeben: Tag;
+
+[brief.27|Dividende|8]
+000;u16;;haendler;v;Firma;
+002;u16;;zahl;c;Anteile in Prozent;
+004;i32;;zahl;c;Änderung des Firmenwerts;
+
+[brief.28|Keine Dividende gezahlt|8]
+000;u16;;zahl;c;Betrag 1;
+002;u16;;zahl;c;Betrag 2;
+004;u32;;zeit;c;Datum;
+
+[brief.29|Seeschlacht, Verlauf|8]
+000;u32;;zeiger;c;Zeiger auf den Text;
+004;u32;;zahl;c;Länge des Textes;
+
+[brief.2A|Seeschlacht|8]
+000;u8;;zahl;c;Ausgang;
+001;u8;;zahl;c;Ruf;
+002;u8;;rang;c;Rang;
+003;u8;;vorname;c;Vorname;
+004;u8;;nachname;c;Nachname;
+005;u8;;vorname;c;Vorname des Piraten;
+006;u8;;nachname;c;Nachname des Piraten;
+007;u8;;hex;o;Angabe;
+
+[brief.2B|Antwort kam zu spät|8]
+000;u16;;vorname;c;Vorname des Vermittlers;
+002;u16;;nachname;c;Nachname des Vermittlers;
+004;u16;;hex;o;Angabe;
+006;roh*2;;hex;-;Ungenutzt;
+
+[brief.2C|Schiff versteigert|8]
+000;u8;;vorname;c;Vorname des Käufers;
+001;u8;;nachname;c;Nachname des Käufers;
+002;u16;;schiffsname;c;Schiffsname;
+004;u16;;zahl;c;Erlös;
+006;u16;;zahl;c;Gebühr;
+
+[brief.2D|Eigenes Schiff ersteigert|8]
+000;roh*2;;hex;-;Ungenutzt;
+002;u16;;schiffsname;c;Schiffsname;
+004;u16;;zahl;c;Preis;
+006;u16;;zahl;c;Gebühr;
+
+[brief.2E|Schiff nicht versteigert|8]
+000;roh*4;;hex;-;Ungenutzt;
+004;u16;;schiffsname;c;Schiffsname;
+006;roh*2;;hex;-;Ungenutzt;
+
+[brief.2F|Beitrag zur Stadtmauer|8]
+000;u8;;nachname;c;Nachname;
+001;u8;;vorname;c;Vorname;
+002;u8;;nachname;c;Nachname des Bürgermeisters;
+003;u8;;vorname;c;Vorname des Bürgermeisters;
+004;u32;;zahl;g;Betrag in Hundertern;Das Spiel zeigt das Hundertfache
+
+[brief.30|Anteil eines Piraten|8]
+000;u8;;vorname;c;Vorname des Piraten;
+001;u8;;nachname;c;Nachname des Piraten;
+002;u8;;vorname;c;Vorname des Opfers;
+003;u8;;nachname;c;Nachname des Opfers;
+004;u16;;zahl;c;Betrag;
+006;u16;;schiffsname;c;Schiffsname;Das untere Byte dient auch als Schiffstyp
+
+[brief.31|Geleitprämie|8]
+000;u32;;zahl;c;Betrag;
+004;roh*2;;hex;-;Ungenutzt;
+006;u16;;schiffsname;c;Schiffsname;
+
+[brief.32|Geleit bezahlt|8]
+000;u32;;zahl;c;Betrag;
+004;u8;;rang;c;Rang;
+005;u8;;zahl;c;Ruf;
+006;u8;;nachname;c;Nachname;
+007;u8;;vorname;c;Vorname;
+
+[brief.33|Hochzeitstermin|8]
+000;u16;;stadt;c;Stadt;
+002;u8;;nachname;g;Nachname des Ehepartners;
+003;u8;;vorname;g;Vorname des Ehepartners;
+004;u8;;monat;g;Monat;
+005;u8;;zahl;g;Tag;
+006;u16;;jahr;g;Jahr;
+
+[brief.34|Schiff auf Expedition verloren|8]
+000;u16;;schiffsname;c;Schiffsname;
+002;u16;;schiffstyp;c;Schiffstyp;
+004;u32;;zahl;c;Tag;
+
+[brief.35|Hungersnot|8]
+000;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+004;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+
+[brief.36|Prämie für die Stadtmauer|8]
+000;u16;;vorname;c;Vorname;
+002;u16;;nachname;c;Nachname;
+004;u16;;zahl;c;Tage;
+006;u16;;zahl;c;Betrag;
+
+[brief.37|Belagerungssteuer|8]
+000;u32;;zahl;c;Betrag;
+004;u32;;hex;o;Angabe;
+
+[brief.38|Belagerung zu Ende|8]
+000;u16;;zahl;c;Dauer in Tagen;
+002;u16;;zahl;c;Beute;
+004;u16;;zahl;c;Anzahl;
+006;u16;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+
+[brief.39|Piratenangriff abgewehrt|8]
+000;u8;;rang;c;Rang;
+001;u8;;zahl;c;Ruf;
+002;u8;;vorname;c;Vorname;
+003;u8;;nachname;c;Nachname;
+004;u8;;vorname;c;Vorname des Piraten;
+005;u8;;nachname;c;Nachname des Piraten;
+006;u16;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+
+[brief.3A|Piratenangriff verloren|8]
+000;u32;;zahl;c;Beute;
+004;u8;;nachname;c;Nachname;
+005;u8;;vorname;c;Vorname;
+006;u8;;rang;c;Rang;
+007;u8;;zahl;v;Ruf;
+
+[brief.3B|Auslieger abgezogen|8]
+000;roh*2;;hex;-;Ungenutzt;
+002;u16;;vorname;c;Vorname;
+004;u16;;nachname;c;Nachname;
+006;u16;;hex;o;Angabe;
+
+[brief.3C|Öffentlicher Auftrag|8]
+000;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+004;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+
+[brief.3D|Amtlicher Auftrag|8]
+000;u32;;zeiger;c;Zeiger auf die Auftragsart;
+004;u32;;zeiger;c;Zeiger auf die Auftragsdaten;
+
+[brief.3E|Persönlicher Auftrag|8]
+000;u32;;zeiger;c;Zeiger auf die Auftragsart;
+004;u32;;zeiger;c;Zeiger auf die Auftragsdaten;
+
+[brief.3F|Selbsttätiger Auftrag|8]
+000;u32;;zeiger;c;Zeiger auf die Auftragsart;
+004;u32;;zeiger;c;Zeiger auf die Auftragsdaten;
+
+[brief.40|Unsichtbarer Auftrag|8]
+000;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+004;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+
+[brief.41|Piratenjagd|8]
+000;u16;;stadt;c;Stadt;
+002;u16;;schiffsname;c;Schiffsname;
+004;u8;;vorname;c;Vorname des Eldermanns;
+005;u8;;hex;o;Angabe;
+006;u8;;nachname;c;Nachname des Eldermanns;
+007;u8;;hex;o;Angabe;
+
+[brief.42|Piratenjagd zu Ende|8]
+000;u16;;stadt;c;Stadt;
+002;u16;;zahl;c;Belohnung;
+004;u8;;vorname;c;Vorname;
+005;u8;;hex;o;Angabe;
+006;u8;;nachname;c;Nachname;
+007;u8;;hex;o;Angabe;
+
+[brief.43|Plünderung|8]
+000;u16;;stadt;c;Stadt;
+002;u16;;hex;o;Angabe;
+004;u32;;hex;o;Angabe;
+
+[brief.44|Reisender eines Auftrags|8]
+000;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+004;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+
+[brief.45|Neue Schatzkarte|8]
+000;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+004;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+
+[brief.46|Schatzkarte|8]
+000;u32;;hex;o;Angabe;
+004;u32;;hex;o;Angabe;
+
+[brief.47|Brief zur Wahl|8]
+000;u32;;zeiger;c;Zeiger auf den Text;
+004;u32;;zahl;c;Länge des Textes;
+
+[brief.48|Aufruf zum Boykott|8]
+000;u8;;rang;c;Rang;
+001;u8;;vorname;c;Vorname;
+002;u8;;nachname;c;Nachname;
+003;u8;;stadt;c;Betroffene Stadt;
+004;u8;;stadt;c;Treffpunkt;
+005;u8;;hex;o;Angabe;
+006;u8;;vorname;c;Vorname des Piraten;
+007;u8;;nachname;c;Nachname des Piraten;
+
+[brief.49|Anteil am Sold|8]
+000;u16;;vorname;c;Vorname;
+002;u16;;nachname;c;Nachname;
+004;u32;;zahl;c;Betrag;
+
+[brief.4A|Freispruch|8]
+000;u8;;nachname;c;Nachname;
+001;u8;;vorname;c;Vorname;
+002;u8;;nachname;c;Nachname des Klägers;
+003;u8;;vorname;c;Vorname des Klägers;
+004;u16;;stadt;c;Stadt;
+006;u16;;zahl;c;Art des Vorwurfs;
+
+[brief.4B|Urteil|8]
+000;u8;;hex;o;Strafe;
+001;u8;;vorname;v;Vorname des Opfers;
+002;u8;;hex;o;Einzelheit 1;
+003;u8;;hex;o;Einzelheit 2;
+004;u8;;zahl;c;Art des Vorwurfs;
+005;u8;;vorname;c;Vorname;
+006;u8;;nachname;c;Nachname;
+007;u8;;hex;o;Stadt der Tat oder Nachname des Opfers;
+
+[brief.4C|Boykott versäumt|8]
+000;u8;;rang;c;Rang;
+001;u8;;vorname;c;Vorname;
+002;u8;;nachname;c;Nachname;
+003;u8;;stadt;c;Betroffene Stadt;
+004;u8;;stadt;c;Treffpunkt;
+005;u8;;hex;o;Angabe;
+006;u16;;hex;o;Angabe;
+
+[brief.4D|Kapitän will mehr Lohn|8]
+000;u16;;vorname;c;Vorname;
+002;u16;;nachname;c;Nachname;
+004;u16;;schiffsname;c;Schiffsname;
+006;u16;;zahl;c;Neuer Tageslohn;
+
+[brief.4E|Kapitän lehnt ab|8]
+000;u16;;vorname;c;Vorname des Kapitäns;
+002;u16;;nachname;c;Nachname des Kapitäns;
+004;u16;;schiffsname;c;Schiffsname;
+006;u8;;nachname;c;Nachname;
+007;u8;;vorname;c;Vorname;
+
+[brief.4F|Angebot zu niedrig|8]
+000;u16;;vorname;c;Vorname des Kapitäns;
+002;u16;;nachname;c;Nachname des Kapitäns;
+004;u16;;vorname;c;Vorname;
+006;u16;;nachname;c;Nachname;
+
+[brief.50|Kapitän kündigt|8]
+000;u16;;vorname;c;Vorname des Kapitäns;
+002;u16;;nachname;c;Nachname des Kapitäns;
+004;u16;;schiffsname;c;Schiffsname;
+006;u8;;nachname;c;Nachname;
+007;u8;;vorname;c;Vorname;
+
+[brief.51|Kapitän nimmt an|8]
+000;u16;;vorname;c;Vorname des Kapitäns;
+002;u16;;nachname;c;Nachname des Kapitäns;
+004;u16;;vorname;c;Vorname;
+006;u16;;nachname;c;Nachname;
+
+[brief.52|Kapitän hört aus Altersgründen auf|8]
+000;u16;;vorname;c;Vorname des Kapitäns;
+002;u16;;nachname;c;Nachname des Kapitäns;
+004;u16;;schiffsname;c;Schiffsname;
+006;u8;;nachname;c;Nachname;
+007;u8;;vorname;c;Vorname;
+
+[brief.53|Belagerung beginnt|8]
+000;u32;;zahl;c;Söldner;
+004;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+
+[brief.54|Pirat besiegt|8]
+000;u8;;zahl;v;Pirat (Vorname);Nummer in der Namensliste
+001;u8;;zahl;v;Pirat (Nachname);Nummer in der Namensliste
+002;u16;;schiff;v;Schiff des Piraten;Der Platz kann inzwischen neu belegt sein
+004;u16;;schiff;v;Siegreiches Schiff;
+006;u16;;hex;o;Angabe;
+
+[brief.55|Bürgermeisterwahl|8]
+000;u16;;vorname;c;Vorname;
+002;u16;;nachname;c;Nachname;
+004;u16;;zahl;c;Stimmen des Siegers;
+006;u16;;zahl;c;Alle Stimmen;
+
+[brief.56|Neue Welt entdeckt|8]
+000;u16;;haendler;c;Händler;
+002;u16;;stadt;c;Stadt;
+004;u8;;rang;c;Rang;
+005;u8;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+006;u16;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+
+[brief.57|Eldermannwahl|8]
+000;u8;;stadt;c;Stadt;
+001;u8;;zahl;c;Ruf;
+002;u8;;zahl;c;Stimmen;
+003;u8;;vorname;c;Vorname;
+004;u8;;nachname;c;Nachname;
+005;u8;;rang;c;Rang;
+006;u16;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+
+[brief.58|Pest|8]
+000;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+004;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+
+[brief.59|Großbrand|8]
+000;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+004;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+
+[brief.5A|Lieferung erfüllt|8]
+000;u16;;zahl;c;Menge;
+002;u16;;ware;c;Ware;
+004;u16;;zahl;c;Prämie;
+006;u8;;nachname;c;Nachname;
+007;u8;;vorname;c;Vorname;
+
+[brief.5B|Lieferung nicht erfüllt|8]
+000;u16;;zahl;c;Menge;
+002;u16;;ware;c;Ware;
+004;u16;;hex;o;Angabe;
+006;u8;;nachname;c;Nachname;
+007;u8;;vorname;c;Vorname;
+
+[brief.5C|Ende des Boykotts|8]
+000;u16;;vorname;c;Vorname;
+002;u16;;nachname;c;Nachname;
+004;u16;;stadt;c;Stadt;
+006;u16;;hex;-;Ungenutzt;
+
+[brief.5D|Schiff ersteigert|8]
+000;u8;;nachname;c;Nachname des Verkäufers;
+001;u8;;vorname;c;Vorname des Verkäufers;
+002;u16;;schiffsname;c;Schiffsname;
+004;u16;;schiffstyp;c;Schiffstyp;
+006;u16;;zahl;c;Betrag;
+
+[brief.5E|Kein Aufstieg, Vermögen fehlt|8]
+000;u16;;haendler;v;Händler;
+002;u16;;rang;v;Bisheriger Rang;
+004;u16;;vorname;v;Vorname;
+006;u16;;nachname;v;Nachname;
+
+[brief.5F|Kein Aufstieg, Ansehen fehlt|8]
+000;u16;;haendler;v;Händler;
+002;u16;;rang;v;Bisheriger Rang;
+004;u16;;vorname;v;Vorname;
+006;u16;;nachname;v;Nachname;
+
+[brief.60|Kontor gebaut|8]
+000;u32;;hex;-;Ungenutzt;
+004;u32;;hex;-;Ungenutzt;
+
+[brief.61|Kontor ausgebaut|8]
+000;u16;;zahl;c;Lagerraum in Last;
+002;u16;;hex;o;Angabe;
+004;u32;;hex;o;Angabe;
+
+[brief.62|Dividende gezahlt|8]
+000;u8;;nachname;c;Nachname des Inhabers;255 = niemand
+001;u8;;vorname;c;Vorname des Inhabers;
+002;u16;;zahl;c;Wertzuwachs, oberer Teil;Mal 65.536, dazu der untere Teil
+004;u16;;zahl;c;Wertzuwachs, unterer Teil;
+006;u16;;zahl;c;Dividende;
+
+[brief.63|Handel der Expedition|8]
+000;u32;;zeiger;c;Zeiger auf den Text;
+004;u32;;zahl;c;Länge des Textes;
+
+[brief.64|Landesfürst bittet um Warenkredit|8]
+000;u8;;hex;o;Angabe;
+001;u8;;ware;c;Ware;
+002;u8;;zahl;c;Anzahl;
+003;u8;;zahl;c;Tag;
+004;u8;;zahl;c;Monat;
+005;u8;;vorname;c;Vorname des Fürsten;
+006;u8;;nachname;c;Nachname des Fürsten;
+007;u8;;hex;o;Antwort;
+
+[brief.65|Warenkredit angenommen|8]
+000;u8;;hex;o;Angabe;
+001;u8;;zahl;c;Tag;
+002;u8;;zahl;c;Monat;
+003;u8;;ware;c;Ware;
+004;u8;;hex;o;Angabe;
+005;u8;;vorname;c;Vorname des Fürsten;
+006;u8;;nachname;c;Nachname des Fürsten;
+007;u8;;hex;-;Ungenutzt;
+
+[brief.66|Wagen angekommen|8]
+000;u16;;stadt;c;Nach;
+002;u16;;stadt;c;Von;
+004;u32;;hex;-;Ungenutzt;
+
+[brief.67|Wagen umgekehrt|8]
+000;u16;;stadt;c;Nach;
+002;u16;;stadt;c;Von;
+004;u32;;hex;o;Angabe;
+
+[brief.68|Wagen überfallen|8]
+000;u16;;stadt;c;Nach;
+002;u16;;stadt;c;Von;
+004;u32;;hex;-;Ungenutzt;
+
+[brief.69|Wagen aufgelöst|8]
+000;u32;;hex;o;Angabe;
+004;u32;;hex;o;Angabe;
+
+[brief.6A|Pirat zahlt Anteil an der Stadtplünderung|8]
+000;u8;;vorname;c;Vorname des Piraten;
+001;u8;;nachname;c;Nachname des Piraten;
+002;u8;;stadt;c;Stadt;
+003;u8;;hex;o;Schiffsname;
+004;u32;;zahl;c;Betrag;
+
+[brief.6B|Beschluss des Stadtrats|8]
+000;u32;;zahl;c;Betrag oder Steuersätze;Sondersteuer: Betrag; Kopfsteuer: zwei Sätze in Prozent
+004;u8;;zahl;g;Neinstimmen;
+005;u8;;zahl;g;Jastimmen;
+006;u16;;zahl;g;Antrag;0 Sondersteuer, 1 Stadtmauer, 2 Stadtwache, 3 Kopfsteuer
+
+[brief.6C|Sondersteuer|8]
+000;u32;;zahl;c;Eigener Anteil;
+004;u32;;zahl;c;Summe;
+
+[brief.6D|Anwärter auf das Amt des Eldermanns|8]
+000;u8;;zahl;c;Ruf;
+001;u8;;vorname;c;Vorname des Eldermanns;
+002;u8;;nachname;c;Nachname des Eldermanns;
+003;u8;;zahl;c;Ruf;
+004;u8;;vorname;c;Vorname;
+005;u8;;nachname;c;Nachname;
+006;u16;;hex;-;Ungenutzt;
+
+[brief.6E|Lage eines Piratennests|8]
+000;u32;;hex;o;Angabe;
+004;u32;;hex;o;Angabe;
+
+[brief.6F|Aufgabe erfüllt|8]
+000;u8;;zahl;c;Art;
+001;u8;;rang;v;Rang;
+002;u8;;vorname;c;Vorname;
+003;u8;;nachname;c;Nachname;
+004;u8;;vorname;v;Vorname des Eldermanns;
+005;u8;;nachname;v;Nachname des Eldermanns;
+006;u8;;hex;o;Ziel 1;Stadt; bei einem Piraten dessen Vorname
+007;u8;;hex;o;Ziel 2;Stadt; bei einem Piraten dessen Nachname
+
+[brief.70|Aufgabe gescheitert|8]
+000;u8;;zahl;c;Art;
+001;u8;;rang;v;Rang;
+002;u8;;vorname;c;Vorname;
+003;u8;;nachname;c;Nachname;
+004;u16;;hex;o;Angabe;
+006;u8;;hex;o;Ziel 1;Stadt; bei einem Piraten dessen Vorname
+007;u8;;hex;o;Ziel 2;Stadt; bei einem Piraten dessen Nachname
+
+[brief.71|Auftragsart in der Kneipe|8]
+000;u32;;zeiger;c;Zeiger auf die Auftragsart;
+004;u32;;zeiger;c;Zeiger auf die Auftragsdaten;
+
+[brief.72|Kampf in einem Auftrag|8]
+000;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+004;u32;;hex;-;Ungenutzt;Zu dieser Briefart hat das Spiel keinen Text
+
+[brief.73|Kontor bestohlen|8]
+000;u8;;zahl;v;Gestohlene Ware 1, Menge;
+001;u8;;ware;v;Gestohlene Ware 1;Weitere Waren stehen im Folgeeintrag
+002;u8;;zahl;v;Gestohlene Ware 2, Menge;
+003;u8;;ware;v;Gestohlene Ware 2;Weitere Waren stehen im Folgeeintrag
+004;u8;;zahl;v;Gestohlene Ware 3, Menge;
+005;u8;;ware;v;Gestohlene Ware 3;Weitere Waren stehen im Folgeeintrag
+006;u8;;nachname;c;Nachname;
+007;u8;;vorname;c;Vorname;
+
+[brief.74|Dieb gefasst|8]
+000;u8;;nachname;c;Nachname;
+001;u8;;vorname;c;Vorname;
+002;u8;;rang;c;Rang;
+003;u8;;hex;o;Angabe;
+004;u8;;nachname;c;Nachname des Auftraggebers;
+005;u8;;vorname;c;Vorname des Auftraggebers;
+006;u8;;rang;c;Rang des Auftraggebers;
+007;u8;;zahl;c;Ruf;
+
+[brief.75|Lager abgebrannt|8]
+000;u8;;zahl;v;Verbrannte Ware 1, Menge;
+001;u8;;ware;v;Verbrannte Ware 1;Weitere Waren stehen im Folgeeintrag
+002;u8;;zahl;v;Verbrannte Ware 2, Menge;
+003;u8;;ware;v;Verbrannte Ware 2;Weitere Waren stehen im Folgeeintrag
+004;u8;;zahl;v;Verbrannte Ware 3, Menge;
+005;u8;;ware;v;Verbrannte Ware 3;Weitere Waren stehen im Folgeeintrag
+006;u8;;nachname;c;Nachname;
+007;u8;;vorname;c;Vorname;
+
+[brief.76|Haus versteigert|8]
+000;u8;;vorname;c;Vorname;
+001;u8;;nachname;c;Nachname;
+002;u8;;vorname;c;Vorname des Käufers;
+003;u8;;nachname;c;Nachname des Käufers;
+004;u8;;hex;-;Ungenutzt;
+005;u8;;gebaeudeart;c;Gebäudeart;
+006;u16;;zahl;c;Preis;In Hundert Goldstücken
+
+[brief.77|Anlass für einen Hansetag|8]
+000;u8;;zahl;c;Art;
+001;u8;;stadt;c;Stadt;
+002;u8;;vorname;v;Vorname des Piraten;
+003;u8;;nachname;v;Nachname des Piraten;
+004;u8;;vorname;c;Vorname des Eldermanns;
+005;u8;;nachname;c;Nachname des Eldermanns;
+006;u8;;jein;c;Versäumt;
+007;u8;;hex;-;Ungenutzt;
+
+[brief.78|Ankündigung eines Hansetags|8]
+000;u8;;stadt;c;Ort;
+001;u8;;zahl;c;Tag;
+002;u8;;zahl;v;Monat;
+003;u8;;zahl;v;Anlass;
+004;u8;;ware;v;Ware;
+005;u8;;hex;o;Angabe;
+006;u8;;vorname;v;Vorname des Eldermanns;
+007;u8;;nachname;v;Nachname des Eldermanns;
+
+[brief.79|Kredit pfänden|8]
+000;u16;;zahl;c;Betrag;
+002;u16;;termin;c;Kredit;
+004;u8;;rang;c;Rang;
+005;u8;;stadt;c;Stadt;
+006;u8;;vorname;c;Vorname;
+007;u8;;nachname;c;Nachname;
+
+[brief.7A|Geburt eines Kindes|8]
+000;u16;;vorname;c;Vorname;
+002;u16;;hex;-;Ungenutzt;
+004;u32;;hex;-;Ungenutzt;
+
+[brief.7B|Denkmal|8]
+000;u16;;zahl;c;Ruf;
+002;u16;;vorname;c;Vorname;
+004;u16;;nachname;c;Nachname;
+006;u16;;hex;-;Ungenutzt;
+
+[brief.7C|Verwalter steigt auf|8]
+000;u16;;zahl;c;Erfahrung des Verwalters;
+002;u16;;vorname;g;Vorname;
+004;u16;;nachname;g;Nachname;
+006;u16;;zahl;-;Ungenutzt;
+
+[brief.7D|Eigenes Haus ersteigert|8]
+000;u8;;vorname;c;Vorname;
+001;u8;;nachname;c;Nachname;
+002;u8;;vorname;c;Vorname des Partners;
+003;u8;;nachname;c;Nachname des Partners;
+004;u8;;hex;o;Angabe;
+005;u8;;gebaeudeart;c;Gebäudeart;
+006;u16;;zahl;c;Preis;In Hundert Goldstücken
+
+[brief.7E|Haus nicht versteigert|8]
+000;u8;;vorname;c;Vorname;
+001;u8;;nachname;c;Nachname;
+002;u8;;hex;o;Angabe;
+003;u8;;hex;o;Angabe;
+004;u8;;hex;o;Angabe;
+005;u8;;gebaeudeart;c;Gebäudeart;
+006;u16;;hex;o;Angabe;
+
+[brief.7F|Haus ersteigert|8]
+000;u8;;vorname;c;Vorname;
+001;u8;;nachname;c;Nachname;
+002;u8;;vorname;c;Vorname des Partners;
+003;u8;;nachname;c;Nachname des Partners;
+004;u8;;hex;o;Angabe;
+005;u8;;gebaeudeart;c;Gebäudeart;
+006;u16;;zahl;c;Preis;In Hundert Goldstücken
+
+[brief.80|Bau eines Landwegs|8]
+000;u8;;vorname;c;Vorname des Eldermanns;
+001;u8;;nachname;c;Nachname des Eldermanns;
+002;u8;;stadt;c;Ort 1;
+003;u8;;stadt;c;Ort 2;
+004;u8;;haendler;c;Händler;
+005;u8;;zahl;c;Frist: Tag;
+006;u16;;monatjahr;g;Frist: Monat und Jahr;
+
+[brief.81|Holk kann gebaut werden|8]
+000;u32;;hex;o;Angabe;
+004;u32;;hex;o;Angabe;
+
+[brief.82|Kontor erlaubt|8]
+000;u16;;zahl;c;Ruf;
+002;u16;;rang;c;Rang;
+004;u16;;vorname;c;Vorname;
+006;u16;;nachname;c;Nachname;
+
+[brief.83|Pfändung bei einem Computer-Händler|8]
+000;u32;;zeiger;c;Zeiger auf den Text;
+004;u32;;zahl;c;Länge des Textes;
+
+[brief.84|Auftrag gegen ein Piratennest|8]
+000;u8;;zahl;c;Ruf;
+001;u8;;rang;c;Rang;
+002;u8;;nachname;c;Nachname;
+003;u8;;vorname;c;Vorname;
+004;u8;;zahl;c;Monat;
+005;u8;;zahl;c;Tag;
+006;u16;;jahr;c;Jahr;
+
+[brief.85|Warenkredit zurückgezahlt|8]
+000;u16;;hex;o;Anrede;
+002;u16;;hex;o;Name;
+004;u32;;hex;-;Ungenutzt;

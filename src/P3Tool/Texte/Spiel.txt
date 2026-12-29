@@ -1,0 +1,1882 @@
+# Begriffe des Spiels und Auswertungen
+# Je Eintrag drei Zeilen; de ist zugleich der Schlüssel aus dem Quelltext. \n = Zeilenumbruch, \s = Leerzeichen am Rand.
+
+de: Schnigge
+en: Snaikka
+fr: Snaikka
+
+de: Kraier
+en: Crayer
+fr: Crayer
+
+de: Kogge
+en: Cog
+fr: Cogue
+
+de: Holk
+en: Hulk
+fr: Hourque
+
+de: kleine Blide
+en: small catapult
+fr: petite catapulte
+
+de: kleine Bliden
+en: small catapults
+fr: petites catapultes
+
+de: kleines Werk
+en: small ballista
+fr: petite baliste
+
+de: kleine Werke
+en: small ballistas
+fr: petites balistes
+
+de: große Blide
+en: large catapult
+fr: grande catapulte
+
+de: große Bliden
+en: large catapults
+fr: grandes catapultes
+
+de: großes Werk
+en: large ballista
+fr: grande baliste
+
+de: große Werke
+en: large ballistas
+fr: grandes balistes
+
+de: Bombarde
+en: Bombard
+fr: Bombarde
+
+de: Bombarden
+en: Bombards
+fr: Bombardes
+
+de: Kanone
+en: Cannon
+fr: Canon
+
+de: Kanonen
+en: Cannons
+fr: Canons
+
+de: Name nicht lesbar
+en: Name not readable
+fr: Nom illisible
+
+de: nicht lesbar
+en: not readable
+fr: illisible
+
+de: Jahr
+en: Year
+fr: Année
+
+de: Jahre
+en: years
+fr: ans
+
+de: in Kürze
+en: shortly
+fr: sous peu
+
+de: Tochter
+en: Daughter
+fr: Fille
+
+de: Sohn
+en: Son
+fr: Fils
+
+de: Edinburgh
+en: Edinburgh
+fr: Édimbourg
+
+de: Newcastle
+en: Newcastle
+fr: Newcastle
+
+de: Scarborough
+en: Scarborough
+fr: Scarborough
+
+de: Boston
+en: Boston
+fr: Boston
+
+de: London
+en: London
+fr: Londres
+
+de: Brügge
+en: Bruges
+fr: Bruges
+
+de: Haarlem
+en: Haarlem
+fr: Haarlem
+
+de: Harlingen
+en: Harlingen
+fr: Harlingen
+
+de: Groningen
+en: Groningen
+fr: Groningen
+
+de: Köln
+en: Cologne
+fr: Cologne
+
+de: Bremen
+en: Bremen
+fr: Brême
+
+de: Ripen
+en: Ripen
+fr: Ripen
+
+de: Hamburg
+en: Hamburg
+fr: Hambourg
+
+de: Flensburg
+en: Flensburg
+fr: Flensburg
+
+de: Lübeck
+en: Luebeck
+fr: Lübeck
+
+de: Rostock
+en: Rostock
+fr: Rostock
+
+de: Bergen
+en: Bergen
+fr: Bergen
+
+de: Stavanger
+en: Stavanger
+fr: Stavanger
+
+de: Tönsberg
+en: Tonsberg
+fr: Tönsberg
+
+de: Oslo
+en: Oslo
+fr: Oslo
+
+de: Aalborg
+en: Aalborg
+fr: Aalborg
+
+de: Göteborg
+en: Gothenburg
+fr: Göteborg
+
+de: Naestved
+en: Naestved
+fr: Naestved
+
+de: Malmö
+en: Malmö
+fr: Malmö
+
+de: Ahus
+en: Ahus
+fr: Ahus
+
+de: Stockholm
+en: Stockholm
+fr: Stockholm
+
+de: Visby
+en: Visby
+fr: Visby
+
+de: Helsinki
+en: Helsinki
+fr: Helsinki
+
+de: Stettin
+en: Stettin
+fr: Stettin
+
+de: Rügenwald
+en: Rugenwald
+fr: Rügenwald
+
+de: Danzig
+en: Gdansk
+fr: Gdansk
+
+de: Thorn
+en: Torun
+fr: Thorn
+
+de: Königsberg
+en: Königsberg
+fr: Königsberg
+
+de: Memel
+en: Memel
+fr: Memel
+
+de: Windau
+en: Windau
+fr: Windau
+
+de: Riga
+en: Riga
+fr: Riga
+
+de: Pernau
+en: Pernau
+fr: Pernau
+
+de: Reval
+en: Reval
+fr: Reval
+
+de: Ladoga
+en: Ladoga
+fr: Ladoga
+
+de: Novgorod
+en: Novgorod
+fr: Novgorod
+
+de: Getreide
+en: Grain
+fr: Céréales
+
+de: Last
+en: loads
+fr: boisseaux
+
+de: Fleisch
+en: Meat
+fr: Viande
+
+de: Fisch
+en: Fish
+fr: Poisson
+
+de: Bier
+en: Beer
+fr: Bière
+
+de: Fass
+en: barrels
+fr: tonneaux
+
+de: Salz
+en: Salt
+fr: Sel
+
+de: Honig
+en: Honey
+fr: Miel
+
+de: Gewürze
+en: Spices
+fr: Épices
+
+de: Wein
+en: Wine
+fr: Vin
+
+de: Tuch
+en: Cloth
+fr: Étoffe
+
+de: Felle
+en: Skins
+fr: Peaux
+
+de: Tran
+en: Whale oil
+fr: Huile
+
+de: Holz
+en: Timber
+fr: Bois
+
+de: Eisenwaren
+en: Iron goods
+fr: Métal
+
+de: Leder
+en: Leather
+fr: Cuir
+
+de: Wolle
+en: Wool
+fr: Laine
+
+de: Pech
+en: Pitch
+fr: Poix
+
+de: Eisenerz
+en: Pig iron
+fr: Fonte brute
+
+de: Hanf
+en: Hemp
+fr: Chanvre
+
+de: Keramik
+en: Pottery
+fr: Poterie
+
+de: Ziegel
+en: Bricks
+fr: Tuiles
+
+de: Schwert
+en: Sword
+fr: Épée
+
+de: Stück
+en: pieces
+fr: pièces
+
+de: Bogen
+en: Bow
+fr: Flèches
+
+de: Armbrust
+en: Crossbow
+fr: Arbalète
+
+de: Büchse
+en: Carbine
+fr: Mousquet
+
+de: im Hafen geankert
+en: anchored in port
+fr: ancré au port
+
+de: im Hafen Routen-Transaktion
+en: in port, trading on its route
+fr: au port, transaction de la route
+
+de: im Hafen stadtauswärts unterwegs
+en: leaving port
+fr: quitte le port
+
+de: im Hafen stadteinwärts unterwegs
+en: entering port
+fr: entre au port
+
+de: auf dem Weg in die Werft
+en: on its way to the shipyard
+fr: en route vers le chantier naval
+
+de: verlässt die Werft
+en: leaving the shipyard
+fr: quitte le chantier naval
+
+de: in Reparatur
+en: under repair
+fr: en réparation
+
+de: wird in der Werft ausgebaut
+en: being upgraded in the shipyard
+fr: en transformation au chantier naval
+
+de: Auslieger
+en: Outrigger
+fr: Navire loué
+
+de: Hanseflotte für eine Blockade
+en: Hanseatic fleet for a blockade
+fr: Flotte de la Hanse pour un blocus
+
+de: wartet auf eine Versteigerung
+en: waiting to be auctioned
+fr: en attente de vente aux enchères
+
+de: wird versteigert
+en: being auctioned
+fr: aux enchères
+
+de: im Bau
+en: under construction
+fr: en construction
+
+de: auf See (unterwegs oder geankert)
+en: at sea (sailing or anchored)
+fr: en mer (en route ou ancré)
+
+de: gesunken
+en: sunk
+fr: coulé
+
+de: Pirat
+en: Pirate
+fr: Pirate
+
+de: auf Expedition
+en: on expedition
+fr: en expédition
+
+de: in Seekampf
+en: in sea battle
+fr: en combat naval
+
+de: Unwetter (kein Schiff)
+en: Storm (no ship)
+fr: Tempête (pas un navire)
+
+de: neuer Pirat
+en: new pirate
+fr: nouveau pirate
+
+de: Patrician 3 englisch
+en: Patrician 3 English
+fr: Patrician 3 anglais
+
+de: Patrizier II/III deutsch
+en: Patrizier II/III German
+fr: Patrizier II/III allemand
+
+de: Patrician 3 französisch
+en: Patrician 3 French
+fr: Patrician 3 français
+
+de: Sehr glücklich
+en: Very happy
+fr: Très heureux
+
+de: Glücklich
+en: Happy
+fr: Heureux
+
+de: Sehr zufrieden
+en: Very satisfied
+fr: Très satisfaits
+
+de: Zufrieden
+en: Satisfied
+fr: Satisfaits
+
+de: Unzufrieden
+en: Dissatisfied
+fr: Mécontents
+
+de: Verärgert
+en: Annoyed
+fr: Irrités
+
+de: Unbekannt ({0})
+en: Unknown ({0})
+fr: Inconnu ({0})
+
+de: {0} · {1} {2} alt
+en: {0} · aged {1} {2}
+fr: {0} · {1} {2}
+
+de: {0} (in {1} Tagen)
+en: {0} (in {1} days)
+fr: {0} (dans {1} jours)
+
+de: {0} · {1} · geboren am {2}
+en: {0} · {1} · born on {2}
+fr: {0} · {1} · naissance le {2}
+
+de: geprüft
+en: verified
+fr: vérifié
+
+de: aus dem Spielcode
+en: from the game code
+fr: d'après le code du jeu
+
+de: vermutet
+en: presumed
+fr: supposé
+
+de: Bedeutung offen
+en: meaning unknown
+fr: signification inconnue
+
+de: ungenutzt
+en: unused
+fr: inutilisé
+
+de: Der Feldkatalog GameFields.txt fehlt im Programm.
+en: The field catalogue GameFields.txt is missing from the program.
+fr: Le catalogue GameFields.txt manque dans le programme.
+
+de: Januar
+en: January
+fr: Janvier
+
+de: Februar
+en: February
+fr: Février
+
+de: März
+en: March
+fr: Mars
+
+de: April
+en: April
+fr: Avril
+
+de: Mai
+en: May
+fr: Mai
+
+de: Juni
+en: June
+fr: Juin
+
+de: Juli
+en: July
+fr: Juillet
+
+de: August
+en: August
+fr: Août
+
+de: September
+en: September
+fr: Septembre
+
+de: Oktober
+en: October
+fr: Octobre
+
+de: November
+en: November
+fr: Novembre
+
+de: Dezember
+en: December
+fr: Décembre
+
+de: Reiche
+en: Rich
+fr: Riches
+
+de: Wohlhabende
+en: Wealthy
+fr: Fortunés
+
+de: Arme
+en: Poor
+fr: Pauvres
+
+de: Bettler
+en: Beggars
+fr: Mendiants
+
+de: Kleine Blide
+en: Small catapult
+fr: Petite catapulte
+
+de: Kleines Werk
+en: Small ballista
+fr: Petite baliste
+
+de: Große Blide
+en: Large catapult
+fr: Grande catapulte
+
+de: Großes Werk
+en: Large ballista
+fr: Grande baliste
+
+de: zweiter Platz einer großen Waffe
+en: second slot of a large weapon
+fr: deuxième place d'une grande arme
+
+de: gesperrt
+en: blocked
+fr: bloqué
+
+de: Fußsoldaten
+en: Foot soldiers
+fr: Fantassins
+
+de: Bogenschützen
+en: Archers
+fr: Archers
+
+de: Armbrustschützen
+en: Cross bowers
+fr: Arbalétriers
+
+de: Musketenschützen
+en: Musketeers
+fr: Mousquetaires
+
+de: Geschütze
+en: Artillery
+fr: Artillerie
+
+de: niedrig
+en: low
+fr: bas
+
+de: normal
+en: normal
+fr: normal
+
+de: hoch
+en: high
+fr: élevé
+
+de: Miliz
+en: Militia
+fr: Milice
+
+de: Werft
+en: Shipyard
+fr: Chantier naval
+
+de: Bauhof
+en: Builders' yard
+fr: Chantier de construction
+
+de: Waffenschmiede
+en: Weaponsmith
+fr: Armurier
+
+de: Jagdhütte
+en: Hunting Lodge
+fr: Pavillon de chasse
+
+de: Fischer
+en: Fisherman's house
+fr: Pêcheur
+
+de: Brauhaus
+en: Brewery
+fr: Brasserie
+
+de: Werkstatt
+en: Workshop
+fr: Atelier
+
+de: Imker
+en: Apiary
+fr: Apiculteur
+
+de: Getreidehof
+en: Grain farm
+fr: Ferme (céréales)
+
+de: Viehzucht
+en: Cattle farm
+fr: Ferme (bétail)
+
+de: Sägewerk
+en: Sawmill
+fr: Scierie
+
+de: Weberei
+en: Weaving mill
+fr: Atelier de tissage
+
+de: Salzsiede
+en: Saltworks
+fr: Paludier
+
+de: Eisenschmelze
+en: Iron smelter
+fr: Fonderie
+
+de: Schafzucht
+en: Sheep farm
+fr: Ferme (moutons)
+
+de: Weingut
+en: Vineyard
+fr: Vignoble
+
+de: Töpferei
+en: Pottery
+fr: Atelier de poterie
+
+de: Ziegelei
+en: Brickworks
+fr: Briqueterie
+
+de: Pechkocher
+en: Pitchmaker
+fr: Fabricant de brai
+
+de: Hanfanbau
+en: Hemp farm
+fr: Ferme (chanvre)
+
+de: Lagerhaus
+en: Warehouse
+fr: Entrepôt
+
+de: Kirche
+en: Church
+fr: Église
+
+de: Rathaus
+en: Town Hall
+fr: Hôtel de ville
+
+de: Gildenhaus
+en: Guild Hall
+fr: Maison de la guilde
+
+de: Badhaus
+en: Bath house
+fr: Bains publics
+
+de: Überlandhandel
+en: Overland Trade Office
+fr: Commerce par terre
+
+de: Brunnen
+en: Well
+fr: Puits
+
+de: Spital
+en: Hospital
+fr: Hôpital
+
+de: Münze
+en: Mint
+fr: Hôtel des monnaies
+
+de: Schule
+en: School
+fr: École
+
+de: Kapelle
+en: Chapel
+fr: Chapelle
+
+de: Denkmal
+en: Monument
+fr: Monument
+
+de: Hafenturm mit Bombarde
+en: Harbour tower with bombard
+fr: Tour portuaire avec bombarde
+
+de: Hafenturm mit Kanone
+en: Harbour tower with cannon
+fr: Tour portuaire avec canon
+
+de: Torgeschütz (Bombarde)
+en: Gate Bombard
+fr: Bombarde des portes
+
+de: Torgeschütz (Kanone)
+en: Gate Cannon
+fr: Canon des portes
+
+de: Pechnase
+en: Pitch shoot
+fr: Mâchicoulis
+
+de: Stadtmauer
+en: Town wall
+fr: Remparts
+
+de: Haus für Reiche
+en: House for the rich
+fr: Maison pour riches
+
+de: Haus für Wohlhabende
+en: House for the wealthy
+fr: Maison pour fortunés
+
+de: Haus für Arme
+en: House for the poor
+fr: Maison pour pauvres
+
+de: keine
+en: none
+fr: aucun
+
+de: Bit\s
+en: Bit\s
+fr: Bit\s
+
+de: \s(ungelesen)
+en: \s(unread)
+fr: \s(non lu)
+
+de: \s(Konvoi)
+en: \s(convoy)
+fr: \s(convoi)
+
+de: leer
+en: empty
+fr: vide
+
+de: männlich
+en: male
+fr: masculin
+
+de: weiblich
+en: female
+fr: féminin
+
+de: nein
+en: no
+fr: non
+
+de: ja
+en: yes
+fr: oui
+
+de: {0} +0x{1:X}: unbekannter Typ {2}
+en: {0} +0x{1:X}: unknown type {2}
+fr: {0} +0x{1:X} : type inconnu {2}
+
+de: {0} +0x{1:X} ({2}): erwartet +0x{3:X}
+en: {0} +0x{1:X} ({2}): expected +0x{3:X}
+fr: {0} +0x{1:X} ({2}) : attendu +0x{3:X}
+
+de: {0} +0x{1:X}: unbekannter Stand {2}
+en: {0} +0x{1:X}: unknown state {2}
+fr: {0} +0x{1:X} : état inconnu {2}
+
+de: {0}: endet bei 0x{1:X} statt 0x{2:X}
+en: {0}: ends at 0x{1:X} instead of 0x{2:X}
+fr: {0} : finit à 0x{1:X} au lieu de 0x{2:X}
+
+de: Art 0x{0:X2}
+en: Type 0x{0:X2}
+fr: Type 0x{0:X2}
+
+de: {0} (Byte {1} bis {2})
+en: {0} (bytes {1} to {2})
+fr: {0} (octets {1} à {2})
+
+de: Platz {0}
+en: Slot {0}
+fr: Place {0}
+
+de: Tag {0}
+en: Day {0}
+fr: Jour {0}
+
+de: {0} Fass
+en: {0} barrels
+fr: {0} tonneaux
+
+de: {0} (Punkte: {1})
+en: {0} (points: {1})
+fr: {0} (points : {1})
+
+de: Nr. {0}
+en: No. {0}
+fr: N° {0}
+
+de: Der Spieler-Händlerindex konnte nicht ausgelesen werden.
+en: The player's merchant index could not be read.
+fr: L'indice de marchand du joueur n'a pas pu être lu.
+
+de: Die Zeiger auf Betriebs- und Kontorspeicher konnten nicht gelesen werden.
+en: The pointers to business and trading office memory could not be read.
+fr: Les pointeurs vers les entreprises et les comptoirs n'ont pas pu être lus.
+
+de: Der Kontorspeicher ist im Spielspeicher nicht verfügbar.
+en: The trading office memory is not available.
+fr: La mémoire des comptoirs n'est pas disponible.
+
+de: Der Kontorspeicher konnte nicht vollständig gelesen werden.
+en: The trading office memory could not be read completely.
+fr: La mémoire des comptoirs n'a pas pu être lue entièrement.
+
+de: Der Betriebsspeicher ist im Spielspeicher nicht verfügbar.
+en: The business memory is not available in the game.
+fr: La mémoire des entreprises n'est pas disponible dans le jeu.
+
+de: Betriebsspeicher nicht verfügbar.
+en: Business memory not available.
+fr: Mémoire des entreprises non disponible.
+
+de: Keiner
+en: None
+fr: Aucun
+
+de: [!] Unbekannter Programmstand (Zeitstempel 0x{0:X8}); prüfe bekannte Adressen.
+en: [!] Unknown program version (timestamp 0x{0:X8}); checking known addresses.
+fr: [!] Version inconnue du programme (horodatage 0x{0:X8}) ; vérification des adresses connues.
+
+de: [✓] Spielversion {0}, GameWorld: 0x{1:X8}
+en: [✓] Game version {0}, GameWorld: 0x{1:X8}
+fr: [✓] Version du jeu {0}, GameWorld : 0x{1:X8}
+
+de: [ ] Spielversion {0}: kein geladener Spielstand bei 0x{1:X8}
+en: [ ] Game version {0}: no loaded game at 0x{1:X8}
+fr: [ ] Version du jeu {0} : aucune partie chargée à 0x{1:X8}
+
+de: Unbekannt (ID: {0})
+en: Unknown (ID: {0})
+fr: Inconnu (ID : {0})
+
+de: Ungültiger Spieler-Händlerindex: {0}.
+en: Invalid merchant index of the player: {0}.
+fr: Indice de marchand du joueur non valide : {0}.
+
+de: Das erste Kontor von Stadtindex {0} konnte nicht gelesen werden.
+en: The first trading office of town index {0} could not be read.
+fr: Le premier comptoir de la ville d'indice {0} n'a pas pu être lu.
+
+de: Ungültiger Kontorindex oder Zyklus in Stadtindex {0}.
+en: Invalid trading office index or cycle in town index {0}.
+fr: Indice de comptoir non valide ou boucle pour la ville d'indice {0}.
+
+de: Ungültiger Betriebseintrag oder Zyklus in Stadtindex {0}.
+en: Invalid business entry or cycle in town index {0}.
+fr: Entrée d'entreprise non valide ou boucle pour la ville d'indice {0}.
+
+de: Betriebseintrag {0} konnte nicht ausgelesen werden.
+en: Business entry {0} could not be read.
+fr: L'entrée d'entreprise {0} n'a pas pu être lue.
+
+de: Betriebseintrag {0} verweist auf einen ungültigen Typ oder eine andere Stadt.
+en: Business entry {0} refers to an invalid type or another town.
+fr: L'entrée d'entreprise {0} renvoie à un type non valide ou à une autre ville.
+
+de: Ungültiger Betriebseintrag in {0}.
+en: Invalid business entry in {0}.
+fr: Entrée d'entreprise non valide à {0}.
+
+de: Betriebseintrag in {0} nicht lesbar.
+en: Business entry in {0} not readable.
+fr: Entrée d'entreprise illisible à {0}.
+
+de: Ungültige Betriebsdaten in {0}.
+en: Invalid business data in {0}.
+fr: Données d'entreprise non valides à {0}.
+
+de: Unbekannt
+en: Unknown
+fr: Inconnu
+
+de: Geldverleiher der Stadt
+en: The town's lender
+fr: Prêteur de la ville
+
+de: frei
+en: free
+fr: libre
+
+de: Spielwelt
+en: Game world
+fr: Monde du jeu
+
+de: Spieleinstellungen
+en: Game settings
+fr: Paramètres du jeu
+
+de: Schiffstabelle
+en: Ship table
+fr: Table des navires
+
+de: Städte
+en: Towns
+fr: Villes
+
+de: Kontore
+en: Trading offices
+fr: Comptoirs
+
+de: Händler
+en: Merchants
+fr: Marchands
+
+de: Betriebe
+en: Businesses
+fr: Entreprises
+
+de: Schiffe
+en: Ships
+fr: Navires
+
+de: ohne Händler
+en: without a merchant
+fr: sans marchand
+
+de: Personen
+en: People
+fr: Personnes
+
+de: Gebäude
+en: Buildings
+fr: Bâtiments
+
+de: unbekannte Ware
+en: unknown goods
+fr: marchandise inconnue
+
+de: Tägliche Warenimporte
+en: Daily goods imports
+fr: Importations quotidiennes de marchandises
+
+de: Konvois
+en: Convoys
+fr: Convois
+
+de: ohne Führungsschiff
+en: without a lead ship
+fr: sans navire de tête
+
+de: Routenhalte
+en: Route stops
+fr: Escales des routes
+
+de: Termine
+en: Events
+fr: Échéances
+
+de: Briefe
+en: Letters
+fr: Lettres
+
+de: Landesfürsten
+en: Princes
+fr: Princes
+
+de: Belagerungen
+en: Sieges
+fr: Sièges
+
+de: Lieferverträge der Landesfürsten
+en: Delivery contracts of the princes
+fr: Contrats de livraison des princes
+
+de: Warenkredite der Landesfürsten
+en: Goods credits of the princes
+fr: Crédits en marchandises des princes
+
+de: Schiff {0}
+en: Ship {0}
+fr: Navire {0}
+
+de: Person {0}
+en: Person {0}
+fr: Personne {0}
+
+de: {0} in {1}
+en: {0} in {1}
+fr: {0} à {1}
+
+de: Händler {0}
+en: Merchant {0}
+fr: Marchand {0}
+
+de: Konvoi {0} · {1}
+en: Convoy {0} · {1}
+fr: Convoi {0} · {1}
+
+de: Halt {0}
+en: Stop {0}
+fr: Escale {0}
+
+de: Stadt {0}
+en: Town {0}
+fr: Ville {0}
+
+de: {0} · läuft
+en: {0} · running
+fr: {0} · en cours
+
+de: {0} · beendet
+en: {0} · finished
+fr: {0} · terminé
+
+de: Schiffsname {0}
+en: Ship name {0}
+fr: Nom de navire {0}
+
+de: Kreditrückzahlung
+en: Loan repayment
+fr: Remboursement d'emprunt
+
+de: Gewürzlieferung
+en: Spice delivery
+fr: Livraison d'épices
+
+de: Bürgermeisterwahl
+en: Election of the Lord Mayor
+fr: Élection du maire
+
+de: Ermittlung
+en: Investigation
+fr: Enquête
+
+de: Fest
+en: Celebration
+fr: Fête
+
+de: Rückkehr von Expedition
+en: Return from expedition
+fr: Retour d'expédition
+
+de: Hochzeit
+en: Wedding
+fr: Mariage
+
+de: Eldermannwahl
+en: Election of Alderman
+fr: Élection de l'échevin
+
+de: Sitzung des Hanserats
+en: Hanse Day
+fr: Réunion de la Hanse
+
+de: Sitzung des Stadtrats
+en: Council Meeting
+fr: Réunion du conseil
+
+de: Hafen wieder eisfrei
+en: Harbour free of ice again
+fr: Port de nouveau libre de glace
+
+de: Ort nicht lesbar
+en: Place not readable
+fr: Lieu illisible
+
+de: Berüchtigten Piraten jagen
+en: Hunt a notorious pirate
+fr: Traquer un pirate notoire
+
+de: Piratennest ausheben
+en: Destroy a pirate hideout
+fr: Détruire un repaire de pirates
+
+de: Sondersteuer
+en: Extra tax
+fr: Taxe spéciale
+
+de: Stadtwache vergrößern
+en: Enlarge the town watch
+fr: Agrandir la garde de la ville
+
+de: Kopfsteuer
+en: Tax per head
+fr: Impôt par tête
+
+de: bietet sich für Kaperfahrten an
+en: offers himself for pirate raids
+fr: se propose pour des actes de piraterie
+
+de: Kapitän
+en: Captain
+fr: Capitaine
+
+de: Auftrag
+en: Mission
+fr: Mission
+
+de: bietet einen Auftrag oder Handel an
+en: offers a mission or a trade
+fr: propose une mission ou une affaire
+
+de: Matrosen
+en: Sailors
+fr: Marins
+
+de: \s(das Spiel nennt ab 51 nur eine zufällige Teilmenge)
+en: \s(above 50 the game only shows a random part of them)
+fr: \s(au-delà de 50, le jeu n'en indique qu'une partie, au hasard)
+
+de: Informant
+en: Informer
+fr: Informateur
+
+de: verkauft Hinweise auf Piraten
+en: sells information about pirates
+fr: vend des informations sur les pirates
+
+de: unbekannt
+en: unknown
+fr: inconnu
+
+de: Reisender
+en: Traveller
+fr: Voyageur
+
+de: Waffenhändler
+en: Weapons dealer
+fr: Marchand d'armes
+
+de: Einbrecher
+en: Burglar
+fr: Voleur
+
+de: verkaufen
+en: sell
+fr: vendre
+
+de: kaufen
+en: buy
+fr: acheter
+
+de: einladen
+en: load
+fr: charger
+
+de: ausladen
+en: unload
+fr: décharger
+
+de: Max
+en: Max
+fr: Max
+
+de: {0:N0} Fass Gewürze
+en: {0:N0} barrels of spices
+fr: {0:N0} tonneaux d'épices
+
+de: Antrag: {0}
+en: Motion: {0}
+fr: Motion : {0}
+
+de: Neue Stadt gründen: {0}
+en: Found a new town: {0}
+fr: Fonder une nouvelle ville : {0}
+
+de: Landweg {0} – {1}
+en: Overland route {0} – {1}
+fr: Route terrestre {0} – {1}
+
+de: {0} in der Not versorgen
+en: Supply {0} in distress
+fr: Approvisionner {0} en détresse
+
+de: {0}Handel {1},\s
+en: {0}Trading {1},\s
+fr: {0}Commerce {1},\s
+
+de: {0} Jahre,\s
+en: {0} years old,\s
+fr: {0} ans,\s
+
+de: Navigation {0}, Kampf {1},\s
+en: Navigation {0}, Combat {1},\s
+fr: Navigation {0}, Combat {1},\s
+
+de: {0} Goldstücke je Tag
+en: {0} gold pieces per day
+fr: {0} pièces d'or par jour
+
+de: läuft bereits, fällig am {0}
+en: already running, due on {0}
+fr: déjà en cours, échéance le {0}
+
+de: {0} anheuerbar
+en: {0} available for hire
+fr: {0} à engager
+
+de: möchte bis {0} nach {1},\s
+en: wants to reach {1} by {0},\s
+fr: veut être à {1} avant le {0},\s
+
+de: zahlt {0} Goldstücke
+en: pays {0} gold pieces
+fr: paie {0} pièces d'or
+
+de: ab {0}
+en: from {0}
+fr: dès {0}
+
+de: bis {0}
+en: up to {0}
+fr: jusqu'à {0}
+
+de: Patrician 3
+en: Patrician 3
+fr: Patrician 3
+
+de: Patrizier 2
+en: Patrizier 2
+fr: Patrizier 2
+
+de: Patrizier II
+en: Patrizier II
+fr: Patrizier II
+
+de: Patrizier 3
+en: Patrizier 3
+fr: Patrizier 3
+
+de: Patrizier III
+en: Patrizier III
+fr: Patrizier III
+
+de: Es ist kein Spielprozess angehängt.
+en: No game process is attached.
+fr: Aucun processus du jeu n'est attaché.
+
+de: Die Speicherkartenerfassung benötigt einen 64-Bit-Diagnoseprozess.
+en: Reading the memory map requires a 64-bit diagnostic process.
+fr: La lecture de la carte mémoire exige un processus de diagnostic 64 bits.
+
+de: VirtualQueryEx schlug bei 0x{0:X8} fehl.
+en: VirtualQueryEx failed at 0x{0:X8}.
+fr: VirtualQueryEx a échoué à 0x{0:X8}.
+
+de: Ungültige Speicherregion bei 0x{0:X8}.
+en: Invalid memory region at 0x{0:X8}.
+fr: Région mémoire non valide à 0x{0:X8}.
+
+de: Ungültige Speicherbereichsgrenze bei 0x{0:X8}.
+en: Invalid memory region boundary at 0x{0:X8}.
+fr: Limite de région mémoire non valide à 0x{0:X8}.
+
+de: Speicherregion bei 0x{0:X8} ist zu groß.
+en: Memory region at 0x{0:X8} is too large.
+fr: La région mémoire à 0x{0:X8} est trop grande.
+
+de: Beschreibbare private Speicherbereiche umfassen mehr als das Limit von {0} MiB.
+en: Writable private memory regions exceed the limit of {0} MiB.
+fr: Les régions mémoire privées inscriptibles dépassent la limite de {0} Mio.
+
+de: Speicherbereich 0x{0:X8} konnte nicht vollständig gelesen werden\s
+en: Memory region 0x{0:X8} could not be read completely\s
+fr: La région mémoire 0x{0:X8} n'a pas pu être lue entièrement\s
+
+de: ({0} von {1} Bytes; Win32-Fehler {2}).
+en: ({0} of {1} bytes; Win32 error {2}).
+fr: ({0} octets sur {1} ; erreur Win32 {2}).
+
+de: Hafen zugefroren
+en: Harbour frozen
+fr: Port gelé
+
+de: Pest
+en: Plague
+fr: Peste
+
+de: Belagerung
+en: Siege
+fr: Siège
+
+de: Hafenblockade
+en: Blockade
+fr: Blocus
+
+de: Boykott
+en: Boycott
+fr: Embargo
+
+de: Piratenangriff
+en: Pirate attack
+fr: Attaque de pirates
+
+de: Hungersnot
+en: Famine
+fr: Famine
+
+de: Feuer
+en: Fire
+fr: Incendie
+
+de: Westen
+en: West
+fr: Ouest
+
+de: Nordsee
+en: North Sea
+fr: Mer du Nord
+
+de: Ostsee
+en: Baltic Sea
+fr: Mer Baltique
+
+de: Norden
+en: North
+fr: Nord
+
+de: Osten
+en: East
+fr: Est
+
+de: wird ausgelassen
+en: is skipped
+fr: est sautée
+
+de: mit Reparatur
+en: with repair
+fr: avec réparation
+
+de: aktiv
+en: active
+fr: active
+
+de: angehalten
+en: paused
+fr: arrêtée
+
+de: Krämer
+en: Shopkeeper
+fr: Boutiquier
+
+de: Kaufmann
+en: Merchant
+fr: Négociant
+
+de: Fernkaufmann
+en: Travelling Merchant
+fr: Négociant voyageur
+
+de: Ratsherr
+en: Councillor
+fr: Conseiller
+
+de: Patrizier
+en: Patrician
+fr: Patricien
+
+de: Bürgermeister
+en: Lord Mayor
+fr: Maire
+
+de: Eldermann
+en: Alderman
+fr: Échevin
+
+de: \sund\s
+en: \sand\s
+fr: \set\s
+
+de: {0:0.0} Ansehen
+en: {0:0.0} reputation
+fr: {0:0.0} de prestige
+
+de: {0:N0} Firmenwert
+en: {0:N0} company value
+fr: {0:N0} de valeur de la société
+
+de: {0}: Voraussetzungen erfüllt
+en: {0}: requirements met
+fr: {0} : conditions remplies
+
+de: {0}: es fehlen {1}
+en: {0}: still missing {1}
+fr: {0} : il manque {1}
+
+de: Stadtwachen
+en: Town watchmen
+fr: Gardes de la ville
+
+de: sehr hoch
+en: very high
+fr: très élevé
+
+de: Kopf- und Grundsteuer
+en: Head tax and land tax
+fr: Impôt par tête et taxe foncière
+
+de: Sondersteuern
+en: Extra taxes
+fr: Taxes spéciales
+
+de: Spenden und Entnahmen
+en: Donations and withdrawals
+fr: Dons et retraits
+
+de: Stadtwache
+en: Town watch
+fr: Garde de la ville
+
+de: Mauern und Türme
+en: Walls and towers
+fr: Remparts et tours
+
+de: Sonstiges
+en: Miscellaneous
+fr: Divers
+
+de: So baust du deine Städte
+en: How you build your towns
+fr: Votre façon de construire les villes
+
+de: Einwohner einer voll ausgebauten Stadt
+en: Inhabitants of a fully developed town
+fr: Habitants d'une ville entièrement développée
+
+de: Bei Sechserblöcken und lückenloser Bauweise schätzt P3Tool die Einwohnerzahl jeder Stadt aus ihrer Baufläche innerhalb des dritten Mauerrings und den Plätzen für Fischerhäuser. Der Maßstab dafür sind Spielstände aus dem Patrizierforum; Abweichungen von einigen Tausend Einwohnern sind möglich. Ab etwa 65.500 Armen in einer Stadt zählt das Spiel falsch. Darüber hinaus plant P3Tool dort Wohlhabende ein.
+en: For blocks of six and gapless building, P3Tool estimates the population of each town from its building land inside the third town wall and the sites for fishermen's houses. The estimate is based on saved games from the Patrizier forum; it may be off by a few thousand inhabitants. Above about 65,500 poor citizens in one town the game counts wrongly. Beyond that number P3Tool plans wealthy citizens there.
+fr: Pour les blocs de six et la construction sans espace, P3Tool estime la population de chaque ville d'après son terrain à bâtir à l'intérieur des troisièmes remparts et les emplacements des maisons de pêcheurs. Cette estimation s'appuie sur des parties du forum Patrizier ; des écarts de quelques milliers d'habitants sont possibles. Au-delà d'environ 65 500 pauvres dans une ville, le jeu compte mal. P3Tool y prévoit alors des citoyens fortunés.
+
+de: Mangel
+en: Shortage
+fr: Pénurie
+
+de: Überschuss
+en: Surplus
+fr: Excédent
+
+de: Preis hoch
+en: Price high
+fr: Cher
+
+de: Goldstücke
+en: Gold pieces
+fr: Pièces d'or
+
+de: Händler: Firmenwert und Bargeld
+en: Merchant: company value and cash
+fr: Marchand : valeur de la société et liquidités
+
+de: Vermögen
+en: Assets
+fr: Patrimoine
+
+de: Firmenwert
+en: Company value
+fr: Valeur de la société
+
+de: Bargeld
+en: Cash
+fr: Liquidités
+
+de: Kreditschulden
+en: Loan debts
+fr: Dettes d'emprunt
+
+de: Händler: Warenhandel
+en: Merchant: goods trade
+fr: Marchand : commerce de marchandises
+
+de: Warenhandel
+en: Goods trade
+fr: Commerce de marchandises
+
+de: Verkauf
+en: Sales
+fr: Ventes
+
+de: Einkauf
+en: Purchases
+fr: Achats
+
+de: Verkauf außerhalb des Markts
+en: Sales outside the market
+fr: Ventes hors marché
+
+de: Einkauf außerhalb des Markts
+en: Purchases outside the market
+fr: Achats hors marché
+
+de: Händler: Laufende Kosten und Miete
+en: Merchant: running costs and rent
+fr: Marchand : frais courants et loyers
+
+de: Laufende Kosten und Miete
+en: Running costs and rent
+fr: Frais courants et loyers
+
+de: Löhne der Betriebe
+en: Business wages
+fr: Salaires des entreprises
+
+de: Lohn der Matrosen
+en: Sailors' wages
+fr: Salaires des marins
+
+de: Mieteinnahmen
+en: Rental income
+fr: Revenus locatifs
+
+de: Lagermiete
+en: Warehouse rent
+fr: Loyer d'entrepôt
+
+de: Grundsteuer
+en: Land tax
+fr: Taxe foncière
+
+de: Reparaturen
+en: Repairs
+fr: Réparations
+
+de: Nur die Mieteinnahmen sind Einnahmen. Löhne, Mieten und Steuern rechnet das Spiel je Tag an, bezahlt werden sie gesammelt je Woche.
+en: Only the rental income is income. The game charges wages, rents and taxes per day; they are paid together once a week.
+fr: Seuls les revenus locatifs sont des recettes. Le jeu compte les salaires, loyers et taxes par jour ; ils sont payés ensemble chaque semaine.
+
+de: Händler: Bauen, Spenden und Sonstiges
+en: Merchant: building, donations and miscellaneous
+fr: Marchand : construction, dons et divers
+
+de: Bauen, Spenden und Sonstiges
+en: Building, donations and miscellaneous
+fr: Construction, dons et divers
+
+de: Schiffbau
+en: Shipbuilding
+fr: Construction navale
+
+de: Spenden
+en: Donations
+fr: Dons
+
+de: Entnahmen aus Stadtkassen
+en: Withdrawals from town coffers
+fr: Retraits des caisses des villes
+
+de: Prämien
+en: Bonuses
+fr: Primes
+
+de: Entnahmen aus Stadtkassen und Prämien sind Einnahmen des Händlers, die übrigen Posten Ausgaben.
+en: Withdrawals from town coffers and bonuses are income of the merchant, the other items are expenses.
+fr: Les retraits des caisses des villes et les primes sont des recettes du marchand, les autres postes des dépenses.
+
+de: Händler: Schiffe, Betriebe und Personal
+en: Merchant: ships, businesses and staff
+fr: Marchand : navires, entreprises et personnel
+
+de: Laderaum
+en: Capacity
+fr: Capacité
+
+de: Beschäftigte
+en: Employees
+fr: Employés
+
+de: Wert der Herstellung je Tag
+en: Value of production per day
+fr: Valeur de la production par jour
+
+de: Wert
+en: Value
+fr: Valeur
+
+de: Wohnhäuser
+en: Residential houses
+fr: Maisons d'habitation
+
+de: Händler: Ansehen
+en: Merchant: reputation
+fr: Marchand : prestige
+
+de: Ansehen in der Heimatstadt
+en: Reputation in the home town
+fr: Prestige dans la ville d'origine
+
+de: Ansehen in allen Städten zusammen
+en: Reputation in all towns together
+fr: Prestige dans toutes les villes réunies
+
+de: Einwohner
+en: Inhabitants
+fr: Habitants
+
+de: Stadt: Zufriedenheit
+en: Town: satisfaction
+fr: Ville : satisfaction
+
+de: −40 bis 80
+en: −40 to 80
+fr: −40 à 80
+
+de: Stadt: Schiffsankünfte
+en: Town: ship arrivals
+fr: Ville : arrivées de navires
+
+de: Ankünfte
+en: Arrivals
+fr: Arrivées
+
+de: Schiffe im Zeitraum
+en: Ships in the period
+fr: Navires dans la période
+
+de: Ware: Bestand auf dem Markt
+en: Goods: market stock
+fr: Marchandise : stock du marché
+
+de: Bestand
+en: Stock
+fr: Stock
+
+de: Ware: Herstellung und Verbrauch
+en: Goods: production and consumption
+fr: Marchandise : production et consommation
+
+de: Herstellung
+en: Production
+fr: Production
+
+de: Verbrauch
+en: Consumption
+fr: Consommation
+
+de: Ware: Kaufpreis und Verkaufspreis
+en: Goods: buying and selling price
+fr: Marchandise : prix d'achat et de vente
+
+de: Kaufpreis
+en: Buying price
+fr: Prix d'achat
+
+de: Verkaufspreis
+en: Selling price
+fr: Prix de vente
+
+de: Stadt: Stadtkasse
+en: Town: town coffers
+fr: Ville : caisses de la ville
+
+de: Stadtkasse
+en: Town coffers
+fr: Caisses de la ville
+
+de: Stadt: Dein Ansehen
+en: Town: your reputation
+fr: Ville : votre prestige
+
+de: Ansehen
+en: Reputation
+fr: Prestige
+
+de: Stadt: Stadtwache
+en: Town: town watch
+fr: Ville : garde de la ville
+
+de: Männer
+en: Men
+fr: Hommes
+
+de: Stadt: Auslastung der Wohnhäuser
+en: Town: occupancy of the houses
+fr: Ville : occupation des maisons
+
+de: Prozent
+en: Per cent
+fr: Pour cent
+
+de: Stadt: Wohlwollen des Landesfürsten
+en: Town: goodwill of the prince
+fr: Ville : bienveillance du prince
+
+de: Wohlwollen
+en: Goodwill
+fr: Bienveillance
+
+de: Ganze Hanse
+en: Whole Hanse
+fr: Toute la Hanse
+
+de: \s(Durchschnitt)
+en: \s(average)
+fr: \s(moyenne)
+
+de: \sje Tag
+en: \sper day
+fr: \spar jour
+
+de: \sje Woche
+en: \sper week
+fr: \spar semaine
+
+de: \sje Monat
+en: \sper month
+fr: \spar mois
+
+de: \sje Jahr
+en: \sper year
+fr: \spar an
+
+de: {0} je Woche
+en: {0} per week
+fr: {0} par semaine
+
+de: {0} je {1}
+en: {0} per {1}
+fr: {0} par {1}
+
+de: Woche bis {0}
+en: Week to {0}
+fr: Semaine jusqu'au {0}
+
+de: Jahr {0}
+en: Year {0}
+fr: Année {0}
+
+de: sehr niedrig
+en: very low
+fr: très bas
+
+de: mittel
+en: medium
+fr: moyen
+
+de: kein Bedarf
+en: no demand
+fr: aucun besoin
+
+de: Mangel (nur Importe)
+en: Shortage (imports only)
+fr: Pénurie (importations seules)
+
+de: im Winter Mangel
+en: Shortage in winter
+fr: Pénurie en hiver
+
+de: ausgeglichen
+en: balanced
+fr: équilibré
+
+de: Alle Spalten anzeigen
+en: Show all columns
+fr: Afficher toutes les colonnes
+
+de: Spalten auswählen
+en: Choose columns
+fr: Choisir les colonnes
+
+de: Die Spaltenauswahl konnte nicht gespeichert werden:\n{0}
+en: The column selection could not be saved:\n{0}
+fr: Le choix des colonnes n'a pas pu être enregistré :\n{0}
+
+de: {0} · {1} Fass Laderaum je Umlauf
+en: {0} · {1} barrels of capacity per round trip
+fr: {0} · {1} tonneaux de capacité par rotation
+
+de: Für diesen Zeitraum liegen noch keine Werte vor.
+en: There are no values for this period yet.
+fr: Il n'y a pas encore de valeurs pour cette période.
+
+de: \sMio.
+en: \sm
+fr: \sM
+
+de: Stadt: Einwohner gesamt und nach Gruppen
+en: Town: inhabitants, total and by group
+fr: Ville : habitants, total et par groupe
+
+de: {0:N0} Goldstücke an {1}, von {2}
+en: {0:N0} gold pieces to {1}, from {2}
+fr: {0:N0} pièces d'or à {1}, de {2}
+
+de: \s· fällt sicher aus (Ausfallquote 100%)
+en: \s· certain to default (default rate 100%)
+fr: \s· défaut certain (taux de défaut 100%)
+
+de: \s· Ausfallquote 0%
+en: \s· default rate 0%
+fr: \s· taux de défaut 0%
+
+de: \s· nicht zurückgezahlt, Pfändung nur bis zu diesem Termin
+en: \s· not repaid, impounding only possible until this date
+fr: \s· non remboursé, saisie possible jusqu'à cette date seulement

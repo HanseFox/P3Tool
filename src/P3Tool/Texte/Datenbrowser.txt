@@ -1,0 +1,4670 @@
+# Feldkatalog (GameFields.txt)
+# Je Eintrag drei Zeilen; de ist zugleich der Schlüssel aus dem Quelltext. \n = Zeilenumbruch, \s = Leerzeichen am Rand.
+
+de: Tag im Monat
+en: Day of the month
+fr: Jour du mois
+
+de: Monat
+en: Month
+fr: Mois
+
+de: Tag im Jahr
+en: Day of the year
+fr: Jour de l'année
+
+de: Zählt ab 0
+en: Counts from 0
+fr: Compte à partir de 0
+
+de: Plätze für Betriebe
+en: Slots for businesses
+fr: Places pour entreprises
+
+de: Größe der Tabelle, nicht die Zahl der Betriebe
+en: Size of the table, not the number of businesses
+fr: Taille de la table, pas le nombre d'entreprises
+
+de: Plätze für Kontore
+en: Slots for trading offices
+fr: Places pour comptoirs
+
+de: Größe der Tabelle, nicht die Zahl der Kontore
+en: Size of the table, not the number of trading offices
+fr: Taille de la table, pas le nombre de comptoirs
+
+de: Zahl der Händler
+en: Number of merchants
+fr: Nombre de marchands
+
+de: Beginn der Partie
+en: Start of the game
+fr: Début de la partie
+
+de: Grundlage für die zeitliche Siegbedingung
+en: Basis for the time limit of the victory condition
+fr: Base de la limite de temps pour la victoire
+
+de: Zahl der Städte
+en: Number of towns
+fr: Nombre de villes
+
+de: Spielzeit
+en: Game time
+fr: Temps de jeu
+
+de: Stadt auf Platz
+en: Town in slot
+fr: Ville à la place
+
+de: Zweite Reihenfolge der Städte
+en: Second order of the towns
+fr: Deuxième ordre des villes
+
+de: Wohl geographisch sortiert; vom Spiel sonst nicht gelesen
+en: Probably sorted geographically; not read elsewhere by the game
+fr: Sans doute trié géographiquement ; non lu ailleurs par le jeu
+
+de: Entfernungstabelle
+en: Distance table
+fr: Table des distances
+
+de: Laufzeit von Nachrichten zwischen den Städten in Tagen
+en: Travel time of news between the towns in days
+fr: Durée de trajet des nouvelles entre les villes, en jours
+
+de: Erster freier Betriebsplatz
+en: First free business slot
+fr: Première place d'entreprise libre
+
+de: Erster freier Kontorplatz
+en: First free trading office slot
+fr: Première place de comptoir libre
+
+de: Ungenutzt
+en: Unused
+fr: Inutilisé
+
+de: Merker
+en: Flags
+fr: Indicateurs
+
+de: Höchster bisheriger Piratenwert
+en: Highest pirate value so far
+fr: Valeur de pirate la plus élevée à ce jour
+
+de: Kostenstufe
+en: Cost level
+fr: Niveau de coût
+
+de: Verteuert den Kirchenausbau; steigt mit den Jahren
+en: Makes church extension more expensive; rises over the years
+fr: Renchérit l'agrandissement de l'église ; augmente avec les années
+
+de: Werte über der Händlerzahl: Ratsherr
+en: Values above the number of merchants: councillor
+fr: Valeurs au-delà du nombre de marchands : conseiller
+
+de: Stadt des Eldermanns
+en: Town of the Alderman
+fr: Ville de l'échevin
+
+de: Zufällig gewählte Stadt
+en: Randomly chosen town
+fr: Ville choisie au hasard
+
+de: Aushang im Rathaus
+en: Notice in the town hall
+fr: Avis à l'hôtel de ville
+
+de: Laufende Fernhandelsgeschäfte
+en: Current long-distance trade deals
+fr: Affaires de commerce lointain en cours
+
+de: Kette von Datensätzen zu 20 Byte
+en: Chain of records of 20 bytes
+fr: Chaîne d'enregistrements de 20 octets
+
+de: Ereignisse der letzten 16 Tage
+en: Occurrences of the last 16 days
+fr: Événements des 16 derniers jours
+
+de: Grundlage der Nachrichten aus anderen Städten
+en: Basis of the news from other towns
+fr: Base des nouvelles des autres villes
+
+de: Menschlicher Spieler
+en: Human player
+fr: Joueur humain
+
+de: Alter der Nachrichten je Spieler
+en: Age of the news per player
+fr: Âge des nouvelles par joueur
+
+de: 40 Byte: Tage je Stadt
+en: 40 bytes: days per town
+fr: 40 octets : jours par ville
+
+de: Übersee-Ort
+en: Overseas place
+fr: Lieu d'outre-mer
+
+de: Rathaus-Aushang
+en: Town hall notice
+fr: Avis de l'hôtel de ville
+
+de: 255 = Platz ist leer
+en: 255 = slot is empty
+fr: 255 = place vide
+
+de: Last bzw. Fass
+en: Loads or barrels
+fr: Boisseaux ou tonneaux
+
+de: Bietet an 1
+en: Offers 1
+fr: Propose 1
+
+de: 255 = nichts
+en: 255 = nothing
+fr: 255 = rien
+
+de: Bietet an 2
+en: Offers 2
+fr: Propose 2
+
+de: Kauft 1
+en: Buys 1
+fr: Achète 1
+
+de: Kauft 2
+en: Buys 2
+fr: Achète 2
+
+de: Punkt auf der Übersee-Karte
+en: Point on the overseas map
+fr: Point sur la carte d'outre-mer
+
+de: Art des Orts
+en: Type of place
+fr: Type de lieu
+
+de: Die Benennung der Arten ist vermutet
+en: The names of the types are presumed
+fr: Les noms des types sont supposés
+
+de: Mittelmeer
+en: Mediterranean
+fr: Méditerranée
+
+de: fern
+en: distant
+fr: lointain
+
+de: Neue Welt
+en: New World
+fr: Nouveau Monde
+
+de: Entdeckt von
+en: Discovered by
+fr: Découvert par
+
+de: 255 = noch niemand
+en: 255 = nobody yet
+fr: 255 = encore personne
+
+de: Entdeckt oder zuletzt besucht am
+en: Discovered or last visited on
+fr: Découvert ou visité en dernier le
+
+de: Vorrat der angebotenen Ware
+en: Stock of the goods on offer
+fr: Stock de la marchandise proposée
+
+de: Zahlenpaar
+en: Pair of numbers
+fr: Paire de nombres
+
+de: Bisher immer 0 gesehen
+en: So far always 0
+fr: Toujours 0 jusqu'ici
+
+de: Zähler
+en: Counter
+fr: Compteur
+
+de: Handelsaufträge der Expeditionen
+en: Trade orders of the expeditions
+fr: Ordres commerciaux des expéditions
+
+de: Zahl der Handelsaufträge
+en: Number of trade orders
+fr: Nombre d'ordres commerciaux
+
+de: Rohstoffmangel laufende Woche
+en: Raw material shortage this week
+fr: Pénurie de matières premières cette semaine
+
+de: Ungleich 0: Betrieben fehlten Rohstoffe
+en: Not 0: businesses lacked raw materials
+fr: Différent de 0 : des entreprises ont manqué de matières premières
+
+de: Rohstoffmangel letzte Woche
+en: Raw material shortage last week
+fr: Pénurie de matières premières la semaine dernière
+
+de: Verbrauch der städtischen Betriebe je Tag
+en: Consumption of the town businesses per day
+fr: Consommation des entreprises de la ville par jour
+
+de: Herstellung der städtischen Betriebe je Tag
+en: Production of the town businesses per day
+fr: Production des entreprises de la ville par jour
+
+de: Schiffswaffen beim Waffenschmied
+en: Ship weapons at the weaponsmith
+fr: Armes de navire chez l'armurier
+
+de: Teiler 1000, große Waffen und Bombarde 2000
+en: Divisor 1000, large weapons and bombard 2000
+fr: Diviseur 1000, grandes armes et bombarde 2000
+
+de: Verlauf der Herstellung
+en: History of production
+fr: Évolution de la production
+
+de: Entermesser beim Waffenschmied
+en: Cutlasses at the weaponsmith
+fr: Sabres d'abordage chez l'armurier
+
+de: Listenplatz
+en: List position
+fr: Place dans la liste
+
+de: Platz in der zweiten Reihenfolge
+en: Position in the second order
+fr: Place dans le deuxième ordre
+
+de: Wohl geographisch
+en: Probably geographical
+fr: Sans doute géographique
+
+de: Hungerzähler
+en: Hunger counter
+fr: Compteur de faim
+
+de: Täglich +1 je fehlendem Getreide, Fleisch, Fisch, sonst −8. Über 80 beginnt eine Hungersnot, unter 10 endet sie
+en: Daily +1 for each of grain, meat and fish that is missing, otherwise −8. Above 80 a famine begins, below 10 it ends
+fr: Chaque jour +1 par manque de céréales, viande ou poisson, sinon −8. Au-dessus de 80 commence une famine, sous 10 elle finit
+
+de: Nur gespeichert
+en: Only stored
+fr: Seulement enregistré
+
+de: Wird im Spielcode sonst nicht benutzt
+en: Not used elsewhere in the game code
+fr: Non utilisé ailleurs dans le code du jeu
+
+de: Ereignisse und Merkmale
+en: Occurrences and characteristics
+fr: Événements et caractéristiques
+
+de: Leistung der Tranherstellung
+en: Output of whale oil production
+fr: Rendement de la production d'huile
+
+de: Letztes gelungenes Fest
+en: Last successful celebration
+fr: Dernière fête réussie
+
+de: Einwohner am Vortag
+en: Inhabitants on the previous day
+fr: Habitants la veille
+
+de: Wohnraum
+en: Housing
+fr: Logements
+
+de: Zufriedenheit
+en: Satisfaction
+fr: Satisfaction
+
+de: Anziehung für Bettler
+en: Attraction for beggars
+fr: Attrait pour les mendiants
+
+de: Bestimmt den Zuzug
+en: Determines how many move in
+fr: Détermine les arrivées
+
+de: Versorgung
+en: Supply
+fr: Approvisionnement
+
+de: Im Testfenster des Spiels „Vers“; unter −10 droht Unzufriedenheit
+en: “Vers” in the game's test window; below −10 there is a threat of dissatisfaction
+fr: « Vers » dans la fenêtre de test du jeu ; sous −10, le mécontentement menace
+
+de: Verbrauch der Bürger je Tag
+en: Consumption of the citizens per day
+fr: Consommation des citoyens par jour
+
+de: Lieferungen durch Schiffe
+en: Deliveries by ships
+fr: Livraisons par navires
+
+de: Bestand am Vortag
+en: Stock on the previous day
+fr: Stock la veille
+
+de: Mittlere Bestandsabnahme je Tag
+en: Average decrease of stock per day
+fr: Baisse moyenne du stock par jour
+
+de: Über etwa 14 Tage geglättet
+en: Smoothed over about 14 days
+fr: Lissé sur environ 14 jours
+
+de: Produktionswert
+en: Production value
+fr: Valeur de production
+
+de: Preisschwellen
+en: Price thresholds
+fr: Seuils de prix
+
+de: Rohmengen; Grundlage der Marktpreise
+en: Raw amounts; basis of the market prices
+fr: Quantités brutes ; base des prix du marché
+
+de: Unterwegs zur Stadt
+en: On the way to the town
+fr: En route vers la ville
+
+de: Ware in den Konvois der Computer-Händler
+en: Goods in the convoys of the computer merchants
+fr: Marchandises dans les convois des marchands de l'ordinateur
+
+de: Bevorzugte Ware des Waffenschmieds
+en: Preferred goods of the weaponsmith
+fr: Marchandise préférée de l'armurier
+
+de: Nur Handwaffen; 0 = keine
+en: Hand weapons only; 0 = none
+fr: Armes de poing seulement ; 0 = aucune
+
+de: Ratsherr, Vorname
+en: Councillor, first name
+fr: Conseiller, prénom
+
+de: Ratsherr, Nachname
+en: Councillor, surname
+fr: Conseiller, nom
+
+de: Ratsherr bestochen von
+en: Councillor bribed by
+fr: Conseiller acheté par
+
+de: 255 = von niemandem
+en: 255 = by nobody
+fr: 255 = par personne
+
+de: Ratsherr, Bild und Vermögen
+en: Councillor, picture and wealth
+fr: Conseiller, image et fortune
+
+de: Ratsherr, Rang
+en: Councillor, rank
+fr: Conseiller, rang
+
+de: Weiterer Bewerber, Vorname
+en: Further candidate, first name
+fr: Autre candidat, prénom
+
+de: Weiterer Bewerber, Nachname
+en: Further candidate, surname
+fr: Autre candidat, nom
+
+de: Von der Stadt gesuchte Ware
+en: Goods wanted by the town
+fr: Marchandise cherchée par la ville
+
+de: 255 = keine
+en: 255 = none
+fr: 255 = aucune
+
+de: Amtszeiten des Bürgermeisters in Folge
+en: Consecutive terms of the Lord Mayor
+fr: Mandats consécutifs du maire
+
+de: Letzte Sondersteuer am
+en: Last extra tax on
+fr: Dernière taxe spéciale le
+
+de: Das unterste Byte ist der Kopfsteuersatz in Prozent
+en: The lowest byte is the head tax rate in per cent
+fr: L'octet de poids faible est le taux de l'impôt par tête en pour cent
+
+de: Nächster Ratsantrag möglich ab
+en: Next council motion possible from
+fr: Prochaine motion possible à partir du
+
+de: Stadtkasse dieser Monat
+en: Town coffers this month
+fr: Caisses de la ville ce mois-ci
+
+de: Stadtkasse letzter Monat
+en: Town coffers last month
+fr: Caisses de la ville le mois dernier
+
+de: Gebäudeliste
+en: Building list
+fr: Liste des bâtiments
+
+de: Erster freier Gebäudeplatz
+en: First free building slot
+fr: Première place de bâtiment libre
+
+de: Erstes Gebäude im Bau
+en: First building under construction
+fr: Premier bâtiment en construction
+
+de: Erstes fertiges Gebäude
+en: First finished building
+fr: Premier bâtiment achevé
+
+de: Erstes offenes Mauerteil
+en: First outstanding wall section
+fr: Première section de remparts à construire
+
+de: Erstes Gebäude der Mauern, Türme und Straßen
+en: First building of the walls, towers and roads
+fr: Premier bâtiment des remparts, tours et rues
+
+de: Erstes brennendes oder beschädigtes Gebäude
+en: First burning or damaged building
+fr: Premier bâtiment en feu ou endommagé
+
+de: Vorhandene Bauwerke
+en: Existing structures
+fr: Constructions existantes
+
+de: Kapellen geplant und gebaut
+en: Chapels planned and built
+fr: Chapelles prévues et construites
+
+de: Kapellen fertig
+en: Chapels finished
+fr: Chapelles achevées
+
+de: Spitäler geplant und gebaut
+en: Hospitals planned and built
+fr: Hôpitaux prévus et construits
+
+de: Spitäler fertig
+en: Hospitals finished
+fr: Hôpitaux achevés
+
+de: Wert für die Bauplatzsuche
+en: Value for finding building sites
+fr: Valeur pour la recherche de terrain
+
+de: Bis 0 gilt eine Vorgabe des Spiels
+en: Up to 0 a default of the game applies
+fr: Jusqu'à 0, une valeur par défaut du jeu s'applique
+
+de: Stillstand des Waffenschmieds
+en: Standstill of the weaponsmith
+fr: Arrêt de l'armurier
+
+de: Bit 0 bis 3: Rohstoff fehlt; Bit 4: keine Arbeiter
+en: Bits 0 to 3: raw material missing; bit 4: no workers
+fr: Bits 0 à 3 : matière première manquante ; bit 4 : pas d'ouvriers
+
+de: Plätze der Gebäudeliste
+en: Slots of the building list
+fr: Places de la liste des bâtiments
+
+de: Bewohner
+en: Residents
+fr: Occupants
+
+de: Wohnraum fertiger Häuser
+en: Housing in finished houses
+fr: Logements des maisons achevées
+
+de: Erstes Kontor der Stadt
+en: First trading office of the town
+fr: Premier comptoir de la ville
+
+de: Punkte für Türme und Tore
+en: Points for towers and gates
+fr: Points pour tours et portes
+
+de: Geschütze und Türme
+en: Guns and towers
+fr: Pièces et tours
+
+de: Mauerteile fertig
+en: Wall sections finished
+fr: Sections de remparts achevées
+
+de: Mauerteile gesamt
+en: Wall sections in total
+fr: Sections de remparts au total
+
+de: Straßen gebaut
+en: Roads built
+fr: Rues construites
+
+de: Straßen gesamt
+en: Roads in total
+fr: Rues au total
+
+de: Stadtkarte
+en: Town map
+fr: Plan de la ville
+
+de: Breite der Stadtkarte
+en: Width of the town map
+fr: Largeur du plan de la ville
+
+de: Höhe der Stadtkarte
+en: Height of the town map
+fr: Hauteur du plan de la ville
+
+de: Lage besonderer Gebäude 1
+en: Position of special buildings 1
+fr: Position des bâtiments spéciaux 1
+
+de: x und y auf der Stadtkarte, 255 = nicht vorhanden
+en: x and y on the town map, 255 = does not exist
+fr: x et y sur le plan de la ville, 255 = inexistant
+
+de: Lage besonderer Gebäude 2
+en: Position of special buildings 2
+fr: Position des bâtiments spéciaux 2
+
+de: Lage besonderer Gebäude 3
+en: Position of special buildings 3
+fr: Position des bâtiments spéciaux 3
+
+de: Freier Platz für einen Hafenturm
+en: Free site for a harbour tower
+fr: Emplacement libre pour une tour portuaire
+
+de: x und y auf der Stadtkarte, 255 = vergeben
+en: x and y on the town map, 255 = taken
+fr: x et y sur le plan de la ville, 255 = occupé
+
+de: Liegeplatz im Hafen
+en: Berth in the harbour
+fr: Poste d'amarrage au port
+
+de: Reihenfolge der Plätze
+en: Order of the berths
+fr: Ordre des postes
+
+de: Lage besonderer Gebäude 4
+en: Position of special buildings 4
+fr: Position des bâtiments spéciaux 4
+
+de: x und y auf der Stadtkarte
+en: x and y on the town map
+fr: x et y sur le plan de la ville
+
+de: Raster der Stadtkarte
+en: Grid of the town map
+fr: Grille du plan de la ville
+
+de: Werft, gesammelte Bauerfahrung
+en: Shipyard, building experience gained
+fr: Chantier naval, expérience acquise
+
+de: Bestimmt die Qualitätsstufen
+en: Determines the quality levels
+fr: Détermine les niveaux de qualité
+
+de: Werft, Arbeit in der laufenden Woche
+en: Shipyard, work this week
+fr: Chantier naval, travail de la semaine en cours
+
+de: Werft, Auslastungsaufschlag
+en: Shipyard, surcharge for workload
+fr: Chantier naval, supplément selon l'activité
+
+de: Werft, erstes Schiff in Reparatur
+en: Shipyard, first ship under repair
+fr: Chantier naval, premier navire en réparation
+
+de: Werft, erstes Schiff im Ausbau
+en: Shipyard, first ship being upgraded
+fr: Chantier naval, premier navire en transformation
+
+de: Werft, erster Konvoi in Reparatur
+en: Shipyard, first convoy under repair
+fr: Chantier naval, premier convoi en réparation
+
+de: Werft, Qualitätsstufe
+en: Shipyard, quality level
+fr: Chantier naval, niveau de qualité
+
+de: 255 = Typ wird nicht gebaut
+en: 255 = type is not built
+fr: 255 = type non construit
+
+de: Werft, Zusatzpunkte
+en: Shipyard, extra points
+fr: Chantier naval, points supplémentaires
+
+de: Kneipe, Informant
+en: Tavern, informer
+fr: Taverne, informateur
+
+de: Unter 20: anwesend
+en: Below 20: present
+fr: Sous 20 : présent
+
+de: Kneipe, weiterer Wert
+en: Tavern, further value
+fr: Taverne, autre valeur
+
+de: Kneipe, erster Kapitän oder Pirat
+en: Tavern, first captain or pirate
+fr: Taverne, premier capitaine ou pirate
+
+de: Kneipe, Auftrag
+en: Tavern, mission
+fr: Taverne, mission
+
+de: Reisender, Ziel
+en: Traveller, destination
+fr: Voyageur, destination
+
+de: Unbezahlter Sold der Stadtwache
+en: Unpaid wages of the town watch
+fr: Solde impayée de la garde de la ville
+
+de: Reisender, Bezahlung
+en: Traveller, payment
+fr: Voyageur, paiement
+
+de: Reisender, Ankunft bis
+en: Traveller, arrival by
+fr: Voyageur, arrivée avant le
+
+de: Einbrecher vergeben an
+en: Burglar hired by
+fr: Voleur engagé par
+
+de: Waffenhändler vergeben an
+en: Weapons dealer assigned to
+fr: Marchand d'armes attribué à
+
+de: Händler vergeben an
+en: Merchant assigned to
+fr: Marchand attribué à
+
+de: Reisender vergeben an
+en: Traveller assigned to
+fr: Voyageur attribué à
+
+de: Städtische Betriebe
+en: Town businesses
+fr: Entreprises de la ville
+
+de: Wöchentliche Zahlung an den Auslieger
+en: Weekly payment to the outrigger
+fr: Paiement hebdomadaire au navire loué
+
+de: Fehlt das Geld, wird er entlassen
+en: If the money is missing, it is dismissed
+fr: Si l'argent manque, il est renvoyé
+
+de: Schiffsankünfte
+en: Ship arrivals
+fr: Arrivées de navires
+
+de: Garnison in Ausbildung
+en: Garrison in training
+fr: Garnison en formation
+
+de: Genehmigte Größe der Garnison
+en: Approved size of the garrison
+fr: Taille approuvée de la garnison
+
+de: Laufende Versteigerung
+en: Current auction
+fr: Vente aux enchères en cours
+
+de: Zu- und Abzug der Bettler
+en: Beggars moving in and out
+fr: Arrivées et départs des mendiants
+
+de: Wetter, Grundwert
+en: Weather, base value
+fr: Météo, valeur de base
+
+de: Wetter heute
+en: Weather today
+fr: Météo aujourd'hui
+
+de: Wetter morgen
+en: Weather tomorrow
+fr: Météo demain
+
+de: Wetter, Dauer
+en: Weather, duration
+fr: Météo, durée
+
+de: Kredit zum Aufnehmen
+en: Loan to take out
+fr: Prêt à recevoir
+
+de: Kredit zum Vergeben
+en: Loan to grant
+fr: Prêt à accorder
+
+de: Letzte Ermittlung
+en: Last investigation
+fr: Dernière enquête
+
+de: Monatsabrechnung der Stadt
+en: Monthly accounts of the town
+fr: Comptes mensuels de la ville
+
+de: Weitere Einnahmen
+en: Other income
+fr: Autres recettes
+
+de: Fehlen im Spielfenster
+en: Missing in the game window
+fr: Absent de la fenêtre du jeu
+
+de: Entnahmen
+en: Withdrawals
+fr: Retraits
+
+de: Geld für die Armen
+en: Money for the poor
+fr: Argent pour les pauvres
+
+de: Sinkt täglich um 100
+en: Falls by 100 per day
+fr: Baisse de 100 par jour
+
+de: Gesammeltes Ausbaugeld
+en: Money saved for the extension
+fr: Argent réuni pour l'extension
+
+de: Tage seit dem letzten Ausbau
+en: Days since the last extension
+fr: Jours depuis la dernière extension
+
+de: Eingelagertes Holz
+en: Timber in storage
+fr: Bois stocké
+
+de: Eingelagerte Eisenwaren
+en: Iron goods in storage
+fr: Métal stocké
+
+de: Eingelagerte Ziegel
+en: Bricks in storage
+fr: Tuiles stockées
+
+de: Städtischer Betrieb
+en: Town business
+fr: Entreprise de la ville
+
+de: Leistung
+en: Output
+fr: Rendement
+
+de: Beim Fischer je Stadt abweichend
+en: Differs per town for fishermen
+fr: Varie selon la ville pour les pêcheurs
+
+de: Effizienz am Ort
+en: Efficiency at this place
+fr: Efficacité sur place
+
+de: 0 = in der Stadt nicht vorhanden
+en: 0 = does not exist in the town
+fr: 0 = n'existe pas dans la ville
+
+de: Rechenwert der Herstellung
+en: Calculation value of production
+fr: Valeur de calcul de la production
+
+de: Kreditangebot
+en: Loan offer
+fr: Offre de prêt
+
+de: Vorname
+en: First name
+fr: Prénom
+
+de: Nachname
+en: Surname
+fr: Nom de famille
+
+de: Laufzeit in Wochen
+en: Term in weeks
+fr: Durée en semaines
+
+de: Grundbetrag
+en: Basic amount
+fr: Montant de base
+
+de: x auf der Stadtkarte
+en: x on the town map
+fr: x sur le plan de la ville
+
+de: y auf der Stadtkarte
+en: y on the town map
+fr: y sur le plan de la ville
+
+de: Besitzer
+en: Owner
+fr: Propriétaire
+
+de: 255, 254 und 253: Stadt bzw. Mauerring 1 bis 3
+en: 255, 254 and 253: town or wall ring 1 to 3
+fr: 255, 254 et 253 : ville ou enceinte 1 à 3
+
+de: Bit 7 ist ein Merker
+en: Bit 7 is a flag
+fr: Le bit 7 est un indicateur
+
+de: Nächstes Gebäude der Kette
+en: Next building in the chain
+fr: Bâtiment suivant de la chaîne
+
+de: Rest bis zur Fertigstellung oder Schaden
+en: Remaining until completion, or damage
+fr: Reste jusqu'à l'achèvement, ou dégâts
+
+de: 0 = fertig und heil
+en: 0 = finished and intact
+fr: 0 = achevé et intact
+
+de: Verbrauch der Betriebe je Tag
+en: Consumption of the businesses per day
+fr: Consommation des entreprises par jour
+
+de: Herstellung der Betriebe je Tag
+en: Production of the businesses per day
+fr: Production des entreprises par jour
+
+de: Schiffswaffen
+en: Ship weapons
+fr: Armes de navire
+
+de: Gründung des Kontors
+en: Foundation of the trading office
+fr: Fondation du comptoir
+
+de: 65535 = Platz ist frei
+en: 65535 = slot is free
+fr: 65535 = place libre
+
+de: Nächstes Kontor des Händlers
+en: Next trading office of the merchant
+fr: Comptoir suivant du marchand
+
+de: Nächstes Kontor der Stadt
+en: Next trading office of the town
+fr: Comptoir suivant de la ville
+
+de: Erster Betrieb
+en: First business
+fr: Première entreprise
+
+de: Erstes Betriebsgebäude in der Gebäudeliste
+en: First business building in the building list
+fr: Premier bâtiment d'entreprise de la liste
+
+de: Erstes Wohnhaus in der Gebäudeliste
+en: First house in the building list
+fr: Première maison de la liste
+
+de: 1 Verwalter handelt, 2 Art des Einkaufs, 16 Computer-Kontor
+en: 1 administrator trades, 2 way of buying, 16 computer office
+fr: 1 l'administrateur commerce, 2 mode d'achat, 16 comptoir de l'ordinateur
+
+de: Mietplätze
+en: Rental places
+fr: Places locatives
+
+de: Mieter
+en: Tenants
+fr: Locataires
+
+de: Miethöhe
+en: Rent level
+fr: Niveau du loyer
+
+de: 0 bis 4
+en: 0 to 4
+fr: 0 à 4
+
+de: Lagerraum für Waffen
+en: Storage for weapons
+fr: Stockage pour armes
+
+de: Eigener Lagerraum in Last
+en: Own storage in loads
+fr: Stockage propre en boisseaux
+
+de: Lagerraum im Bau
+en: Storage under construction
+fr: Stockage en construction
+
+de: Resttage des Lagerbaus
+en: Remaining days of the storage construction
+fr: Jours restants pour la construction du stockage
+
+de: Verwalterpreis
+en: Administrator price
+fr: Prix de l'administrateur
+
+de: Positiv: Verkauf ab diesem Preis, negativ: Kauf bis zu diesem Preis
+en: Positive: sell from this price, negative: buy up to this price
+fr: Positif : vendre dès ce prix, négatif : acheter jusqu'à ce prix
+
+de: Verwaltermenge
+en: Administrator amount
+fr: Quantité de l'administrateur
+
+de: Rücklage beim Verkauf, Ziel beim Kauf
+en: Reserve when selling, target when buying
+fr: Réserve à la vente, objectif à l'achat
+
+de: Rücklage für Konvois gesperrt
+en: Reserve locked for convoys
+fr: Réserve bloquée pour les convois
+
+de: Ein Bit je Ware
+en: One bit per kind of goods
+fr: Un bit par marchandise
+
+de: Mittlere Kosten je Rohmenge
+en: Average cost per raw amount
+fr: Coût moyen par quantité brute
+
+de: Mieteinnahmen laufende Woche
+en: Rental income this week
+fr: Revenus locatifs cette semaine
+
+de: Mieteinnahmen letzte Woche
+en: Rental income last week
+fr: Revenus locatifs la semaine dernière
+
+de: Kontorhandel laufende Woche
+en: Office trade this week
+fr: Commerce du comptoir cette semaine
+
+de: Ausgaben positiv
+en: Expenses are positive
+fr: Dépenses positives
+
+de: Kontorhandel letzte Woche
+en: Office trade last week
+fr: Commerce du comptoir la semaine dernière
+
+de: Löhne laufende Woche
+en: Wages this week
+fr: Salaires cette semaine
+
+de: Löhne letzte Woche
+en: Wages last week
+fr: Salaires la semaine dernière
+
+de: Verwalter laufende Woche
+en: Administrator this week
+fr: Administrateur cette semaine
+
+de: Verwalter letzte Woche
+en: Administrator last week
+fr: Administrateur la semaine dernière
+
+de: Grundsteuer laufende Woche
+en: Land tax this week
+fr: Taxe foncière cette semaine
+
+de: Grundsteuer letzte Woche
+en: Land tax last week
+fr: Taxe foncière la semaine dernière
+
+de: Sonstiges laufende Woche
+en: Miscellaneous this week
+fr: Divers cette semaine
+
+de: Sonstiges letzte Woche
+en: Miscellaneous last week
+fr: Divers la semaine dernière
+
+de: Beschäftigte mit Wachen und Verwalter
+en: Employees with guards and administrator
+fr: Employés avec gardes et administrateur
+
+de: Arbeitsplätze mit Wachen und Verwalter
+en: Jobs with guards and administrator
+fr: Emplois avec gardes et administrateur
+
+de: Letzter Besuch; bestimmt nur die Begrüßung im Badhaus. Ein frisch geladenes Spiel setzt den Wert 10 Tage in die Zukunft
+en: Last visit; only determines the greeting in the bath house. A freshly loaded game sets the value 10 days into the future
+fr: Dernière visite ; détermine seulement l’accueil aux bains. Une partie fraîchement chargée place la valeur 10 jours dans le futur
+
+de: Bit 4: kein sichtbares Kontor, Bit 8: besonderer Gegner
+en: Bit 4: no visible trading office, bit 8: special opponent
+fr: Bit 4 : pas de comptoir visible, bit 8 : adversaire spécial
+
+de: Mensch
+en: Human
+fr: Humain
+
+de: Computer-Händler
+en: Computer merchant
+fr: Marchand de l'ordinateur
+
+de: örtlicher Kleinhändler
+en: local small trader
+fr: petit marchand local
+
+de: Neuester Brief
+en: Newest letter
+fr: Lettre la plus récente
+
+de: Erstes Kontor
+en: First trading office
+fr: Premier comptoir
+
+de: Erstes Schiff
+en: First ship
+fr: Premier navire
+
+de: Geburtstag
+en: Date of birth
+fr: Date de naissance
+
+de: Entdeckerruhm
+en: Fame as an explorer
+fr: Gloire d'explorateur
+
+de: 0 bis 200; steigt durch entdeckte Übersee-Orte
+en: 0 to 200; rises with overseas places discovered
+fr: 0 à 200 ; augmente avec les lieux d'outre-mer découverts
+
+de: Kampfruf
+en: Combat reputation
+fr: Réputation au combat
+
+de: Steigt durch Siege über Piraten und Hilfe bei Belagerungen, klingt täglich ab
+en: Rises with victories over pirates and help in sieges, fades daily
+fr: Augmente par les victoires sur les pirates et l'aide lors des sièges, diminue chaque jour
+
+de: Spielstufe
+en: Game level
+fr: Niveau de jeu
+
+de: Geschlecht
+en: Gender
+fr: Sexe
+
+de: Zwielichtigkeit
+en: Shadiness
+fr: Mauvaise réputation
+
+de: Wochen schlechter Zahlungsmoral
+en: Weeks of poor payment morale
+fr: Semaines de mauvais paiement
+
+de: Kurzfristige Ansehensänderung
+en: Short-term change of reputation
+fr: Variation de prestige à court terme
+
+de: Zähler, wird regelmäßig auf 0 gesetzt
+en: Counter, reset to 0 regularly
+fr: Compteur, régulièrement remis à 0
+
+de: Zähler für den Rangaufstieg
+en: Counter for promotion
+fr: Compteur pour la montée en rang
+
+de: Briefeinstellung
+en: Letter setting
+fr: Réglage des lettres
+
+de: Ehepartner, Geburtstag
+en: Spouse, date of birth
+fr: Conjoint, date de naissance
+
+de: Hochzeitstag
+en: Wedding day
+fr: Jour du mariage
+
+de: Ehepartner, Vorname
+en: Spouse, first name
+fr: Conjoint, prénom
+
+de: Ehepartner, Heimatstadt
+en: Spouse, home town
+fr: Conjoint, ville d'origine
+
+de: Ehepartner, Ansehensbonus
+en: Spouse, reputation bonus
+fr: Conjoint, bonus de prestige
+
+de: Ehepartner, weitere Eigenschaft
+en: Spouse, further trait
+fr: Conjoint, autre qualité
+
+de: Aus dem Heiratsangebot, wird später nicht mehr gelesen
+en: From the marriage offer, not read later
+fr: Vient de l'offre de mariage, n'est plus lu ensuite
+
+de: Jüngstes Kind
+en: Youngest child
+fr: Plus jeune enfant
+
+de: Erfüllte Eldermann-Aufgaben
+en: Alderman tasks completed
+fr: Tâches d'échevin accomplies
+
+de: Ab 4 Kandidat bei der Eldermannwahl
+en: From 4 a candidate in the election of the Alderman
+fr: Dès 4, candidat à l'élection de l'échevin
+
+de: Briefeinstellungen je Gruppe
+en: Letter settings per group
+fr: Réglages des lettres par groupe
+
+de: Erlaubnisse und Hinweise je Stadt
+en: Permissions and hints per town
+fr: Autorisations et indications par ville
+
+de: Gesetzt beim Kontorbau
+en: Set when a trading office is built
+fr: Défini à la construction du comptoir
+
+de: Genehmigter Ort für eine Stadtgründung
+en: Approved place for founding a town
+fr: Lieu approuvé pour fonder une ville
+
+de: Ab 40: keiner
+en: From 40: none
+fr: Dès 40 : aucun
+
+de: Text des Nachnamens
+en: Text of the surname
+fr: Texte du nom
+
+de: Text des Vornamens
+en: Text of the first name
+fr: Texte du prénom
+
+de: Zusatzdaten der Computer-Händler
+en: Additional data of the computer merchants
+fr: Données supplémentaires des marchands de l'ordinateur
+
+de: Anheuerbare Matrosen
+en: Sailors for hire
+fr: Marins à engager
+
+de: Kontore sichtbar
+en: Trading offices visible
+fr: Comptoirs visibles
+
+de: Ansehensanteile
+en: Parts of the reputation
+fr: Parts du prestige
+
+de: Ansehen vor der letzten Berechnung
+en: Reputation before the last calculation
+fr: Prestige avant le dernier calcul
+
+de: Ansehensfaktor
+en: Reputation factor
+fr: Facteur de prestige
+
+de: Laderaum aller Schiffe
+en: Capacity of all ships
+fr: Capacité de tous les navires
+
+de: Rohwert, 200 = 1 Fass
+en: Raw value, 200 = 1 barrel
+fr: Valeur brute, 200 = 1 tonneau
+
+de: Mittlerer Zustand der Schiffe
+en: Average condition of the ships
+fr: État moyen des navires
+
+de: Schiffe einschließlich im Bau
+en: Ships including those under construction
+fr: Navires, y compris en construction
+
+de: Schiffslohn laufende Woche
+en: Ship wages this week
+fr: Salaires des navires cette semaine
+
+de: Schiffslohn letzte Woche
+en: Ship wages last week
+fr: Salaires des navires la semaine dernière
+
+de: Zinsen und Kreditschulden
+en: Interest and loan debts
+fr: Intérêts et dettes d'emprunt
+
+de: Verkauf außerhalb des Markts heute
+en: Sales outside the market today
+fr: Ventes hors marché aujourd'hui
+
+de: Einkauf außerhalb des Markts heute
+en: Purchases outside the market today
+fr: Achats hors marché aujourd'hui
+
+de: Reparaturen heute
+en: Repairs today
+fr: Réparations aujourd'hui
+
+de: Warenverkauf heute
+en: Goods sold today
+fr: Ventes de marchandises aujourd'hui
+
+de: Wareneinkauf heute
+en: Goods bought today
+fr: Achats de marchandises aujourd'hui
+
+de: Entnahmen heute
+en: Withdrawals today
+fr: Retraits aujourd'hui
+
+de: Spenden heute
+en: Donations today
+fr: Dons aujourd'hui
+
+de: Baukosten heute
+en: Building costs today
+fr: Frais de construction aujourd'hui
+
+de: Schiffbau heute
+en: Shipbuilding today
+fr: Construction navale aujourd'hui
+
+de: Prämien heute
+en: Bonuses today
+fr: Primes aujourd'hui
+
+de: Lagermiete letzte Woche
+en: Warehouse rent last week
+fr: Loyer d'entrepôt la semaine dernière
+
+de: Lagermiete laufende Woche
+en: Warehouse rent this week
+fr: Loyer d'entrepôt cette semaine
+
+de: Zwischenwert der Abrechnung
+en: Intermediate value of the accounts
+fr: Valeur intermédiaire des comptes
+
+de: Entdeckte Punkte der Seekarte
+en: Discovered points of the sea chart
+fr: Points découverts de la carte marine
+
+de: Ein Bit je Punkt
+en: One bit per point
+fr: Un bit par point
+
+de: Besuchte Städte
+en: Visited towns
+fr: Villes visitées
+
+de: Ein Bit je Listenplatz
+en: One bit per list position
+fr: Un bit par place de la liste
+
+de: Computer-Händler, Budget für neue Schiffe
+en: Computer merchant, budget for new ships
+fr: Marchand de l'ordinateur, budget pour nouveaux navires
+
+de: Summe der Schiffsauslastungen
+en: Sum of the ships' load factors
+fr: Somme des chargements des navires
+
+de: Zahl der gewerteten Fahrten
+en: Number of voyages counted
+fr: Nombre de voyages comptés
+
+de: Computer-Händler, Gewinnsucht
+en: Computer merchant, greed
+fr: Marchand de l'ordinateur, avidité
+
+de: Name aus dem Testfenster des Spiels
+en: Name from the game's test window
+fr: Nom tiré de la fenêtre de test du jeu
+
+de: Computer-Händler, Abstand der Entscheidungen
+en: Computer merchant, interval between decisions
+fr: Marchand de l'ordinateur, intervalle entre décisions
+
+de: Vorgabepreis der Schiffe
+en: Default price of the ships
+fr: Prix par défaut des navires
+
+de: Je Ware Kauf und Verkauf
+en: Buying and selling per kind of goods
+fr: Achat et vente par marchandise
+
+de: Zuletzt benutzter Verwalterpreis
+en: Last administrator price used
+fr: Dernier prix d'administrateur utilisé
+
+de: Ein Bit je Listenplatz; Folge eines Gerichtsurteils
+en: One bit per list position; result of a court verdict
+fr: Un bit par place de la liste ; suite d'un jugement
+
+de: Computer-Händler, Handelsliste 1
+en: Computer merchant, trade list 1
+fr: Marchand de l'ordinateur, liste de commerce 1
+
+de: Computer-Händler, Handelsliste 2
+en: Computer merchant, trade list 2
+fr: Marchand de l'ordinateur, liste de commerce 2
+
+de: Bleibend
+en: Permanent
+fr: Durable
+
+de: Abklingend
+en: Fading
+fr: Passager
+
+de: Fest, Spenden, Bestechung; sinkt täglich auf 99 %
+en: Celebration, donations, bribes; falls to 99% daily
+fr: Fête, dons, pots-de-vin ; baisse à 99 % chaque jour
+
+de: Drehrichtung auf der Karte
+en: Direction on the map
+fr: Orientation sur la carte
+
+de: 0 bis 15 zu je 22,5 Grad; 5 = Norden, weiter im Uhrzeigersinn
+en: 0 to 15 at 22.5 degrees each; 5 = north, continuing clockwise
+fr: 0 à 15, de 22,5 degrés chacun ; 5 = nord, puis dans le sens horaire
+
+de: Nächstes Schiff des Händlers
+en: Next ship of the merchant
+fr: Navire suivant du marchand
+
+de: Nächstes Schiff im Konvoi
+en: Next ship in the convoy
+fr: Navire suivant du convoi
+
+de: Linker Nachbar auf der Karte
+en: Left neighbour on the map
+fr: Voisin de gauche sur la carte
+
+de: Für die Suche nach Begegnungen
+en: For finding encounters
+fr: Pour la recherche de rencontres
+
+de: Rechter Nachbar auf der Karte
+en: Right neighbour on the map
+fr: Voisin de droite sur la carte
+
+de: 0 bis 2
+en: 0 to 2
+fr: 0 à 2
+
+de: Zustand, Höchstwert
+en: Condition, maximum
+fr: État, valeur maximale
+
+de: Karte x
+en: Map x
+fr: Carte x
+
+de: Karte y
+en: Map y
+fr: Carte y
+
+de: Weg
+en: Path
+fr: Trajet
+
+de: Schritt x je Zeiteinheit
+en: Step x per unit of time
+fr: Pas x par unité de temps
+
+de: Schritt y je Zeiteinheit
+en: Step y per unit of time
+fr: Pas y par unité de temps
+
+de: Rest des Wegstücks
+en: Remainder of the path section
+fr: Reste du tronçon
+
+de: Wegpunkt
+en: Waypoint
+fr: Point de passage
+
+de: Geschwindigkeit
+en: Speed
+fr: Vitesse
+
+de: Startstadt
+en: Town of departure
+fr: Ville de départ
+
+de: Zielstadt
+en: Destination town
+fr: Ville de destination
+
+de: Letzte Stadt
+en: Last town
+fr: Dernière ville
+
+de: Verfolgtes Schiff
+en: Pursued ship
+fr: Navire poursuivi
+
+de: Änderungsmerker der Anzeige
+en: Change flags of the display
+fr: Indicateurs de changement de l'affichage
+
+de: Was das Spielfenster neu zeichnen muss
+en: What the game window has to redraw
+fr: Ce que la fenêtre du jeu doit redessiner
+
+de: Wartung
+en: Maintenance
+fr: Entretien
+
+de: Höchstens 1792; unter 512 liegt das Schiff länger im Hafen
+en: 1792 at most; below 512 the ship stays in port longer
+fr: 1792 au plus ; sous 512, le navire reste plus longtemps au port
+
+de: Zuletzt fortgeschrieben
+en: Last updated
+fr: Dernière mise à jour
+
+de: Bleibt nach der Ankunft stehen
+en: Remains after arrival
+fr: Reste après l'arrivée
+
+de: Reparatur fertig
+en: Repair finished
+fr: Réparation terminée
+
+de: Gesichtetes Schiff 1
+en: Ship sighted 1
+fr: Navire aperçu 1
+
+de: Gesichtetes Schiff 2
+en: Ship sighted 2
+fr: Navire aperçu 2
+
+de: Einkaufspreis je Rohmenge
+en: Purchase price per raw amount
+fr: Prix d'achat par quantité brute
+
+de: Einkaufswert der Ladung
+en: Purchase value of the cargo
+fr: Valeur d'achat de la cargaison
+
+de: Beladung mit Waren
+en: Loaded with goods
+fr: Chargé de marchandises
+
+de: Von Waffen und Mannschaft belegt
+en: Used by weapons and crew
+fr: Occupé par armes et équipage
+
+de: Waffenstärke
+en: Weapon strength
+fr: Puissance d'armement
+
+de: Aufgelaufener Handelsgewinn der Route
+en: Trading profit of the route so far
+fr: Bénéfice commercial de la route à ce jour
+
+de: Steht im Brief „Autohandel“
+en: Shown in the letter “Automatic trade”
+fr: Figure dans la lettre « Commerce automatique »
+
+de: Summe der Auslastungen
+en: Sum of the load factors
+fr: Somme des chargements
+
+de: Gewertete Fahrten
+en: Voyages counted
+fr: Voyages comptés
+
+de: Aktueller Routenhalt
+en: Current route stop
+fr: Escale actuelle
+
+de: Nummer in der Routentabelle
+en: Number in the route table
+fr: Numéro dans la table des routes
+
+de: 1 = automatischer Handel
+en: 1 = automatic trade
+fr: 1 = commerce automatique
+
+de: Zähler im jetzigen Status
+en: Counter in the present status
+fr: Compteur dans le statut actuel
+
+de: Heimathafen
+en: Home port
+fr: Port d'attache
+
+de: Endziel
+en: Final destination
+fr: Destination finale
+
+de: Waffenplatz
+en: Weapon slot
+fr: Place d'arme
+
+de: Seekampf
+en: Sea battle
+fr: Combat naval
+
+de: Nummer des Kampfs, 255 = keiner
+en: Number of the battle, 255 = none
+fr: Numéro du combat, 255 = aucun
+
+de: Verfolgtes Ziel
+en: Pursued target
+fr: Cible poursuivie
+
+de: 255 = keins
+en: 255 = none
+fr: 255 = aucun
+
+de: Fährt unter falscher Flagge
+en: Sails under a false flag
+fr: Navigue sous un faux pavillon
+
+de: Spieler im Seekampf
+en: Player in the sea battle
+fr: Joueur dans le combat naval
+
+de: Nummer in der Liste der Schiffsnamen
+en: Number in the list of ship names
+fr: Numéro dans la liste des noms de navires
+
+de: Merker der Schiffe
+en: Flags of the ships
+fr: Indicateurs des navires
+
+de: Alle Schiffe zusammengefasst
+en: All ships combined
+fr: Tous les navires réunis
+
+de: Angriffs- oder Blockadeauftrag
+en: Attack or blockade order
+fr: Ordre d'attaque ou de blocus
+
+de: Nächster Konvoi
+en: Next convoy
+fr: Convoi suivant
+
+de: Geschwindigkeit des langsamsten Schiffs
+en: Speed of the slowest ship
+fr: Vitesse du navire le plus lent
+
+de: Führendes Schiff
+en: Lead ship
+fr: Navire de tête
+
+de: 2 = privat
+en: 2 = private
+fr: 2 = privé
+
+de: Lade- und Wartezeit
+en: Loading and waiting time
+fr: Temps de chargement et d'attente
+
+de: 255 = auf See
+en: 255 = at sea
+fr: 255 = en mer
+
+de: Expeditionskasse
+en: Expedition funds
+fr: Caisse de l'expédition
+
+de: Expeditionsziel
+en: Expedition destination
+fr: Destination de l'expédition
+
+de: x und y; 32767 = leer
+en: x and y; 32767 = empty
+fr: x et y ; 32767 = vide
+
+de: Handel am Expeditionsziel
+en: Trade at the expedition destination
+fr: Commerce à la destination de l'expédition
+
+de: Art der Expedition
+en: Type of expedition
+fr: Type d'expédition
+
+de: Nächste Person der Kette
+en: Next person in the chain
+fr: Personne suivante de la chaîne
+
+de: Rolle und Höchstwert
+en: Role and maximum value
+fr: Rôle et valeur maximale
+
+de: Bis 32 Kapitän, darüber Pirat; geht in den Lohn ein
+en: Up to 32 captain, above that pirate; affects the wages
+fr: Jusqu'à 32 capitaine, au-delà pirate ; influe sur le salaire
+
+de: Tageslohn
+en: Daily wages
+fr: Salaire journalier
+
+de: Abschied steht an
+en: Departure is due
+fr: Départ prévu
+
+de: Dienstherr
+en: Employer
+fr: Employeur
+
+de: Nächster Betrieb
+en: Next business
+fr: Entreprise suivante
+
+de: Arbeitsplätze ohne Winterpause
+en: Jobs without winter break
+fr: Emplois sans pause hivernale
+
+de: Arbeitsplätze fertiger Betriebe
+en: Jobs in finished businesses
+fr: Emplois des entreprises achevées
+
+de: Lohn- und Auslastungsfaktor
+en: Wage and workforce factor
+fr: Facteur de salaire et d'effectif
+
+de: Routenhalt
+en: Route stop
+fr: Escale de route
+
+de: 1 Reparatur, 4 Start, 8 auslassen
+en: 1 repair, 4 start, 8 skip
+fr: 1 réparation, 4 départ, 8 sauter
+
+de: Reihenfolge der Waren
+en: Order of the goods
+fr: Ordre des marchandises
+
+de: Rohwert; sehr große Werte bedeuten „alles“
+en: Raw value; very large values mean “everything”
+fr: Valeur brute ; de très grandes valeurs signifient « tout »
+
+de: Letzte Belagerung
+en: Last siege
+fr: Dernier siège
+
+de: Laufende Belagerung
+en: Current siege
+fr: Siège en cours
+
+de: 0 = keine
+en: 0 = none
+fr: 0 = aucun
+
+de: Hilfsliste der Belagerung
+en: Auxiliary list of the siege
+fr: Liste auxiliaire du siège
+
+de: Hilfswerte der Belagerung
+en: Auxiliary values of the siege
+fr: Valeurs auxiliaires du siège
+
+de: Länge der Hilfsliste
+en: Length of the auxiliary list
+fr: Longueur de la liste auxiliaire
+
+de: Gesuchte Ware
+en: Goods wanted
+fr: Marchandise cherchée
+
+de: 255 = Ende der Liste
+en: 255 = end of the list
+fr: 255 = fin de la liste
+
+de: Monate in Folge gesucht
+en: Consecutive months wanted
+fr: Mois consécutifs de recherche
+
+de: Lieferverträge
+en: Delivery contracts
+fr: Contrats de livraison
+
+de: Kette von Datensätzen zu 12 Byte
+en: Chain of records of 12 bytes
+fr: Chaîne d'enregistrements de 12 octets
+
+de: Warenkredite
+en: Goods credits
+fr: Crédits en marchandises
+
+de: Liefervertrag mit dem Landesfürsten
+en: Delivery contract with the prince
+fr: Contrat de livraison avec le prince
+
+de: Verbleibende Lieferungen
+en: Remaining deliveries
+fr: Livraisons restantes
+
+de: Erfüllte Lieferungen
+en: Completed deliveries
+fr: Livraisons effectuées
+
+de: Nächster Vertrag
+en: Next contract
+fr: Contrat suivant
+
+de: Warenkredit des Landesfürsten
+en: Goods credit of the prince
+fr: Crédit en marchandises du prince
+
+de: Fälligkeit
+en: Due date
+fr: Échéance
+
+de: Angenommen
+en: Accepted
+fr: Accepté
+
+de: Durch Belagerung hinfällig
+en: Void because of a siege
+fr: Annulé par un siège
+
+de: Nächster Kredit
+en: Next credit
+fr: Crédit suivant
+
+de: Täglicher Warenimport
+en: Daily goods import
+fr: Importation quotidienne
+
+de: Nächster Import
+en: Next import
+fr: Importation suivante
+
+de: Heute eingeführt
+en: Imported today
+fr: Importé aujourd'hui
+
+de: Rohmenge; kommt auf den Markt der Stadt
+en: Raw amount; arrives on the town's market
+fr: Quantité brute ; arrive sur le marché de la ville
+
+de: Verbrauch der ganzen Hanse je Tag
+en: Consumption of the whole Hanse per day
+fr: Consommation de toute la Hanse par jour
+
+de: Rohmenge dieser Ware, Bürger und städtische Betriebe
+en: Raw amount of these goods, citizens and town businesses
+fr: Quantité brute de cette marchandise, citoyens et entreprises de la ville
+
+de: Höchster Anteil am Verbrauch
+en: Largest share of consumption
+fr: Part maximale de la consommation
+
+de: Derzeitiger Anteil am Verbrauch
+en: Current share of consumption
+fr: Part actuelle de la consommation
+
+de: Steigt um 10 je Tag bis zum Höchstwert, sinkt bei vollem Markt um 2; bei vollem Markt kommt sofort weniger an
+en: Rises by 10 per day up to the maximum, falls by 2 when the market is full; then less arrives immediately
+fr: Augmente de 10 par jour jusqu'au maximum, baisse de 2 quand le marché est plein ; il en arrive alors aussitôt moins
+
+de: Laufender Seekampf
+en: Current sea battle
+fr: Combat naval en cours
+
+de: Unwetter
+en: Storm
+fr: Tempête
+
+de: Piraten und Unwetter
+en: Pirates and storms
+fr: Pirates et tempêtes
+
+de: Erster freier Schiffsplatz
+en: First free ship slot
+fr: Première place de navire libre
+
+de: Erster freier Konvoiplatz
+en: First free convoy slot
+fr: Première place de convoi libre
+
+de: Erster Konvoi
+en: First convoy
+fr: Premier convoi
+
+de: Zuletzt vergebener Schiffsname
+en: Last ship name assigned
+fr: Dernier nom de navire attribué
+
+de: Schrittweite in der Namenliste
+en: Step size in the name list
+fr: Pas dans la liste des noms
+
+de: Plätze für Personen
+en: Slots for people
+fr: Places pour personnes
+
+de: Plätze für Schiffe
+en: Slots for ships
+fr: Places pour navires
+
+de: Plätze für Konvois
+en: Slots for convoys
+fr: Places pour convois
+
+de: Hilfszähler
+en: Auxiliary counter
+fr: Compteur auxiliaire
+
+de: Zeitmaß der Schiffsbewegung
+en: Time measure of the ship movement
+fr: Mesure de temps du mouvement des navires
+
+de: Schiffsdatensatz
+en: Ship record
+fr: Enregistrement du navire
+
+de: Restdauer
+en: Remaining duration
+fr: Durée restante
+
+de: Eisberg ist vermutet: kam nur im Winter vor
+en: Iceberg is presumed: only occurred in winter
+fr: Iceberg supposé : n'est apparu qu'en hiver
+
+de: Sturm
+en: Gale
+fr: Tempête
+
+de: Flaute
+en: Calm
+fr: Calme plat
+
+de: Eisberg
+en: Iceberg
+fr: Iceberg
+
+de: Startjahr
+en: Starting year
+fr: Année de départ
+
+de: Jahre bis zum Spielziel
+en: Years until the goal of the game
+fr: Années jusqu'au but du jeu
+
+de: Startkapital
+en: Starting capital
+fr: Capital de départ
+
+de: Schiffe zu Beginn
+en: Ships at the start
+fr: Navires au départ
+
+de: Kartenangabe
+en: Map information
+fr: Donnée de carte
+
+de: Spielziel
+en: Goal of the game
+fr: But du jeu
+
+de: Startangabe
+en: Starting information
+fr: Donnée de départ
+
+de: Schwierigkeit Handel
+en: Difficulty trading
+fr: Difficulté du commerce
+
+de: Schwierigkeit Ansehen
+en: Difficulty reputation
+fr: Difficulté du prestige
+
+de: Schwierigkeit Seekampf
+en: Difficulty sea battle
+fr: Difficulté du combat naval
+
+de: Schwierigkeit Piraten
+en: Difficulty pirates
+fr: Difficulté des pirates
+
+de: Weitere Schwierigkeit
+en: Further difficulty
+fr: Autre difficulté
+
+de: Aktivität der Landesfürsten
+en: Activity of the princes
+fr: Activité des princes
+
+de: Bedürfnisse der Bürger
+en: Needs of the citizens
+fr: Besoins des citoyens
+
+de: Weitere Vorgabe
+en: Further setting
+fr: Autre réglage
+
+de: Stadtproduktion
+en: Town production
+fr: Production des villes
+
+de: realistisch
+en: realistic
+fr: réaliste
+
+de: zufällig
+en: random
+fr: aléatoire
+
+de: Spielstand, Tag
+en: Saved game, day
+fr: Partie enregistrée, jour
+
+de: Spielstand, Monat
+en: Saved game, month
+fr: Partie enregistrée, mois
+
+de: Spielstand, Jahr
+en: Saved game, year
+fr: Partie enregistrée, année
+
+de: Weitere Startangabe
+en: Further starting information
+fr: Autre donnée de départ
+
+de: Name der Heimatstadt
+en: Name of the home town
+fr: Nom de la ville d'origine
+
+de: Rang und Geschlecht
+en: Rank and gender
+fr: Rang et sexe
+
+de: Untere Bits Rang, Bit 7 Geschlecht
+en: Lower bits rank, bit 7 gender
+fr: Bits inférieurs rang, bit 7 sexe
+
+de: Brief
+en: Letter
+fr: Lettre
+
+de: Bit 7 = noch nicht gelesen
+en: Bit 7 = not read yet
+fr: Bit 7 = pas encore lu
+
+de: Nächstälterer Brief
+en: Next older letter
+fr: Lettre précédente
+
+de: Inhalt
+en: Content
+fr: Contenu
+
+de: Zeitpunkt
+en: Time
+fr: Moment
+
+de: Nächster Termin
+en: Next event
+fr: Échéance suivante
+
+de: Zustand des Tors
+en: Condition of the gate
+fr: État de la porte
+
+de: Ausgangswert 100 %; bei 0 ist das Tor offen
+en: Starts at 100%; at 0 the gate is open
+fr: Valeur initiale 100 % ; à 0, la porte est ouverte
+
+de: Zustand der Ramme
+en: Condition of the ram
+fr: État du bélier
+
+de: Ausgangswert 100 %; leidet nur durch Pechnasen, 0 = zerstört
+en: Starts at 100%; only damaged by pitch shoots, 0 = destroyed
+fr: Valeur initiale 100 % ; abîmé seulement par les mâchicoulis, 0 = détruit
+
+de: Lage des Tors innen
+en: Position of the gate inside
+fr: Position de la porte, intérieur
+
+de: Lage des Tors außen
+en: Position of the gate outside
+fr: Position de la porte, extérieur
+
+de: Bewegung der dargestellten Truppen
+en: Movement of the troops shown
+fr: Mouvement des troupes affichées
+
+de: Nur bei geöffneter Stadtansicht
+en: Only with the town view open
+fr: Seulement si la vue de la ville est ouverte
+
+de: Sammelpunkt
+en: Assembly point
+fr: Point de rassemblement
+
+de: Schritte bis zum Abzug
+en: Steps until withdrawal
+fr: Pas jusqu'au retrait
+
+de: Zählt nach dem Kampf herunter
+en: Counts down after the battle
+fr: Décompte après le combat
+
+de: Schritte der Plünderung
+en: Steps of the plundering
+fr: Pas du pillage
+
+de: Ziel der Angreifer
+en: Target of the attackers
+fr: Cible des assaillants
+
+de: Schritte bis zum Kampfbeginn
+en: Steps until the battle begins
+fr: Pas jusqu'au début du combat
+
+de: 256 Schritte = 1 Tag
+en: 256 steps = 1 day
+fr: 256 pas = 1 jour
+
+de: Schritte bis zum Eintreffen
+en: Steps until arrival
+fr: Pas jusqu'à l'arrivée
+
+de: Bilddaten
+en: Image data
+fr: Données d'image
+
+de: Dauer des Anmarschs
+en: Duration of the approach
+fr: Durée de l'approche
+
+de: Dauer der Plünderung
+en: Duration of the plundering
+fr: Durée du pillage
+
+de: Dauer des Abzugs
+en: Duration of the withdrawal
+fr: Durée du retrait
+
+de: Beschossenes Geschütz
+en: Gun under fire
+fr: Pièce prise pour cible
+
+de: Angegriffenes Tor
+en: Attacked gate
+fr: Porte attaquée
+
+de: Zahl der Gruppen
+en: Number of groups
+fr: Nombre de groupes
+
+de: Stadtansicht geöffnet
+en: Town view open
+fr: Vue de la ville ouverte
+
+de: Tor ist offen
+en: Gate is open
+fr: La porte est ouverte
+
+de: Stadt ist gefallen
+en: Town has fallen
+fr: La ville est tombée
+
+de: Dargestellte Truppen
+en: Troops shown
+fr: Troupes affichées
+
+de: Angreifer
+en: Attackers
+fr: Assaillants
+
+de: Verteidiger
+en: Defenders
+fr: Défenseurs
+
+de: Torgeschütze
+en: Gate guns
+fr: Pièces des portes
+
+de: Zwischenwerte des Kampfs
+en: Intermediate values of the battle
+fr: Valeurs intermédiaires du combat
+
+de: Vermutlich Verluste und Ausgangsstärke
+en: Presumably losses and initial strength
+fr: Sans doute pertes et force initiale
+
+de: Geschütze am Tor
+en: Guns at the gate
+fr: Pièces à la porte
+
+de: Lage am Tor
+en: Position at the gate
+fr: Position à la porte
+
+de: Bildzeiger
+en: Image pointer
+fr: Pointeur d'image
+
+de: Ausgewählte Truppe
+en: Selected troop
+fr: Troupe choisie
+
+de: Kampfstärke der Angreifer
+en: Fighting strength of the attackers
+fr: Force de combat des assaillants
+
+de: Zuletzt berechnet
+en: Last calculated
+fr: Dernier calcul
+
+de: Kampfstärke der Verteidiger
+en: Fighting strength of the defenders
+fr: Force de combat des défenseurs
+
+de: Zuletzt berechnet, mit Geschützen
+en: Last calculated, including guns
+fr: Dernier calcul, pièces comprises
+
+de: Beginn
+en: Start
+fr: Début
+
+de: Weg der Angreifer
+en: Path of the attackers
+fr: Trajet des assaillants
+
+de: Weg der Ramme
+en: Path of the ram
+fr: Trajet du bélier
+
+de: Größe der Darstellung
+en: Size of the display
+fr: Taille de l'affichage
+
+de: Zahl der Angreifer durch 6, zwischen 1 und 6
+en: Number of attackers divided by 6, between 1 and 6
+fr: Nombre d'assaillants divisé par 6, entre 1 et 6
+
+de: Bild- und Tonzeiger
+en: Image and sound pointers
+fr: Pointeurs d'image et de son
+
+de: Zeit der Stadtansicht
+en: Time of the town view
+fr: Temps de la vue de la ville
+
+de: Ausgang schon gemeldet
+en: Outcome already reported
+fr: Issue déjà annoncée
+
+de: Hilfswerte
+en: Auxiliary values
+fr: Valeurs auxiliaires
+
+de: Angebrochenes Pech
+en: Opened pitch
+fr: Poix entamée
+
+de: In 1/256 Rohmenge
+en: In 1/256 of the raw amount
+fr: En 1/256 de la quantité brute
+
+de: Unbekannter Termin
+en: Unknown event
+fr: Échéance inconnue
+
+de: Grundtermin
+en: Basic date
+fr: Date de base
+
+de: Rohwert; 200 = 1 Fass
+en: Raw value; 200 = 1 barrel
+fr: Valeur brute ; 200 = 1 tonneau
+
+de: Schuldner
+en: Debtor
+fr: Débiteur
+
+de: Gläubiger
+en: Creditor
+fr: Créancier
+
+de: Tagesabschluss
+en: End of the day
+fr: Clôture du jour
+
+de: Zähler 1
+en: Counter 1
+fr: Compteur 1
+
+de: Zähler 2
+en: Counter 2
+fr: Compteur 2
+
+de: Zähler 3
+en: Counter 3
+fr: Compteur 3
+
+de: Vorgabewert 1
+en: Default value 1
+fr: Valeur prédéfinie 1
+
+de: Vorgabewert 2
+en: Default value 2
+fr: Valeur prédéfinie 2
+
+de: Startwert
+en: Starting value
+fr: Valeur de départ
+
+de: Beschuldigter
+en: Accused
+fr: Accusé
+
+de: Stadt der Tat
+en: Town of the crime
+fr: Ville du délit
+
+de: Geschädigter
+en: Victim
+fr: Victime
+
+de: Stadt des Gerichts
+en: Town of the court
+fr: Ville du tribunal
+
+de: Tatzeit
+en: Time of the crime
+fr: Moment du délit
+
+de: Art der Tat
+en: Type of crime
+fr: Type de délit
+
+de: Stand der Ermittlung
+en: State of the investigation
+fr: État de l'enquête
+
+de: Zufallswert für den Ausgang
+en: Random value for the outcome
+fr: Valeur aléatoire pour l'issue
+
+de: Zufallswert für die Strafe
+en: Random value for the penalty
+fr: Valeur aléatoire pour la peine
+
+de: Einzelheit für die Briefe
+en: Detail for the letters
+fr: Détail pour les lettres
+
+de: Prüfung der Werftqualität
+en: Check of the shipyard quality
+fr: Vérification de la qualité du chantier
+
+de: Stadtfest
+en: Town celebration
+fr: Fête de la ville
+
+de: Gäste
+en: Guests
+fr: Invités
+
+de: Kapitäne ergänzen
+en: Add captains
+fr: Ajouter des capitaines
+
+de: Zähler 4
+en: Counter 4
+fr: Compteur 4
+
+de: Missernte
+en: Crop failure
+fr: Mauvaise récolte
+
+de: Dauer in Tagen
+en: Duration in days
+fr: Durée en jours
+
+de: Gute Ernte
+en: Good harvest
+fr: Bonne récolte
+
+de: Schiffsversteigerung
+en: Ship auction
+fr: Vente aux enchères de navires
+
+de: Los 1
+en: Lot 1
+fr: Lot 1
+
+de: Schiffsnummer; mit Bit 15 ein Gebäude
+en: Ship number; with bit 15 a building
+fr: Numéro de navire ; avec le bit 15, un bâtiment
+
+de: Los 2
+en: Lot 2
+fr: Lot 2
+
+de: 65535 = keines
+en: 65535 = none
+fr: 65535 = aucun
+
+de: Los 3
+en: Lot 3
+fr: Lot 3
+
+de: Gebot
+en: Bid
+fr: Enchère
+
+de: Mindestgebot
+en: Minimum bid
+fr: Enchère minimale
+
+de: Höchstbietender
+en: Highest bidder
+fr: Meilleur enchérisseur
+
+de: Schiffsneubau eines Computer-Händlers
+en: New ship construction of a computer merchant
+fr: Construction de navire d'un marchand de l'ordinateur
+
+de: Bereits geprüfte Städte
+en: Towns already checked
+fr: Villes déjà vérifiées
+
+de: Verbleibende Versuche
+en: Remaining attempts
+fr: Essais restants
+
+de: Tage zwischen den Versuchen
+en: Days between the attempts
+fr: Jours entre les essais
+
+de: Landtransport
+en: Overland transport
+fr: Transport terrestre
+
+de: Verlust bei einem Überfall
+en: Loss in a raid
+fr: Perte lors d'une attaque
+
+de: Prozent mal 2; Bit 0 = Händler bekommt Nachrichten
+en: Per cent times 2; bit 0 = merchant receives messages
+fr: Pour cent fois 2 ; bit 0 = le marchand reçoit des messages
+
+de: Abschnitt der Reise
+en: Section of the journey
+fr: Étape du voyage
+
+de: Fortschritt des Abschnitts
+en: Progress of the section
+fr: Progression de l'étape
+
+de: Von 0 bis 255
+en: From 0 to 255
+fr: De 0 à 255
+
+de: Wetter
+en: Weather
+fr: Météo
+
+de: Prüfung der Siegbedingung
+en: Check of the victory condition
+fr: Vérification de la condition de victoire
+
+de: Siegbedingung
+en: Victory condition
+fr: Condition de victoire
+
+de: Nummer 1 bis 6
+en: Number 1 to 6
+fr: Numéro 1 à 6
+
+de: Zeitvorgabe
+en: Time limit
+fr: Limite de temps
+
+de: Nummer 0 bis 18
+en: Number 0 to 18
+fr: Numéro 0 à 18
+
+de: Einbruch
+en: Burglary
+fr: Cambriolage
+
+de: Stärke
+en: Strength
+fr: Force
+
+de: Auftraggeber
+en: Client
+fr: Commanditaire
+
+de: Bezahlung
+en: Payment
+fr: Paiement
+
+de: Ankunft bis
+en: Arrival by
+fr: Arrivée avant le
+
+de: Lieferauftrag
+en: Delivery order
+fr: Commande de livraison
+
+de: Auftraggeber (Nachname)
+en: Client (surname)
+fr: Commanditaire (nom)
+
+de: Auftraggeber (Vorname)
+en: Client (first name)
+fr: Commanditaire (prénom)
+
+de: Restmenge
+en: Remaining amount
+fr: Quantité restante
+
+de: Lieferant
+en: Supplier
+fr: Fournisseur
+
+de: Fester Vertrag
+en: Fixed contract
+fr: Contrat ferme
+
+de: Ungleich 0: Versäumen kostet mehr Zuverlässigkeit
+en: Not 0: failure costs more reliability
+fr: Différent de 0 : un manquement coûte plus de fiabilité
+
+de: Expedition
+en: Expedition
+fr: Expédition
+
+de: 65535 vor dem Auslaufen, danach 4
+en: 65535 before departure, then 4
+fr: 65535 avant le départ, puis 4
+
+de: Abfahrt
+en: Departure
+fr: Départ
+
+de: Angabe 1
+en: Value 1
+fr: Donnée 1
+
+de: Angabe 2
+en: Value 2
+fr: Donnée 2
+
+de: Handelsangebot unter Mitspielern
+en: Trade offer among players
+fr: Offre commerciale entre joueurs
+
+de: Nummer des Angebots
+en: Number of the offer
+fr: Numéro de l'offre
+
+de: Anbieter
+en: Offering party
+fr: Offrant
+
+de: Empfänger
+en: Recipient
+fr: Destinataire
+
+de: Wechsel des Mitspielers
+en: Change of player
+fr: Changement de joueur
+
+de: Zeitpunkt der Runde
+en: Time of the round
+fr: Moment du tour
+
+de: Alter des Ehepartners in Tagen
+en: Age of the spouse in days
+fr: Âge du conjoint en jours
+
+de: Mitgift: Waren an Bord
+en: Dowry: goods on board
+fr: Dot : marchandises à bord
+
+de: Zwei Warennummern zu je 4 Bit; die Bits 0 und 1 bestimmen auch die Zahl der Matrosen
+en: Two goods numbers of 4 bits each; bits 0 and 1 also determine the number of sailors
+fr: Deux numéros de marchandise de 4 bits ; les bits 0 et 1 déterminent aussi le nombre de marins
+
+de: Vorname des Ehepartners
+en: First name of the spouse
+fr: Prénom du conjoint
+
+de: Nachname des Ehepartners
+en: Surname of the spouse
+fr: Nom du conjoint
+
+de: Heimat des Ehepartners
+en: Home of the spouse
+fr: Origine du conjoint
+
+de: Ansehensbonus
+en: Reputation bonus
+fr: Bonus de prestige
+
+de: Abzug beim Zustand des Mitgiftschiffs
+en: Deduction from the condition of the dowry ship
+fr: Déduction sur l'état du navire de la dot
+
+de: Heiratsvermittler
+en: Marriage broker
+fr: Entremetteur
+
+de: Zufallswert für die Heimat
+en: Random value for the home
+fr: Valeur aléatoire pour l'origine
+
+de: Zufallswert für den Vornamen
+en: Random value for the first name
+fr: Valeur aléatoire pour le prénom
+
+de: Zufallswert für den Nachnamen
+en: Random value for the surname
+fr: Valeur aléatoire pour le nom
+
+de: 1 bis 8
+en: 1 to 8
+fr: 1 à 8
+
+de: Heiratsangebot
+en: Marriage offer
+fr: Offre de mariage
+
+de: Vermittlungskosten
+en: Broker's fee
+fr: Frais d'entremise
+
+de: Heimat
+en: Home
+fr: Origine
+
+de: Firmenanteil
+en: Company share
+fr: Part de société
+
+de: Letzter Verkauf
+en: Last sale
+fr: Dernière vente
+
+de: Firmenwert beim letzten Termin
+en: Company value at the last date
+fr: Valeur de la société à la dernière échéance
+
+de: 255 = am Markt
+en: 255 = on the market
+fr: 255 = sur le marché
+
+de: Anteil in Prozent
+en: Share in per cent
+fr: Part en pour cent
+
+de: Handelbar
+en: Tradable
+fr: Négociable
+
+de: Wird nur auf 0 gesetzt
+en: Only set to 0
+fr: Seulement mis à 0
+
+de: Kreditangebote erneuern
+en: Renew loan offers
+fr: Renouveler les offres de prêt
+
+de: Nächste Stadt
+en: Next town
+fr: Ville suivante
+
+de: Matrosen ergänzen
+en: Add sailors
+fr: Ajouter des marins
+
+de: Zeiger auf die Auftragsart
+en: Pointer to the type of mission
+fr: Pointeur vers le type de mission
+
+de: Zeiger auf die Auftragsdaten
+en: Pointer to the mission data
+fr: Pointeur vers les données de la mission
+
+de: Seuche
+en: Epidemic
+fr: Épidémie
+
+de: Abstand der Schritte
+en: Interval of the steps
+fr: Intervalle des pas
+
+de: Wechselt viermal reihum; 256 = 1 Tag
+en: Alternates four times in turn; 256 = 1 day
+fr: Alterne quatre fois à tour de rôle ; 256 = 1 jour
+
+de: Ende
+en: End
+fr: Fin
+
+de: Opfer am laufenden Tag
+en: Victims today
+fr: Victimes du jour
+
+de: Opfer insgesamt
+en: Victims in total
+fr: Victimes au total
+
+de: Ausbruch
+en: Outbreak
+fr: Déclenchement
+
+de: Bisher verbrannte Gebäude
+en: Buildings burnt so far
+fr: Bâtiments brûlés à ce jour
+
+de: Vorgesehene Gebäude
+en: Intended buildings
+fr: Bâtiments prévus
+
+de: Aktion der Stadt
+en: Action of the town
+fr: Action de la ville
+
+de: Prüfung am
+en: Check on
+fr: Vérification le
+
+de: Frühere Grundsteuer
+en: Previous land tax
+fr: Taxe foncière précédente
+
+de: Wird danach wieder eingesetzt; 65535 = keine
+en: Restored afterwards; 65535 = none
+fr: Rétablie ensuite ; 65535 = aucune
+
+de: Resttage
+en: Remaining days
+fr: Jours restants
+
+de: Tage bis zur nächsten Stufe
+en: Days until the next level
+fr: Jours jusqu'au niveau suivant
+
+de: Vergleichswert des Händlers
+en: Comparison value of the merchant
+fr: Valeur de comparaison du marchand
+
+de: Stadtentwicklung
+en: Town development
+fr: Développement de la ville
+
+de: 255 = frei
+en: 255 = free
+fr: 255 = libre
+
+de: Stand je Stadt
+en: State per town
+fr: État par ville
+
+de: Bewerber
+en: Candidate
+fr: Candidat
+
+de: Stimmen des laufenden Wahlgangs
+en: Votes of the current ballot
+fr: Voix du tour en cours
+
+de: Spieler mit abgegebener Stimme
+en: Players who have voted
+fr: Joueurs ayant voté
+
+de: Ein Bit je Spieler
+en: One bit per player
+fr: Un bit par joueur
+
+de: Wahlgang
+en: Ballot
+fr: Tour de scrutin
+
+de: Hansetag
+en: Hanse Day
+fr: Réunion de la Hanse
+
+de: Tagungsort
+en: Meeting place
+fr: Lieu de réunion
+
+de: Einzelheit des Antrags
+en: Detail of the motion
+fr: Détail de la motion
+
+de: Offene Stimmen dafür
+en: Open votes in favour
+fr: Voix ouvertes pour
+
+de: Offene Stimmen dagegen
+en: Open votes against
+fr: Voix ouvertes contre
+
+de: Stimmen dafür
+en: Votes in favour
+fr: Voix pour
+
+de: Stimmen dagegen
+en: Votes against
+fr: Voix contre
+
+de: Runde
+en: Round
+fr: Tour
+
+de: Restliche Runden
+en: Remaining rounds
+fr: Tours restants
+
+de: Angebote der Stadt erneuern
+en: Renew offers of the town
+fr: Renouveler les offres de la ville
+
+de: Nächster Listenplatz
+en: Next list position
+fr: Place suivante de la liste
+
+de: Schrittweite
+en: Step size
+fr: Pas
+
+de: Teilnehmer
+en: Participants
+fr: Participants
+
+de: 255 = keiner
+en: 255 = none
+fr: 255 = aucun
+
+de: Gebildete Flotte
+en: Fleet formed
+fr: Flotte formée
+
+de: Blockade
+en: Blockade
+fr: Blocus
+
+de: Feuer an einem Turm
+en: Fire at a tower
+fr: Incendie d'une tour
+
+de: Schaden
+en: Damage
+fr: Dégâts
+
+de: Neu ausgebrochen
+en: Broke out again
+fr: Nouveau départ de feu
+
+de: Feuer durch Belagerung
+en: Fire caused by a siege
+fr: Incendie dû au siège
+
+de: Abschied eines Kapitäns
+en: Departure of a captain
+fr: Départ d'un capitaine
+
+de: Abwerbung eines Kapitäns
+en: A captain is lured away
+fr: Débauchage d'un capitaine
+
+de: Angebot
+en: Offer
+fr: Offre
+
+de: Abwerbender Händler
+en: Merchant luring him away
+fr: Marchand qui débauche
+
+de: Kapitän wird wieder frei
+en: Captain becomes free again
+fr: Le capitaine redevient libre
+
+de: Neues Kontor eines Computer-Händlers
+en: New trading office of a computer merchant
+fr: Nouveau comptoir d'un marchand de l'ordinateur
+
+de: Neues Schiff eines Computer-Händlers
+en: New ship of a computer merchant
+fr: Nouveau navire d'un marchand de l'ordinateur
+
+de: Neuer Betrieb eines Computer-Händlers
+en: New business of a computer merchant
+fr: Nouvelle entreprise d'un marchand de l'ordinateur
+
+de: Grenzwert 1
+en: Limit 1
+fr: Limite 1
+
+de: Grenzwert 2
+en: Limit 2
+fr: Limite 2
+
+de: Letzte Prüfung
+en: Last check
+fr: Dernière vérification
+
+de: Gebot eines Mitspielers
+en: Bid of another player
+fr: Enchère d'un autre joueur
+
+de: Nummer des Termins der Versteigerung
+en: Number of the auction event
+fr: Numéro de l'échéance de la vente
+
+de: Los
+en: Lot
+fr: Lot
+
+de: Wie bei der Versteigerung
+en: As in the auction
+fr: Comme pour la vente aux enchères
+
+de: Bieter
+en: Bidder
+fr: Enchérisseur
+
+de: 0 Sondersteuer, 1 Stadtmauer, 2 Stadtwache, 3 Kopfsteuer
+en: 0 extra tax, 1 town wall, 2 town watch, 3 tax per head
+fr: 0 taxe spéciale, 1 remparts, 2 garde de la ville, 3 impôt par tête
+
+de: Noch offene Ja-Stimmen
+en: Yes votes still open
+fr: Voix pour encore ouvertes
+
+de: Noch offene Nein-Stimmen
+en: No votes still open
+fr: Voix contre encore ouvertes
+
+de: Abgegebene Ja-Stimmen
+en: Yes votes cast
+fr: Voix pour exprimées
+
+de: Abgegebene Nein-Stimmen
+en: No votes cast
+fr: Voix contre exprimées
+
+de: Einzelheit 1 des Antrags
+en: Detail 1 of the motion
+fr: Détail 1 de la motion
+
+de: Zum Beispiel die verlangte Zahl der Wachen
+en: For example the number of guards requested
+fr: Par exemple le nombre de gardes demandé
+
+de: Einzelheit 2 des Antrags
+en: Detail 2 of the motion
+fr: Détail 2 de la motion
+
+de: Weitere Einzelheit
+en: Further detail
+fr: Autre détail
+
+de: Geldverleiher
+en: Lender
+fr: Prêteur
+
+de: Schon versorgte Geldverleiher
+en: Lenders already supplied
+fr: Prêteurs déjà pourvus
+
+de: 1 = erster, 256 = zweiter
+en: 1 = first, 256 = second
+fr: 1 = premier, 256 = deuxième
+
+de: Zuletzt geprüft
+en: Last checked
+fr: Vérifié en dernier
+
+de: Anlass für einen Hansetag
+en: Reason for a Hanse Day
+fr: Motif d'une réunion de la Hanse
+
+de: Ereignis am
+en: Occurrence on
+fr: Événement le
+
+de: Einzelheit 1
+en: Detail 1
+fr: Détail 1
+
+de: Bedeutung je nach Art
+en: Meaning depends on the type
+fr: La signification dépend du type
+
+de: Einzelheit 2
+en: Detail 2
+fr: Détail 2
+
+de: Einzelheit 3
+en: Detail 3
+fr: Détail 3
+
+de: Sondersteuer einziehen
+en: Collect extra tax
+fr: Percevoir la taxe spéciale
+
+de: Summe
+en: Total
+fr: Total
+
+de: Aufgabe des Eldermanns
+en: Task of the Alderman
+fr: Tâche de l'échevin
+
+de: 0 Stadtgründung, 1 Landweg, 2 Pirat, 3 Piratennest, 4 Notversorgung, 5 hinfällig
+en: 0 founding a town, 1 overland route, 2 pirate, 3 pirate hideout, 4 emergency supply, 5 void
+fr: 0 fondation de ville, 1 route terrestre, 2 pirate, 3 repaire de pirates, 4 secours, 5 annulée
+
+de: Wochen im Angebot
+en: Weeks on offer
+fr: Semaines de validité
+
+de: Bedeutung je nach Art, zum Beispiel eine Stadt
+en: Meaning depends on the type, for example a town
+fr: La signification dépend du type, par exemple une ville
+
+de: Einzelheit 4
+en: Detail 4
+fr: Détail 4
+
+de: Einzelheit 5
+en: Detail 5
+fr: Détail 5
+
+de: Bei einer Stadtgründung der neue Ort
+en: The new place when founding a town
+fr: Le nouveau lieu pour une fondation de ville
+
+de: Gewöhnlicher Einbruch
+en: Ordinary burglary
+fr: Cambriolage ordinaire
+
+de: Hansische Kriegsflotte
+en: War fleet of the Hanse
+fr: Flotte de guerre de la Hanse
+
+de: Gesuchter Pirat (Vorname)
+en: Wanted pirate (first name)
+fr: Pirate recherché (prénom)
+
+de: Gesuchter Pirat (Nachname)
+en: Wanted pirate (surname)
+fr: Pirate recherché (nom)
+
+de: Vorgabewert
+en: Default value
+fr: Valeur prédéfinie
+
+de: Hafen wird eisfrei
+en: Harbour becomes free of ice
+fr: Le port se libère des glaces
+
+de: Hausversteigerung
+en: House auction
+fr: Vente aux enchères de maisons
+
+de: Gebäudenummer mit Bit 15
+en: Building number with bit 15
+fr: Numéro de bâtiment avec le bit 15
+
+de: Ende eines Stadtverbots
+en: End of a ban from a town
+fr: Fin d'une interdiction de ville
+
+de: Entscheidung über ein Denkmal
+en: Decision on a monument
+fr: Décision sur un monument
+
+de: Selbsttätiger Mauerausbau
+en: Automatic wall extension
+fr: Agrandissement automatique des remparts
+
+de: Folgeeintrag
+en: Following entry
+fr: Entrée suivante
+
+de: Neues Schiff
+en: New ship
+fr: Nouveau navire
+
+de: Reparatur beginnt
+en: Repair begins
+fr: Début de la réparation
+
+de: Zustand in Prozent
+en: Condition in per cent
+fr: État en pour cent
+
+de: Rechnung
+en: Bill
+fr: Facture
+
+de: Reparatur abgelehnt
+en: Repair refused
+fr: Réparation refusée
+
+de: Vereinbarter Preis
+en: Agreed price
+fr: Prix convenu
+
+de: 0 = kein Schaden gefunden
+en: 0 = no damage found
+fr: 0 = aucun dégât trouvé
+
+de: Neues Gebäude
+en: New building
+fr: Nouveau bâtiment
+
+de: Gebäudeart
+en: Type of building
+fr: Type de bâtiment
+
+de: Platz in der Gebäudeliste
+en: Position in the building list
+fr: Place dans la liste des bâtiments
+
+de: Kapitän angeheuert
+en: Captain hired
+fr: Capitaine engagé
+
+de: Kapitän geht
+en: Captain leaves
+fr: Le capitaine part
+
+de: Karrierestufe
+en: Career level
+fr: Étape de carrière
+
+de: Neuer Rang
+en: New rank
+fr: Nouveau rang
+
+de: Zu dieser Briefart hat das Spiel keinen Text
+en: The game has no text for this type of letter
+fr: Le jeu n'a pas de texte pour ce type de lettre
+
+de: Autohandel
+en: Automatic trade
+fr: Commerce automatique
+
+de: Schiff oder Konvoi
+en: Ship or convoy
+fr: Navire ou convoi
+
+de: Mit Bit 15 ein Konvoi
+en: With bit 15 a convoy
+fr: Avec le bit 15, un convoi
+
+de: Kapitän (Nachname)
+en: Captain (surname)
+fr: Capitaine (nom)
+
+de: Kapitän (Vorname)
+en: Captain (first name)
+fr: Capitaine (prénom)
+
+de: Gewinn
+en: Profit
+fr: Bénéfice
+
+de: Gute oder schlechte Ernte
+en: Good or bad harvest
+fr: Bonne ou mauvaise récolte
+
+de: Ernte, Chronik
+en: Harvest, chronicle
+fr: Récolte, chronique
+
+de: Anklage
+en: Charge
+fr: Accusation
+
+de: Art des Vorwurfs
+en: Type of charge
+fr: Type d'accusation
+
+de: Betroffene Stadt
+en: Town concerned
+fr: Ville concernée
+
+de: Aufnahme in die Gilde
+en: Admission to the guild
+fr: Admission à la guilde
+
+de: Ruf
+en: Standing
+fr: Réputation
+
+de: Neues Kontor
+en: New trading office
+fr: Nouveau comptoir
+
+de: Umzug
+en: Relocation
+fr: Déménagement
+
+de: Bisherige Stadt
+en: Previous town
+fr: Ville précédente
+
+de: Wochenabrechnung, Löhne
+en: Weekly accounts, wages
+fr: Comptes de la semaine, salaires
+
+de: Heuer der Matrosen
+en: Pay of the sailors
+fr: Solde des marins
+
+de: Löhne in Kontoren und Betrieben
+en: Wages in trading offices and businesses
+fr: Salaires des comptoirs et entreprises
+
+de: Wochenabrechnung, Mieten
+en: Weekly accounts, rents
+fr: Comptes de la semaine, loyers
+
+de: Miete für zusätzliche Lagerräume
+en: Rent for additional storage
+fr: Loyer des stockages supplémentaires
+
+de: Wochenabrechnung
+en: Weekly accounts
+fr: Comptes de la semaine
+
+de: Steuern für Kontore und Betriebe
+en: Taxes for trading offices and businesses
+fr: Taxes des comptoirs et entreprises
+
+de: Grundsteuer für Mietshäuser
+en: Land tax for rented houses
+fr: Taxe foncière des maisons louées
+
+de: Die übrigen Beträge stehen in den beiden zugehörigen Einträgen desselben Tages
+en: The other amounts are in the two related entries of the same day
+fr: Les autres montants figurent dans les deux entrées liées du même jour
+
+de: Kredit wird fällig
+en: Loan is due
+fr: Prêt à échéance
+
+de: Aufgenommen: Jahr
+en: Taken: year
+fr: Reçu : année
+
+de: Aufgenommen: Monat
+en: Taken: month
+fr: Reçu : mois
+
+de: Aufgenommen: Tag
+en: Taken: day
+fr: Reçu : jour
+
+de: Pfändung
+en: Seizure
+fr: Saisie
+
+de: Schiffsname
+en: Ship name
+fr: Nom du navire
+
+de: Mit Schiff
+en: With ship
+fr: Avec navire
+
+de: Reicht nicht aus
+en: Not sufficient
+fr: Insuffisant
+
+de: Neubau gestrichen
+en: New construction cancelled
+fr: Construction annulée
+
+de: Erstattung
+en: Refund
+fr: Remboursement partiel
+
+de: Einbruch gelungen
+en: Burglary successful
+fr: Cambriolage réussi
+
+de: Nachname des Opfers
+en: Surname of the victim
+fr: Nom de la victime
+
+de: Vorname des Opfers
+en: First name of the victim
+fr: Prénom de la victime
+
+de: Vernichtete Ware
+en: Goods destroyed
+fr: Marchandise détruite
+
+de: Beute
+en: Loot
+fr: Butin
+
+de: Vernichtete Menge
+en: Amount destroyed
+fr: Quantité détruite
+
+de: Einbruch misslungen
+en: Burglary failed
+fr: Cambriolage raté
+
+de: Reisender kommt an Bord
+en: Traveller comes on board
+fr: Le voyageur monte à bord
+
+de: Reisender ist angekommen
+en: Traveller has arrived
+fr: Le voyageur est arrivé
+
+de: Wortlaut
+en: Wording
+fr: Formulation
+
+de: Nummer der Textfassung
+en: Number of the version of the text
+fr: Numéro de la version du texte
+
+de: Angekommen in
+en: Arrived in
+fr: Arrivé à
+
+de: Anklage, Einzelheiten
+en: Charge, details
+fr: Accusation, détails
+
+de: Je nach Art stattdessen der Name des Opfers
+en: Depending on the type, the name of the victim instead
+fr: Selon le type, le nom de la victime à la place
+
+de: Frist: Tag im Jahr
+en: Deadline: day of the year
+fr: Délai : jour de l'année
+
+de: Schiff gesunken
+en: Ship sunk
+fr: Navire coulé
+
+de: Vorname des Kapitäns
+en: First name of the captain
+fr: Prénom du capitaine
+
+de: Nachname des Kapitäns
+en: Surname of the captain
+fr: Nom du capitaine
+
+de: Fortsetzung im Folgeeintrag
+en: Continued in the following entry
+fr: Suite dans l'entrée suivante
+
+de: Expedition, Entdeckung
+en: Expedition, discovery
+fr: Expédition, découverte
+
+de: Expedition zu Ende
+en: Expedition over
+fr: Expédition terminée
+
+de: Handelsangebot erhalten
+en: Trade offer received
+fr: Offre commerciale reçue
+
+de: Handelsangebot verschickt
+en: Trade offer sent
+fr: Offre commerciale envoyée
+
+de: In das Kontor eingebrochen
+en: Break-in at the trading office
+fr: Cambriolage du comptoir
+
+de: Gestohlen
+en: Stolen
+fr: Volé
+
+de: Heiratsvermittler, erster Brief
+en: Marriage broker, first letter
+fr: Entremetteur, première lettre
+
+de: Vorname des Vermittlers
+en: First name of the broker
+fr: Prénom de l'entremetteur
+
+de: Nachname des Vermittlers
+en: Surname of the broker
+fr: Nom de l'entremetteur
+
+de: Heiratsvermittler, zweiter Brief
+en: Marriage broker, second letter
+fr: Entremetteur, deuxième lettre
+
+de: Mitgift
+en: Dowry
+fr: Dot
+
+de: Antwort
+en: Answer
+fr: Réponse
+
+de: Heirat
+en: Marriage
+fr: Mariage
+
+de: Heimat des Händlers
+en: Home of the merchant
+fr: Origine du marchand
+
+de: Alter und Heimat
+en: Age and home
+fr: Âge et origine
+
+de: Schiffstyp 1
+en: Type of ship 1
+fr: Type de navire 1
+
+de: Schiffstyp 2
+en: Type of ship 2
+fr: Type de navire 2
+
+de: Ladung 1
+en: Cargo 1
+fr: Cargaison 1
+
+de: Ladung 2
+en: Cargo 2
+fr: Cargaison 2
+
+de: Kredit zurückgezahlt
+en: Loan repaid
+fr: Prêt remboursé
+
+de: Vergeben: Jahr
+en: Granted: year
+fr: Accordé : année
+
+de: Vergeben: Monat
+en: Granted: month
+fr: Accordé : mois
+
+de: Vergeben: Tag
+en: Granted: day
+fr: Accordé : jour
+
+de: Dividende
+en: Dividend
+fr: Dividende
+
+de: Anteile in Prozent
+en: Shares in per cent
+fr: Parts en pour cent
+
+de: Änderung des Firmenwerts
+en: Change of the company value
+fr: Variation de la valeur de la société
+
+de: Keine Dividende gezahlt
+en: No dividend paid
+fr: Aucun dividende versé
+
+de: Betrag 1
+en: Amount 1
+fr: Montant 1
+
+de: Betrag 2
+en: Amount 2
+fr: Montant 2
+
+de: Seeschlacht, Verlauf
+en: Naval battle, course
+fr: Bataille navale, déroulement
+
+de: Zeiger auf den Text
+en: Pointer to the text
+fr: Pointeur vers le texte
+
+de: Länge des Textes
+en: Length of the text
+fr: Longueur du texte
+
+de: Seeschlacht
+en: Naval battle
+fr: Bataille navale
+
+de: Ausgang
+en: Outcome
+fr: Issue
+
+de: Vorname des Piraten
+en: First name of the pirate
+fr: Prénom du pirate
+
+de: Nachname des Piraten
+en: Surname of the pirate
+fr: Nom du pirate
+
+de: Antwort kam zu spät
+en: Answer came too late
+fr: Réponse arrivée trop tard
+
+de: Schiff versteigert
+en: Ship auctioned
+fr: Navire vendu aux enchères
+
+de: Vorname des Käufers
+en: First name of the buyer
+fr: Prénom de l'acheteur
+
+de: Nachname des Käufers
+en: Surname of the buyer
+fr: Nom de l'acheteur
+
+de: Erlös
+en: Proceeds
+fr: Produit de la vente
+
+de: Gebühr
+en: Fee
+fr: Frais
+
+de: Eigenes Schiff ersteigert
+en: Own ship bought at auction
+fr: Votre propre navire acheté aux enchères
+
+de: Schiff nicht versteigert
+en: Ship not auctioned
+fr: Navire non vendu
+
+de: Beitrag zur Stadtmauer
+en: Contribution to the town wall
+fr: Contribution aux remparts
+
+de: Nachname des Bürgermeisters
+en: Surname of the Lord Mayor
+fr: Nom du maire
+
+de: Vorname des Bürgermeisters
+en: First name of the Lord Mayor
+fr: Prénom du maire
+
+de: Anteil eines Piraten
+en: A pirate's share
+fr: Part d'un pirate
+
+de: Das untere Byte dient auch als Schiffstyp
+en: The lower byte also serves as type of ship
+fr: L'octet inférieur sert aussi de type de navire
+
+de: Geleitprämie
+en: Escort bonus
+fr: Prime d'escorte
+
+de: Geleit bezahlt
+en: Escort paid
+fr: Escorte payée
+
+de: Hochzeitstermin
+en: Wedding date
+fr: Date du mariage
+
+de: Schiff auf Expedition verloren
+en: Ship lost on expedition
+fr: Navire perdu en expédition
+
+de: Prämie für die Stadtmauer
+en: Bonus for the town wall
+fr: Prime pour les remparts
+
+de: Belagerungssteuer
+en: Siege tax
+fr: Taxe de siège
+
+de: Belagerung zu Ende
+en: Siege over
+fr: Siège terminé
+
+de: Piratenangriff abgewehrt
+en: Pirate attack repelled
+fr: Attaque de pirates repoussée
+
+de: Piratenangriff verloren
+en: Pirate attack lost
+fr: Attaque de pirates perdue
+
+de: Auslieger abgezogen
+en: Outrigger withdrawn
+fr: Navire loué retiré
+
+de: Öffentlicher Auftrag
+en: Public mission
+fr: Mission publique
+
+de: Amtlicher Auftrag
+en: Official mission
+fr: Mission officielle
+
+de: Persönlicher Auftrag
+en: Personal mission
+fr: Mission personnelle
+
+de: Selbsttätiger Auftrag
+en: Automatic mission
+fr: Mission automatique
+
+de: Unsichtbarer Auftrag
+en: Invisible mission
+fr: Mission invisible
+
+de: Piratenjagd
+en: Pirate hunt
+fr: Chasse aux pirates
+
+de: Vorname des Eldermanns
+en: First name of the Alderman
+fr: Prénom de l'échevin
+
+de: Nachname des Eldermanns
+en: Surname of the Alderman
+fr: Nom de l'échevin
+
+de: Piratenjagd zu Ende
+en: Pirate hunt over
+fr: Chasse aux pirates terminée
+
+de: Belohnung
+en: Reward
+fr: Récompense
+
+de: Plünderung
+en: Plundering
+fr: Pillage
+
+de: Reisender eines Auftrags
+en: Traveller of a mission
+fr: Voyageur d'une mission
+
+de: Neue Schatzkarte
+en: New treasure map
+fr: Nouvelle carte au trésor
+
+de: Schatzkarte
+en: Treasure map
+fr: Carte au trésor
+
+de: Brief zur Wahl
+en: Letter about the election
+fr: Lettre sur l'élection
+
+de: Aufruf zum Boykott
+en: Call for a boycott
+fr: Appel à l'embargo
+
+de: Treffpunkt
+en: Meeting point
+fr: Point de rencontre
+
+de: Anteil am Sold
+en: Share of the pay
+fr: Part de la solde
+
+de: Freispruch
+en: Acquittal
+fr: Acquittement
+
+de: Nachname des Klägers
+en: Surname of the plaintiff
+fr: Nom du plaignant
+
+de: Vorname des Klägers
+en: First name of the plaintiff
+fr: Prénom du plaignant
+
+de: Urteil
+en: Verdict
+fr: Jugement
+
+de: Strafe
+en: Penalty
+fr: Peine
+
+de: Stadt der Tat oder Nachname des Opfers
+en: Town of the crime or surname of the victim
+fr: Ville du délit ou nom de la victime
+
+de: Boykott versäumt
+en: Boycott missed
+fr: Embargo manqué
+
+de: Kapitän will mehr Lohn
+en: Captain wants higher wages
+fr: Le capitaine veut un meilleur salaire
+
+de: Neuer Tageslohn
+en: New daily wages
+fr: Nouveau salaire journalier
+
+de: Kapitän lehnt ab
+en: Captain declines
+fr: Le capitaine refuse
+
+de: Angebot zu niedrig
+en: Offer too low
+fr: Offre trop basse
+
+de: Kapitän kündigt
+en: Captain resigns
+fr: Le capitaine démissionne
+
+de: Kapitän nimmt an
+en: Captain accepts
+fr: Le capitaine accepte
+
+de: Kapitän hört aus Altersgründen auf
+en: Captain retires because of his age
+fr: Le capitaine se retire en raison de son âge
+
+de: Belagerung beginnt
+en: Siege begins
+fr: Début du siège
+
+de: Söldner
+en: Mercenaries
+fr: Mercenaires
+
+de: Pirat besiegt
+en: Pirate defeated
+fr: Pirate vaincu
+
+de: Pirat (Vorname)
+en: Pirate (first name)
+fr: Pirate (prénom)
+
+de: Nummer in der Namensliste
+en: Number in the name list
+fr: Numéro dans la liste des noms
+
+de: Pirat (Nachname)
+en: Pirate (surname)
+fr: Pirate (nom)
+
+de: Schiff des Piraten
+en: Ship of the pirate
+fr: Navire du pirate
+
+de: Der Platz kann inzwischen neu belegt sein
+en: The slot may have been reassigned since
+fr: La place peut avoir été réattribuée depuis
+
+de: Siegreiches Schiff
+en: Victorious ship
+fr: Navire victorieux
+
+de: Stimmen des Siegers
+en: Votes of the winner
+fr: Voix du vainqueur
+
+de: Alle Stimmen
+en: All votes
+fr: Toutes les voix
+
+de: Neue Welt entdeckt
+en: New World discovered
+fr: Nouveau Monde découvert
+
+de: Großbrand
+en: Great fire
+fr: Grand incendie
+
+de: Lieferung erfüllt
+en: Delivery completed
+fr: Livraison effectuée
+
+de: Prämie
+en: Bonus
+fr: Prime
+
+de: Lieferung nicht erfüllt
+en: Delivery not completed
+fr: Livraison non effectuée
+
+de: Ende des Boykotts
+en: End of the boycott
+fr: Fin de l'embargo
+
+de: Schiff ersteigert
+en: Ship bought at auction
+fr: Navire acheté aux enchères
+
+de: Nachname des Verkäufers
+en: Surname of the seller
+fr: Nom du vendeur
+
+de: Vorname des Verkäufers
+en: First name of the seller
+fr: Prénom du vendeur
+
+de: Kein Aufstieg, Vermögen fehlt
+en: No promotion, wealth too low
+fr: Pas de promotion, fortune insuffisante
+
+de: Bisheriger Rang
+en: Previous rank
+fr: Rang précédent
+
+de: Kein Aufstieg, Ansehen fehlt
+en: No promotion, reputation too low
+fr: Pas de promotion, prestige insuffisant
+
+de: Kontor gebaut
+en: Trading office built
+fr: Comptoir construit
+
+de: Kontor ausgebaut
+en: Trading office extended
+fr: Comptoir agrandi
+
+de: Lagerraum in Last
+en: Storage in loads
+fr: Stockage en boisseaux
+
+de: Dividende gezahlt
+en: Dividend paid
+fr: Dividende versé
+
+de: Nachname des Inhabers
+en: Surname of the owner
+fr: Nom du propriétaire
+
+de: 255 = niemand
+en: 255 = nobody
+fr: 255 = personne
+
+de: Vorname des Inhabers
+en: First name of the owner
+fr: Prénom du propriétaire
+
+de: Wertzuwachs, oberer Teil
+en: Increase in value, upper part
+fr: Hausse de valeur, partie haute
+
+de: Mal 65.536, dazu der untere Teil
+en: Times 65,536, plus the lower part
+fr: Fois 65 536, plus la partie basse
+
+de: Wertzuwachs, unterer Teil
+en: Increase in value, lower part
+fr: Hausse de valeur, partie basse
+
+de: Handel der Expedition
+en: Trade of the expedition
+fr: Commerce de l'expédition
+
+de: Landesfürst bittet um Warenkredit
+en: Prince asks for a goods credit
+fr: Le prince demande un crédit en marchandises
+
+de: Vorname des Fürsten
+en: First name of the prince
+fr: Prénom du prince
+
+de: Nachname des Fürsten
+en: Surname of the prince
+fr: Nom du prince
+
+de: Warenkredit angenommen
+en: Goods credit accepted
+fr: Crédit en marchandises accepté
+
+de: Wagen angekommen
+en: Cart arrived
+fr: Chariot arrivé
+
+de: Wagen umgekehrt
+en: Cart turned back
+fr: Chariot revenu
+
+de: Wagen überfallen
+en: Cart raided
+fr: Chariot attaqué
+
+de: Wagen aufgelöst
+en: Cart disbanded
+fr: Chariot dissous
+
+de: Pirat zahlt Anteil an der Stadtplünderung
+en: Pirate pays a share of the plundering of a town
+fr: Le pirate paie une part du pillage de la ville
+
+de: Beschluss des Stadtrats
+en: Decision of the town council
+fr: Décision du conseil
+
+de: Betrag oder Steuersätze
+en: Amount or tax rates
+fr: Montant ou taux
+
+de: Sondersteuer: Betrag; Kopfsteuer: zwei Sätze in Prozent
+en: Extra tax: amount; tax per head: two rates in per cent
+fr: Taxe spéciale : montant ; impôt par tête : deux taux en pour cent
+
+de: Eigener Anteil
+en: Own share
+fr: Part propre
+
+de: Anwärter auf das Amt des Eldermanns
+en: Candidate for the office of Alderman
+fr: Candidat à la fonction d'échevin
+
+de: Lage eines Piratennests
+en: Position of a pirate hideout
+fr: Position d'un repaire de pirates
+
+de: Aufgabe erfüllt
+en: Task completed
+fr: Tâche accomplie
+
+de: Ziel 1
+en: Target 1
+fr: Cible 1
+
+de: Stadt; bei einem Piraten dessen Vorname
+en: Town; for a pirate, his first name
+fr: Ville ; pour un pirate, son prénom
+
+de: Ziel 2
+en: Target 2
+fr: Cible 2
+
+de: Stadt; bei einem Piraten dessen Nachname
+en: Town; for a pirate, his surname
+fr: Ville ; pour un pirate, son nom
+
+de: Aufgabe gescheitert
+en: Task failed
+fr: Tâche échouée
+
+de: Auftragsart in der Kneipe
+en: Type of mission in the tavern
+fr: Type de mission à la taverne
+
+de: Kampf in einem Auftrag
+en: Battle in a mission
+fr: Combat dans une mission
+
+de: Kontor bestohlen
+en: Trading office robbed
+fr: Comptoir volé
+
+de: Gestohlene Ware 1, Menge
+en: Stolen goods 1, amount
+fr: Marchandise volée 1, quantité
+
+de: Gestohlene Ware 1
+en: Stolen goods 1
+fr: Marchandise volée 1
+
+de: Weitere Waren stehen im Folgeeintrag
+en: Further goods are in the following entry
+fr: D'autres marchandises figurent dans l'entrée suivante
+
+de: Gestohlene Ware 2, Menge
+en: Stolen goods 2, amount
+fr: Marchandise volée 2, quantité
+
+de: Gestohlene Ware 2
+en: Stolen goods 2
+fr: Marchandise volée 2
+
+de: Gestohlene Ware 3, Menge
+en: Stolen goods 3, amount
+fr: Marchandise volée 3, quantité
+
+de: Gestohlene Ware 3
+en: Stolen goods 3
+fr: Marchandise volée 3
+
+de: Dieb gefasst
+en: Thief caught
+fr: Voleur arrêté
+
+de: Nachname des Auftraggebers
+en: Surname of the client
+fr: Nom du commanditaire
+
+de: Vorname des Auftraggebers
+en: First name of the client
+fr: Prénom du commanditaire
+
+de: Rang des Auftraggebers
+en: Rank of the client
+fr: Rang du commanditaire
+
+de: Lager abgebrannt
+en: Warehouse burnt down
+fr: Entrepôt brûlé
+
+de: Verbrannte Ware 1, Menge
+en: Burnt goods 1, amount
+fr: Marchandise brûlée 1, quantité
+
+de: Verbrannte Ware 1
+en: Burnt goods 1
+fr: Marchandise brûlée 1
+
+de: Verbrannte Ware 2, Menge
+en: Burnt goods 2, amount
+fr: Marchandise brûlée 2, quantité
+
+de: Verbrannte Ware 2
+en: Burnt goods 2
+fr: Marchandise brûlée 2
+
+de: Verbrannte Ware 3, Menge
+en: Burnt goods 3, amount
+fr: Marchandise brûlée 3, quantité
+
+de: Verbrannte Ware 3
+en: Burnt goods 3
+fr: Marchandise brûlée 3
+
+de: Haus versteigert
+en: House auctioned
+fr: Maison vendue aux enchères
+
+de: In Hundert Goldstücken
+en: In hundreds of gold pieces
+fr: En centaines de pièces d'or
+
+de: Versäumt
+en: Missed
+fr: Manqué
+
+de: Ankündigung eines Hansetags
+en: Announcement of a Hanse Day
+fr: Annonce d'une réunion de la Hanse
+
+de: Anlass
+en: Reason
+fr: Motif
+
+de: Kredit pfänden
+en: Seizure for a loan
+fr: Saisie pour un prêt
+
+de: Geburt eines Kindes
+en: Birth of a child
+fr: Naissance d'un enfant
+
+de: Verwalter steigt auf
+en: Administrator is promoted
+fr: L'administrateur monte en grade
+
+de: Erfahrung des Verwalters
+en: Experience of the administrator
+fr: Expérience de l'administrateur
+
+de: Eigenes Haus ersteigert
+en: Own house bought at auction
+fr: Votre propre maison achetée aux enchères
+
+de: Vorname des Partners
+en: First name of the partner
+fr: Prénom du partenaire
+
+de: Nachname des Partners
+en: Surname of the partner
+fr: Nom du partenaire
+
+de: Haus nicht versteigert
+en: House not auctioned
+fr: Maison non vendue
+
+de: Haus ersteigert
+en: House bought at auction
+fr: Maison achetée aux enchères
+
+de: Bau eines Landwegs
+en: Construction of an overland route
+fr: Construction d'une route terrestre
+
+de: Ort 1
+en: Place 1
+fr: Lieu 1
+
+de: Ort 2
+en: Place 2
+fr: Lieu 2
+
+de: Frist: Tag
+en: Deadline: day
+fr: Délai : jour
+
+de: Frist: Monat und Jahr
+en: Deadline: month and year
+fr: Délai : mois et année
+
+de: Holk kann gebaut werden
+en: Hulk can be built
+fr: La hourque peut être construite
+
+de: Kontor erlaubt
+en: Trading office permitted
+fr: Comptoir autorisé
+
+de: Pfändung bei einem Computer-Händler
+en: Seizure from a computer merchant
+fr: Saisie chez un marchand de l'ordinateur
+
+de: Auftrag gegen ein Piratennest
+en: Mission against a pirate hideout
+fr: Mission contre un repaire de pirates
+
+de: Warenkredit zurückgezahlt
+en: Goods credit repaid
+fr: Crédit en marchandises remboursé
+
+de: Anrede
+en: Form of address
+fr: Titre
+
+de: {0} Byte
+en: {0} bytes
+fr: {0} octets
+
+de: {0} (von {1})
+en: {0} (of {1})
+fr: {0} (sur {1})
+
+de: {0} ({1} bis {2})
+en: {0} ({1} to {2})
+fr: {0} ({1} à {2})
+
+de: Amtliche Schreiben
+en: Official letters
+fr: Lettres administratives
+
+de: Persönliche Briefe
+en: Personal letters
+fr: Lettres personnelles
+
+de: Handelsinfos
+en: Trading information
+fr: Informations commerciales
+
+de: Öffentliche Nachrichten
+en: Public notices
+fr: Nouvelles publiques
+
+de: Betrunkene Mannschaft
+en: Drunken crew
+fr: Équipage ivre
+
+de: Schiff in schlechtem Zustand
+en: Ship in poor condition
+fr: Navire en mauvais état
+
+de: Plündernde Horden
+en: Marauding hordes
+fr: Hordes de pillards
+
+de: Waren verstecken
+en: Hide goods
+fr: Cacher des marchandises
+
+de: Waren für eine Hochzeit
+en: Goods for a wedding
+fr: Marchandises pour un mariage
+
+de: Lagerplatz vermieten
+en: Rent out storage space
+fr: Louer un entrepôt
+
+de: Warenaufkäufer
+en: Goods buyer
+fr: Acheteur de marchandises
+
+de: Bitte um eine Spende
+en: Request for a donation
+fr: Demande de don
+
+de: Schmuggelfahrt
+en: Smuggling run
+fr: Contrebande
+
+de: Transportauftrag
+en: Transport order
+fr: Ordre de transport
+
+de: Schiff eines Konkurrenten versenken
+en: Sink a competitor's ship
+fr: Couler le navire d'un concurrent
+
+de: Piraten vernichten
+en: Destroy a pirate
+fr: Éliminer un pirate
+
+de: Kurierfahrt mit einem Reisenden
+en: Courier trip with a traveller
+fr: Course avec un voyageur
+
+de: Klabautermann
+en: The Kobold
+fr: Le Klabautermann
+
+de: Flüchtigen mitnehmen
+en: Take a fugitive on board
+fr: Prendre un fugitif à bord
+
+de: Patrouillenfahrt
+en: Patrol
+fr: Patrouille
+
+de: Wettbewerb um Ansehen
+en: Reputation contest
+fr: Concours de réputation
+
+de: Wettrennen der Händler
+en: Traders' race
+fr: Course des marchands
+
+de: Konkurrenten anschwärzen
+en: Denounce a competitor
+fr: Dénoncer un concurrent
+
+de: Warentausch
+en: Exchange of goods
+fr: Échange de marchandises
+
+de: Wettbewerb mit Schatzkarten
+en: Treasure map contest
+fr: Concours de cartes au trésor
+
+de: Clemens V. wird Papst
+en: Clement V becomes Pope
+fr: Clément V devient pape
+
+de: Der Papst zieht nach Avignon
+en: The Pope moves to Avignon
+fr: Le pape s'installe à Avignon
+
+de: Ludwig IV. wird König
+en: Louis IV becomes king
+fr: Louis IV devient roi
+
+de: Erste Papstwahl in Avignon
+en: First papal election in Avignon
+fr: Première élection papale à Avignon
+
+de: Der Papst erkennt König Ludwig nicht an
+en: The Pope rejects King Louis
+fr: Le pape ne reconnaît pas le roi Louis
+
+de: Ludwig IV. wird gebannt
+en: Louis IV is excommunicated
+fr: Louis IV est excommunié
+
+de: Eduard III. wird König von England
+en: Edward III becomes King of England
+fr: Édouard III devient roi d'Angleterre
+
+de: Ludwig der Bayer wird der Ketzerei beschuldigt
+en: Louis the Bavarian is accused of heresy
+fr: Louis de Bavière est accusé d'hérésie
+
+de: Kaiserkrönung Ludwigs IV.
+en: Louis IV is crowned emperor
+fr: Louis IV est couronné empereur
+
+de: Eduard III. lässt Mortimer töten
+en: Edward III has Mortimer killed
+fr: Édouard III fait tuer Mortimer
+
+de: Benedikt XII. wird Papst
+en: Benedict XII becomes Pope
+fr: Benoît XII devient pape
+
+de: Ludwig IV. fordert den Papst heraus
+en: Louis IV defies the Pope
+fr: Louis IV défie le pape
+
+de: Der Hundertjährige Krieg beginnt
+en: The Hundred Years' War begins
+fr: Début de la guerre de Cent Ans
+
+de: Clemens VI. wird Papst
+en: Clement VI becomes Pope
+fr: Clément VI devient pape
+
+de: Karl IV. wird König
+en: Charles IV becomes king
+fr: Charles IV devient roi
+
+de: Schlacht von Crécy
+en: Battle of Crécy
+fr: Bataille de Crécy
+
+de: Tod Ludwigs des Bayern
+en: Death of Louis the Bavarian
+fr: Mort de Louis de Bavière
+
+de: Gründung der Universität Prag
+en: Founding of the University of Prague
+fr: Fondation de l'université de Prague
+
+de: Judenverfolgungen in deutschen Städten
+en: Persecution of Jews in German towns
+fr: Persécution des Juifs dans les villes allemandes
+
+de: Innozenz VI. wird Papst
+en: Innocent VI becomes Pope
+fr: Innocent VI devient pape
+
+de: Kaiserkrönung Karls IV.
+en: Charles IV becomes emperor
+fr: Charles IV devient empereur
+
+de: Goldene Bulle verbietet Städtebünde
+en: Golden Bull bans alliances of towns
+fr: La Bulle d'or interdit les ligues de villes
+
+de: Frieden zwischen England und Frankreich
+en: Peace between England and France
+fr: Paix entre l'Angleterre et la France
+
+de: Sturmflut an der Nordsee
+en: Storm tide on the North Sea
+fr: Raz-de-marée en mer du Nord
+
+de: Innozenz VI. stirbt
+en: Innocent VI dies
+fr: Mort d'Innocent VI
+
+de: Urban V. wird Papst
+en: Urban V becomes Pope
+fr: Urbain V devient pape
+
+de: Der Papst kehrt nach Rom zurück
+en: The Pope returns to Rome
+fr: Le pape revient à Rome
+
+de: Zweite Italienreise Karls IV.
+en: Charles IV's second journey to Italy
+fr: Second voyage de Charles IV en Italie
+
+de: Der Hundertjährige Krieg bricht wieder aus
+en: The Hundred Years' War flares up again
+fr: Reprise de la guerre de Cent Ans
+
+de: Unruhen vertreiben den Papst aus Rom
+en: Unrest drives the Pope out of Rome
+fr: Des troubles chassent le pape de Rome
+
+de: Gregor XI. wird Papst
+en: Gregory XI becomes Pope
+fr: Grégoire XI devient pape
+
+de: Seeschlacht von La Rochelle
+en: Naval battle of La Rochelle
+fr: Bataille navale de La Rochelle
+
+de: Karl IV. besucht Lübeck
+en: Charles IV visits Lübeck
+fr: Charles IV visite Lübeck
+
+de: Der Papst zieht endgültig nach Rom
+en: The Pope returns to Rome for good
+fr: Retour définitif du pape à Rome
+
+de: Papstwahl in Rom
+en: Papal election in Rome
+fr: Élection papale à Rome
+
+de: Das Große Schisma beginnt
+en: The Great Schism begins
+fr: Début du Grand Schisme
+
+de: Tod Karls IV.
+en: Death of Charles IV
+fr: Mort de Charles IV
+
+de: Knochenhaueraufstand in Lübeck
+en: Butchers' uprising in Lübeck
+fr: Révolte des bouchers à Lübeck
+
+de: Erste Papiermühle in Deutschland
+en: First paper mill in Germany
+fr: Premier moulin à papier d'Allemagne
+
+de: Ende des Großen Schismas
+en: End of the Great Schism
+fr: Fin du Grand Schisme
+
+de: Johanna von Orléans befreit Orléans
+en: Joan of Arc relieves Orléans
+fr: Jeanne d'Arc libère Orléans
+
+de: Johanna von Orléans wird verbrannt
+en: Joan of Arc is burnt
+fr: Jeanne d'Arc est brûlée
+
+de: Der Hundertjährige Krieg endet
+en: The Hundred Years' War ends
+fr: Fin de la guerre de Cent Ans
+
+de: Die Gutenberg-Bibel erscheint
+en: The Gutenberg Bible is published
+fr: Parution de la Bible de Gutenberg
+
+de: Entdeckung Amerikas
+en: Discovery of America
+fr: Découverte de l'Amérique
+
+de: 95 Thesen gegen den Ablasshandel
+en: 95 theses against indulgences
+fr: Les 95 thèses contre les indulgences
+
+de: Tod des Nikolaus Kopernikus
+en: Death of Nicolaus Copernicus
+fr: Mort de Nicolas Copernic
+
+de: Letzter Hansetag in Lübeck
+en: Last Hanseatic council in Lübeck
+fr: Dernière diète de la Hanse à Lübeck
+
+de: Auftrag: {0}
+en: Order: {0}
+fr: Mission : {0}
+
+de: Geschichte: {0}
+en: History: {0}
+fr: Histoire : {0}
+
+de: Auftrag der Kampagne 1 (Nr. {0})
+en: Order in campaign 1 (no. {0})
+fr: Mission de la campagne 1 (n° {0})
+
+de: Auftrag der Kampagne 2 (Nr. {0})
+en: Order in campaign 2 (no. {0})
+fr: Mission de la campagne 2 (n° {0})
+
+de: Auftrag der Kampagne 3 (Nr. {0})
+en: Order in campaign 3 (no. {0})
+fr: Mission de la campagne 3 (n° {0})
+
+de: Auftrag eines Szenarios (Nr. {0})
+en: Order in a scenario (no. {0})
+fr: Mission d'un scénario (n° {0})
+
+de: Auftrag Nr. {0}
+en: Order no. {0}
+fr: Mission n° {0}
+
+de: Steigt durch Piraterie und Straftaten
+en: Rises through piracy and crimes
+fr: Augmente avec la piraterie et les délits
+
+de: Ansehen bei der Hanse
+en: Reputation with the Hanseatic League
+fr: Réputation auprès de la Hanse
+
+de: Bit 0 bis 2: Ton bei amtlichen Schreiben, persönlichen Briefen und Handelsinfos; Bit 3 bis 5: Einblendung am Bildschirmrand
+en: Bits 0 to 2: sound for official letters, personal letters and trading information; bits 3 to 5: message on screen
+fr: Bits 0 à 2 : son pour les lettres administratives, les lettres personnelles et les informations commerciales ; bits 3 à 5 : message à l'écran
+
+de: Mitglied der Gilde in
+en: Guild member in
+fr: Membre de la guilde à
+
+de: Der Kapitän hört aus Altersgründen auf und verlässt das Schiff im Hafen
+en: The captain is retiring because of his age and will leave the ship in port
+fr: Le capitaine prend sa retraite en raison de son âge et quittera le navire au port
+
+de: Figuren der Belagerungsansicht
+en: Figures in the siege view
+fr: Figurines de la vue du siège
+
+de: Zeiger auf die gezeichneten Soldaten, 1.020 Plätze; ohne Einfluss auf die Belagerung
+en: Pointers to the soldiers drawn, 1,020 slots; no effect on the siege
+fr: Pointeurs vers les soldats dessinés, 1 020 places ; sans effet sur le siège
+
+de: Gezeichnete Soldaten je Gruppe
+en: Soldiers drawn per group
+fr: Soldats dessinés par groupe
+
+de: Höchstens 3; ab dem dritten Monat bietet der Landesfürst für diese Ware einen Liefervertrag an
+en: At most 3; from the third month the prince offers a delivery contract for these goods
+fr: Au plus 3 ; à partir du troisième mois, le prince propose un contrat de livraison pour cette marchandise
+
+de: Sinkt täglich, bei 0 beginnt eine Belagerung; Geschenke heben es bis 20.479
+en: Falls daily, a siege begins at 0; gifts raise it up to 20,479
+fr: Baisse chaque jour, un siège commence à 0 ; les cadeaux l'augmentent jusqu'à 20 479
+
+de: Verhandlung am Stadttor
+en: Negotiation at the town gate
+fr: Négociation à la porte de la ville
+
+de: Freikauf während einer Belagerung; sagt nichts über die Stärke des Heeres
+en: Buying the town free during a siege; says nothing about the strength of the army
+fr: Rachat de la ville pendant un siège ; n'indique pas la force de l'armée
+
+de: noch nicht verhandelt
+en: not negotiated yet
+fr: pas encore négocié
+
+de: Angebot abgelehnt
+en: offer rejected
+fr: offre refusée
+
+de: beendet
+en: ended
+fr: terminé
+
+de: Wochen bis zum eigenen Einkauf
+en: Weeks until his own purchase
+fr: Semaines avant son propre achat
+
+de: 255 = keine Heimatstadt eines Spielers, dort kauft der Landesfürst nicht selbst ein
+en: 255 = not a player's home town, the prince does not buy there himself
+fr: 255 = pas la ville d'origine d'un joueur, le prince n'y achète pas lui-même
+
+de: Lieferung von Gewürzen
+en: Delivery of spices
+fr: Livraison d'épices
+
+de: Planung eines Computer-Händlers
+en: Planning by a computer trader
+fr: Planification d'un marchand de l'ordinateur
+
+de: Etwa alle ein bis zwei Tage plant der Händler neu: Vorräte, Schiffe, Wohnhäuser, Kredit bei Geldmangel, Beitritt zur Gilde
+en: About every one to two days the trader plans anew: stocks, ships, houses, a loan when short of money, joining the guild
+fr: Tous les un à deux jours environ, le marchand refait ses plans : stocks, navires, maisons, crédit s'il manque d'argent, adhésion à la guilde
+
+de: Zähler für den Hausbau
+en: Counter for building houses
+fr: Compteur pour la construction de maisons
+
+de: Der Händler baut Wohnhäuser für die Bevölkerungsgruppe mit dem größten Mangel
+en: The trader builds houses for the population group that lacks them most
+fr: Le marchand construit des maisons pour le groupe de population qui en manque le plus
+
+de: Prüfungen seit der letzten Vorratsplanung
+en: Checks since the last stock planning
+fr: Vérifications depuis la dernière planification des stocks
+
+de: Nach jeder vierten legt er fest, welche Waren und Mengen seine Kontore vorhalten
+en: After every fourth one he decides which goods and amounts his trading offices keep in stock
+fr: Après chaque quatrième, il fixe les marchandises et quantités gardées dans ses comptoirs
+
+de: Prüfungen seit der letzten Schiffsplanung
+en: Checks since the last ship planning
+fr: Vérifications depuis la dernière planification des navires
+
+de: Nach jeder 31. verteilt er seine Schiffe neu auf seine Städte
+en: After every 31st one he redistributes his ships among his towns
+fr: Après chaque 31e, il répartit de nouveau ses navires entre ses villes
+
+de: Auftrag oder Geschichtsereignis
+en: Order or historic event
+fr: Mission ou événement historique
+
+de: Kurzgeschichte aus dem Ordner missions_addon des Spiels
+en: Short story from the game folder missions_addon
+fr: Petite histoire du dossier missions_addon du jeu
+
+de: Merkplätze des Auftrags
+en: Memory slots of the order
+fr: Emplacements mémoire de la mission
+
+de: Nächster Schritt
+en: Next step
+fr: Étape suivante
+
+de: Nummer der Anweisung, mit der die Geschichte zu diesem Termin weitergeht
+en: Number of the instruction with which the story continues on this date
+fr: Numéro de l'instruction par laquelle l'histoire continue à cette date
+
+de: Treffen mit Kriminellen
+en: Meeting with criminals
+fr: Rencontre avec des criminels
+
+de: Bruch eines Boykotts
+en: Breaking a boycott
+fr: Violation d'un boycott
+
+de: Unterstützung von Piraten
+en: Supporting pirates
+fr: Soutien à des pirates
+
+de: Unzüchtiges Verhalten
+en: Indecent behaviour
+fr: Conduite indécente
+
+de: Ketzerei
+en: Heresy
+fr: Hérésie
+
+de: Behauptung von der runden Erde
+en: Claiming that the world is round
+fr: Affirmation que la Terre est ronde
+
+de: Schädigung der Hanse
+en: Undermining the Hanseatic League
+fr: Atteinte à la Ligue hanséatique
+
+de: Piraterie
+en: Piracy
+fr: Piraterie
+
+de: 9 bis 15: Piraterie
+en: 9 to 15: piracy
+fr: 9 à 15 : piraterie
+
+de: noch nicht zugestellt
+en: not yet delivered
+fr: pas encore notifiée
+
+de: Urteil steht aus
+en: verdict pending
+fr: verdict en attente
+
+de: Zählt nur, wenn genau ein Ratsherr bestochen ist: bis 20.000 Freispruch
+en: Only counts if exactly one councillor has been bribed: acquittal up to 20,000
+fr: Ne compte que si un seul conseiller est soudoyé : acquittement jusqu'à 20 000
+
+de: Ehepartner, Porträt
+en: Spouse, portrait
+fr: Conjoint, portrait
+
+de: Nummer aus Gesichter.ini, 255 = keiner
+en: Number from Gesichter.ini, 255 = none
+fr: Numéro de Gesichter.ini, 255 = aucun
+
+de: Porträt
+en: Portrait
+fr: Portrait
+
+de: Zufallswert für Porträt und Ansehensbonus
+en: Random value for portrait and reputation bonus
+fr: Valeur aléatoire pour le portrait et le bonus de prestige
+
+de: Stadt des Vermittlers
+en: Town of the marriage broker
+fr: Ville de l'entremetteur
+
+de: Rechtzeitig angenommen
+en: Accepted in time
+fr: Accepté à temps
+
+de: Antwortfrist
+en: Time to reply
+fr: Délai de réponse
+
+de: Tag des Jahres; 0 = beantwortet
+en: Day of the year; 0 = answered
+fr: Jour de l'année ; 0 = répondu
+
+de: In Tagen; 0 = beantwortet
+en: In days; 0 = answered
+fr: En jours ; 0 = répondu
+
+de: Geht in den Betrag zum Freikaufen ein
+en: Used to calculate the sum for buying the town free
+fr: Entre dans le calcul de la somme du rachat
+
+de: Betrag in Hundertern
+en: Amount in hundreds
+fr: Montant en centaines
+
+de: Das Spiel zeigt das Hundertfache
+en: The game shows a hundred times this value
+fr: Le jeu affiche cent fois cette valeur
+
+de: Neinstimmen
+en: No votes
+fr: Voix contre
+
+de: Jastimmen
+en: Yes votes
+fr: Voix pour
+
+de: In Promille, 0 nach dem ersten Termin
+en: In per mille, 0 after the first due date
+fr: En pour mille, 0 après la première échéance
+
+de: Ist das niedrigste Byte nicht 0, fällt der Kredit aus, eine Pfändung bringt dann (256 − Byte) / 256 der Rückzahlung
+en: If the lowest byte is not 0, the loan will default and a seizure yields (256 − byte) / 256 of the repayment
+fr: Si l'octet le plus bas n'est pas 0, le prêt ne sera pas remboursé et une saisie rapporte (256 − octet) / 256 du remboursement

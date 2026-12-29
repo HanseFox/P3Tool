@@ -1,0 +1,60 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!-- Angezeigt unter dem Programmnamen und auf der Seite „Über P3Tool“. -->
+    <Version>1.0</Version>
+    <ApplicationIcon>P3Tool.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Using Include="Diagnostic" />
+  </ItemGroup>
+
+  <!-- Fenstersymbol; als Resource auch in der Einzeldatei enthalten. -->
+  <ItemGroup>
+    <Resource Include="P3Tool.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\DataExport\CsvExporter.cs" Link="DataExport\CsvExporter.cs" />
+    <Compile Include="..\Diagnostic\Localization.cs" Link="Localization.cs" />
+    <Compile Include="..\Diagnostic\GameData.cs" Link="GameData.cs" />
+    <Compile Include="..\Diagnostic\GameReader.cs" Link="GameReader.cs" />
+    <Compile Include="..\Diagnostic\GameReader.World.cs" Link="GameReader.World.cs" />
+    <Compile Include="..\Diagnostic\WorldData.cs" Link="WorldData.cs" />
+    <Compile Include="..\Diagnostic\BuildingLand.cs" Link="BuildingLand.cs" />
+    <Compile Include="..\Diagnostic\GameReader.Map.cs" Link="GameReader.Map.cs" />
+    <Compile Include="..\Diagnostic\WorldDetails.cs" Link="WorldDetails.cs" />
+    <Compile Include="..\Diagnostic\GameReader.Details.cs" Link="GameReader.Details.cs" />
+    <Compile Include="..\Diagnostic\GameReader.Raw.cs" Link="GameReader.Raw.cs" />
+    <Compile Include="..\Diagnostic\GameFields.cs" Link="GameFields.cs" />
+    <Compile Include="..\Diagnostic\GameNames.cs" Link="GameNames.cs" />
+    <Compile Include="..\Diagnostic\GameReader.Statistics.cs" Link="GameReader.Statistics.cs" />
+    <Compile Include="..\Diagnostic\Statistics.cs" Link="Statistics.cs" />
+    <Compile Include="..\Diagnostic\MemoryReader.cs" Link="MemoryReader.cs" />
+    <Compile Include="..\WallBuildingReminder\ReminderSoundMonitor.cs" Link="WallBuildingReminder\ReminderSoundMonitor.cs" />
+    <Compile Include="..\WallBuildingReminder\ReminderTone.cs" Link="WallBuildingReminder\ReminderTone.cs" />
+    <Compile Include="..\WallBuildingReminder\WallBuildingSchedule.cs" Link="WallBuildingReminder\WallBuildingSchedule.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\Diagnostic\GameFields.txt" LogicalName="GameFields.txt" />
+    <EmbeddedResource Include="Texte\*.txt" LogicalName="Texte.%(Filename)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="..\DataExport\Input_Data_Export_Form.csv"
+             Link="DataExport\Input_Data_Export_Form.csv"
+             CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\TabelValues\*.csv"
+             Link="TabelValues\%(Filename)%(Extension)"
+             CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,21 @@
+﻿GoodId;Name_EN;Name_DE;Name_FR;Rich (barrels/week per 1000);Wealthy (barrels/week per 1000);Poor (barrels/week per 1000)
+Beer;Beer;Bier;Biere;22,75;45,5;22,75
+Bricks;Bricks;Ziegel;Briques;0,35;0,35;0
+Cloth;Cloth;Tuch;Drap;17,5;12,25;5,25
+Fish;Fish;Fisch;Poisson;14;28;35
+Grain;Grain;Getreide;Cereales;31,5;42;52,5
+Hemp;Hemp;Hanf;Chanvre;1,75;1,05;0,7
+Honey;Honey;Honig;Miel;17,5;8,75;1,75
+IronGoods;Iron goods;Eisenwaren;Outils;35;26,25;8,75
+Leather;Leather;Leder;Cuir;15,4;12,25;1,75
+Meat;Meat;Fleisch;Viande;38,5;30,5;4,5
+PigIron;Pig iron;Eisenerz;Minerai De Fer;0;0;0
+Pitch;Pitch;Pech;Poix;0;0;0
+Pottery;Pottery;Keramik;Ceramique;10,5;6,3;4,2
+Salt;Salt;Salz;Sel;0,35;0,35;0,35
+Skins;Skins;Felle;Peaux;21;10,5;0
+Spices;Spices;Gewuerze;Epices;1,4;0,7;0,7
+Timber;Timber;Holz;Bois;28;28;14
+WhaleOil;Whale oil;Tran;Huile De Baleine;17,5;12,25;3,5
+Wine;Wine;Wein;Vin;52,5;13,3;0
+Wool;Wool;Wolle;Laine;3,5;14;7

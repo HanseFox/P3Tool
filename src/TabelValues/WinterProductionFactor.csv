@@ -1,0 +1,18 @@
+﻿BusinessId;Name_EN;Name_DE;Name_FR;Factor
+Apiary;Apiary;Imkerei;Rucher;0,5
+Brewery;Brewery;Brauerei;Brasserie;1
+Brickworks;Brickworks;Ziegelei;Briqueterie;1
+CattleFarm;Cattle farm;Viehzucht;ElevageBovin;1
+GrainFarm;Grain farm;Getreidehof;FermeCerealiere;0,66667
+HempFarm;Hemp farm;Hanfhof;FermeDeChanvre;0,5
+SheepFarm;Sheep farm;Schafzucht;ElevageD'Ovins;1
+FishermansHouse;Fisherman's house;Fischer;Pecherie;1
+HuntingLodge;Hunting lodge;Jadghuette;PavillonDeChasse;1
+Ironsmelter;Iron smelter;Eisenschmelze;Fonderie;1
+Pitchmaker;Pitchmaker;Pechkocher;Poisserie;1
+Pottery;Pottery;Toepferei;Poterie;1
+Saltery;Saltery;Salzsiede;Saline;1
+Sawmill;Sawmill;Saegewerk;Scierie;1
+Vineyard;Vineyard;Weingut;Vignoble;0,5
+WeavingMill;Weaving mill;Weberei;Tissage;1
+Workshop;Workshop;Werkstatt;Atelier;1

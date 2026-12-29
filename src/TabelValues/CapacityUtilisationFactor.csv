@@ -1,0 +1,2 @@
+﻿Parameter;Formula
+CapacityUtilisationFactor;1 + 0,00145 * [CapacityUtilisationIn%]

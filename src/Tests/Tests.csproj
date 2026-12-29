@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>P3Tool.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Using Include="Diagnostic" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Diagnostic\Localization.cs" Link="Shared\Localization.cs" />
+    <Compile Include="..\Diagnostic\GameData.cs" Link="Shared\GameData.cs" />
+    <Compile Include="..\Diagnostic\WorldData.cs" Link="Shared\WorldData.cs" />
+    <Compile Include="..\Diagnostic\BuildingLand.cs" Link="Shared\BuildingLand.cs" />
+    <Compile Include="..\Diagnostic\WorldDetails.cs" Link="Shared\WorldDetails.cs" />
+    <Compile Include="..\Diagnostic\GameFields.cs" Link="Shared\GameFields.cs" />
+    <Compile Include="..\Diagnostic\GameNames.cs" Link="Shared\GameNames.cs" />
+    <Compile Include="..\Diagnostic\Statistics.cs" Link="Shared\Statistics.cs" />
+    <Compile Include="..\P3Tool\Calculation\*.cs" Link="Shared\%(Filename)%(Extension)" />
+    <Compile Include="..\P3Tool\Services\HistoryStore.cs" Link="Shared\HistoryStore.cs" />
+    <Compile Include="..\P3Tool\Services\RouteFileExporter.cs" Link="Shared\RouteFileExporter.cs" />
+    <Compile Include="..\WallBuildingReminder\WallBuildingSchedule.cs" Link="Shared\WallBuildingSchedule.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\Diagnostic\GameFields.txt" LogicalName="GameFields.txt" />
+  </ItemGroup>
+
+</Project>

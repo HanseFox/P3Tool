@@ -1,0 +1,20 @@
+# Build-Ausgaben
+bin/
+obj/
+
+# Editor-Dateien
+.vs/
+.vscode/
+.idea/
+*.user
+
+# Vom Programm erzeugte Dateien
+/Exports/
+/Route/
+/Input_Data_Export*.csv
+
+# Verknüpfungen
+*.lnk
+
+# Werbebilder
+/Steam/*.png
